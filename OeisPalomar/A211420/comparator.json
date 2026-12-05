@@ -1,0 +1,18 @@
+{
+  "challenge_module": "OeisPalomar.A211420.Challenge",
+  "solution_module": "OeisPalomar.A211420.Solution",
+  "theorem_names": [
+    "OeisA211420.conjecture_1",
+    "OeisA211420.conjecture_2",
+    "OeisA211420.conjecture_3",
+    "OeisA211420.conjecture_4",
+    "OeisA211420.conjecture_5",
+    "OeisA211420.conjecture_6"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

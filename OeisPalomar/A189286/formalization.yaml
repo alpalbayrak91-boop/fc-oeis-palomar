@@ -1,0 +1,113 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A189286: Exact 64th-Root Asymptotic Limit of Sun's Binomial Convolution"
+  description: >-
+    Lean 4 formalization of Zhi-Wei Sun's April 19, 2011 root-limit conjecture for
+    OEIS A189286 (OeisA189286.conjecture_2 in FormalConjectures/OEIS/189286.lean):
+    for tTerm(k) = C(6k, 3k) * C(3k, k) and
+    a(n) = (sum_{k=0}^n tTerm(k) * tTerm(n - k)) / ((2n - 1) * C(3n, n)),
+    the real root sequence a(n)^(1/n) converges to 64 as n tends to infinity.
+    The proof is elementary (using neither Stirling's formula nor finite decide
+    checks), establishing explicit two-sided bounds
+    64^n / (12 * n^2) <= a(n) <= 8 * n * 64^n for every n >= 1 via binomial
+    telescoping and applying the real squeeze theorem.
+  authors:
+    - "Alp Albayrak"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Alp Albayrak"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B65", "05A10", "40A05"]
+
+sources:
+  - title: "OEIS A189286: Normalized convolution of C(6k,3k) * C(3k,k)"
+    contributors:
+      - name: "Zhi-Wei Sun"
+        role: "conjecture-author"
+    id: "https://oeis.org/A189286"
+    type: "other"
+    location: "Comments, April 19, 2011 (Conjecture (i))"
+    relationship: "independently-proves"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      States Conjecture (i) that a(n)^(1/n) tends to 64 as n tends to infinity.
+  - title: "FormalConjectures/OEIS/189286.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/5df6107b116f0228108cccd7ef0a8158c8aa7234/FormalConjectures/OEIS/189286.lean"
+    type: "formalization"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Definitions tTerm and a and theorem statement OeisA189286.conjecture_2 in
+      Challenge.lean and Solution.lean are copied verbatim from this file.
+
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000013"
+    relationship: "independent"
+    note: >-
+      Registered formalization by Yuto Nakahara proving OeisA189286.conjecture_1
+      and OeisA189286.conjecture_3, without covering OeisA189286.conjecture_2.
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Uses FormalConjectures/OEIS/189286.lean (Apache-2.0) verbatim.
+
+status:
+  scope: >-
+    Proves OeisA189286.conjecture_2 unconditionally for all n : Nat.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OeisA189286.conjecture_2"
+      file: "OeisPalomar/A189286/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "Gemini web app in Task mode with local Lake and Comparator verification"
+      tool_setup: >-
+        An AI coding agent constructed the elementary binomial ratio bounds for
+        tTerm(k) and C(3n, n), formalized the real squeeze-theorem limit in Lean 4,
+        and verified Solution against Challenge with lake comparator (Lean, NanoDa,
+        and con-ron kernels) on Lean v4.37.0-rc1. No human edited the Lean source.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Prepared as a standalone Palomar formalization for FormalConjectures/OEIS/189286.lean.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced by an AI coding agent and mechanically verified by Lean, NanoDa, and
+    con-ron via lake comparator. The human author directed the work and is
+    responsible for the repository, without line-by-line manual proof review.
+
+fidelity:
+  divergences: >-
+    None in the statement: tTerm, a, and conjecture_2 match
+    FormalConjectures/OEIS/189286.lean character-for-character.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Statements compared textually with FormalConjectures/OEIS/189286.lean and
+    checked with lake comparator across Lean, NanoDa, and con-ron kernels.
+
+alignment:
+  namespace: "OeisA189286"
+  statements:
+    - source: "Zhi-Wei Sun (OEIS A189286, Apr 19, 2011, Conjecture (i)); FormalConjectures/OEIS/189286.lean"
+      lean: "OeisA189286.conjecture_2"
+      module: "OeisPalomar.A189286.Solution"
+      status: "proved"
+      note: "Identical to OeisA189286.conjecture_2 in google-deepmind/formal-conjectures."
+
+acknowledgements: >-
+  Mathlib; Zhi-Wei Sun; OEIS Foundation; google-deepmind/formal-conjectures.

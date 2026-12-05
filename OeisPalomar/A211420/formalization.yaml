@@ -1,0 +1,144 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A211420: Bala's Ascending-Factorial and Odd-Product Divisibility Theorems"
+  description: >-
+    Lean 4 formalization of all six solved divisibility theorems in
+    FormalConjectures/OEIS/211420.lean for the integral factorial ratio
+    a(n) = (8n)! * n! / ((4n)! * (3n)! * (2n)!), conjectured by Peter Bala
+    (August 26, 2025): individual divisibilities (n + 1) | 35 * a(n),
+    (2n + 1) | 3 * a(n), (3n + 1) | 5 * a(n), and (8n - 1) | a(n), together with
+    the two general parametric families proving existence of positive constants
+    C(k, r) for k in {1, 2, 3}, r >= 1 with ascFactorial(kn + 1, r) | C(k, r) * a(n)
+    (conjecture_4) and K(r) > 0 for r >= 0 with
+    prod_{i=0}^r (8n - (2i + 1)) | a(n) * K(r) (conjecture_6).
+  authors: ["Alp Albayrak"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Alp Albayrak"]
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B65", "11A07"]
+
+sources:
+  - title: "OEIS A211420: (8n)! * n! / ((4n)! * (3n)! * (2n)!)"
+    contributors:
+      - name: "Peter Bala"
+        role: "conjecture-author"
+    id: "https://oeis.org/A211420"
+    type: "other"
+    location: "Comments, August 26, 2025"
+    relationship: "independently-proves"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      States all six divisibility conjectures proved via Legendre factorial
+      valuations and Landau's step function Delta(x) = floor(8x) + floor(x) - floor(4x) - floor(3x) - floor(2x).
+  - title: "OEIS Open: How many conjectures can language models turn into theorems?"
+    authors: ["T. Adamczewski"]
+    id: "arXiv:2608.11941"
+    type: "preprint"
+    location: "arXiv:2608.11941 [cs.AI] (2026)"
+    relationship: "other"
+    license: "unknown"
+    author_endorsement: "not-contacted"
+    note: >-
+      Reports resolution of Bala's descending-product conjecture; our Lean proof was developed independently.
+  - title: "FormalConjectures/OEIS/211420.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/5df6107b116f0228108cccd7ef0a8158c8aa7234/FormalConjectures/OEIS/211420.lean"
+    type: "formalization"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Definitions and all six theorem statements copied verbatim.
+
+related_formalizations:
+  - id: "https://github.com/anshM123/OEIS-A211420"
+    relationship: "independent"
+    note: >-
+      Independent unindexed Lean 4 formalization linked in FormalConjectures; not used.
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Uses FormalConjectures/OEIS/211420.lean (Apache-2.0) verbatim.
+
+status:
+  scope: >-
+    Proves all six research-solved theorems (conjecture_1 through conjecture_6) in
+    FormalConjectures/OEIS/211420.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OeisA211420.conjecture_4"
+      file: "OeisPalomar/A211420/Solution.lean"
+    - declaration: "OeisA211420.conjecture_6"
+      file: "OeisPalomar/A211420/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "Gemini web app in Task mode with local Lake and Comparator verification"
+      tool_setup: >-
+        An AI coding agent formalized Legendre factorial valuation bounds on the
+        step function Delta(n, q) and verified all six theorems with lake comparator.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Complete Palomar entry for FormalConjectures/OEIS/211420.lean.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced by an AI coding agent and mechanically verified via lake comparator.
+
+fidelity:
+  divergences: >-
+    None in the statements: a, oddDescendingProduct, and conjecture_1..6 match
+    FormalConjectures/OEIS/211420.lean character-for-character.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Checked textually and with lake comparator (Lean, NanoDa, con-ron).
+
+alignment:
+  namespace: "OeisA211420"
+  statements:
+    - source: "Peter Bala (OEIS A211420, Aug 26, 2025); FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_1"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211420, Aug 26, 2025); FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_2"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala and Z.-W. Sun; FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_3"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211420, Aug 26, 2025); FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_4"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211420, Aug 26, 2025); FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_5"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211420, Aug 26, 2025); FormalConjectures/OEIS/211420.lean"
+      lean: "OeisA211420.conjecture_6"
+      module: "OeisPalomar.A211420.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+
+acknowledgements: >-
+  Mathlib; Peter Bala; Zhi-Wei Sun; T. Adamczewski; OEIS Foundation;
+  google-deepmind/formal-conjectures.

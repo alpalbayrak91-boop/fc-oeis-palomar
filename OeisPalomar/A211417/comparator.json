@@ -1,0 +1,20 @@
+{
+  "challenge_module": "OeisPalomar.A211417.Challenge",
+  "solution_module": "OeisPalomar.A211417.Solution",
+  "theorem_names": [
+    "OeisA211417.thirty_mul_sub_one_dvd_a",
+    "OeisA211417.seven_mul_a_dvd_two_mul_add_one",
+    "OeisA211417.a_dvd_three_mul_add_one",
+    "OeisA211417.a_dvd_five_mul_add_one",
+    "OeisA211417.forty_two_mul_a_dvd_product",
+    "OeisA211417.general_divisibility",
+    "OeisA211417.supercongruence",
+    "OeisA211417.bala_general_supercongruence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

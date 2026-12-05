@@ -1,0 +1,170 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A211417: Bala's Divisibility Conjectures and General p^(3k) Supercongruences"
+  description: >-
+    Lean 4 formalization of all seven solved theorems in
+    FormalConjectures/OEIS/211417.lean for Chebyshev's integral factorial ratio
+    a(n) = (30n)! * n! / ((15n)! * (10n)! * (6n)!), together with an unconditional
+    proof of Peter Bala's January 24, 2020 general supercongruence conjecture
+    (bala_general_supercongruence): for every prime p >= 5, positive integer k,
+    and arbitrary multiplier n >= 0, p^(3k) divides a(n * p^k) - a(n * p^(k - 1)).
+    Specializing n = 1 recovers OeisA211417.supercongruence, while Landau step-function
+    unit-class rigidity modulo 30 proves thirty_mul_sub_one_dvd_a,
+    seven_mul_a_dvd_two_mul_add_one, a_dvd_three_mul_add_one, a_dvd_five_mul_add_one,
+    forty_two_mul_a_dvd_product, and general_divisibility.
+  authors: ["Alp Albayrak"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Alp Albayrak"]
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11B65", "11A07"]
+
+sources:
+  - title: "OEIS A211417: (30n)! * n! / ((15n)! * (10n)! * (6n)!)"
+    contributors:
+      - name: "Peter Bala"
+        role: "conjecture-author"
+    id: "https://oeis.org/A211417"
+    type: "other"
+    location: "Comments, January 24, 2020 and August 28, 2025"
+    relationship: "independently-proves"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      States both the August 28, 2025 divisibility conjectures and the January 24,
+      2020 p^(3k) supercongruences for a(p^k) and more generally a(n * p^k).
+  - title: "Wolstenholme's theorem: Its Generalizations and Extensions in the last hundred and fifty years (1862-2012)"
+    authors: ["Romeo Mestrovic"]
+    id: "arXiv:1111.3057"
+    type: "preprint"
+    location: "arXiv:1111.3057 [math.NT] (2011), Eq. (39), p. 12"
+    relationship: "adapts"
+    license: "unknown"
+    author_endorsement: "n/a"
+    note: >-
+      Kazandzidis's congruence C(m * p, r * p) == C(m, r) (mod p^3 * m * r * (m - r) * C(m, r))
+      for p >= 5; our Lean proof adapts ZMod (p^(3k)) polynomial Newton identities
+      on non-multiples of p to lift directly to arbitrary n * p^k.
+  - title: "FormalConjectures/OEIS/211417.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/5df6107b116f0228108cccd7ef0a8158c8aa7234/FormalConjectures/OEIS/211417.lean"
+    type: "formalization"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Definitions a, coprimeIndices, and divisorProduct and the seven FormalConjectures
+      theorem statements copied verbatim; bala_general_supercongruence formalizes
+      the general n * p^k conjecture quoted in the supercongruence docstring.
+
+related_formalizations:
+  - id: "https://github.com/KitaKen1/oeis-a211417"
+    relationship: "independent"
+    note: >-
+      Independent unindexed Lean 4 proofs of four linear divisibility cases.
+  - id: "https://github.com/niketp03/atlas-fc-verified"
+    relationship: "independent"
+    note: >-
+      Independent unindexed Lean 4 proof of the n = 1 supercongruence case derived
+      from facebookresearch/atlas-lean; does not prove bala_general_supercongruence.
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Uses FormalConjectures/OEIS/211417.lean (Apache-2.0) verbatim.
+
+status:
+  scope: >-
+    Proves all seven solved declarations in FormalConjectures/OEIS/211417.lean plus
+    Peter Bala's general n * p^k supercongruence (bala_general_supercongruence) and
+    its p-adic valuation boost (OeisA211417Bala.bala_padic_boost_supercongruence).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OeisA211417.bala_general_supercongruence"
+      file: "OeisPalomar/A211417/Solution.lean"
+    - declaration: "OeisA211417.supercongruence"
+      file: "OeisPalomar/A211417/Solution.lean"
+    - declaration: "OeisA211417.general_divisibility"
+      file: "OeisPalomar/A211417/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "Gemini web app in Task mode with local Lake and Comparator verification"
+      tool_setup: >-
+        An AI coding agent formalized both the Landau step-function valuation engine
+        for divisorProduct and the ZMod (p^(3k)) Newton-identity lifting for
+        non-multiples of p, verifying all eight theorems with lake comparator.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Combined all seven solved declarations in FormalConjectures/OEIS/211417.lean
+        with Peter Bala's open general n * p^k supercongruence.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced by an AI coding agent and mechanically verified via lake comparator.
+
+fidelity:
+  divergences: >-
+    None in the upstream statements: a, coprimeIndices, divisorProduct, and all seven
+    FormalConjectures theorems match FormalConjectures/OEIS/211417.lean verbatim;
+    bala_general_supercongruence adds the arbitrary-n generalization.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Checked textually and with lake comparator (Lean, NanoDa, con-ron).
+
+alignment:
+  namespace: "OeisA211417"
+  statements:
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.thirty_mul_sub_one_dvd_a"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.seven_mul_a_dvd_two_mul_add_one"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.a_dvd_three_mul_add_one"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.a_dvd_five_mul_add_one"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.forty_two_mul_a_dvd_product"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Aug 28, 2025); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.general_divisibility"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Jan 24, 2020); Mestrovic (2011); FormalConjectures/OEIS/211417.lean"
+      lean: "OeisA211417.supercongruence"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Peter Bala (OEIS A211417, Jan 24, 2020, general n * p^k conjecture)"
+      lean: "OeisA211417.bala_general_supercongruence"
+      module: "OeisPalomar.A211417.Solution"
+      status: "proved"
+      note: "Unconditional proof for all n, prime p >= 5, and k >= 1."
+
+acknowledgements: >-
+  Mathlib; Peter Bala; Romeo Mestrovic; Pafnuty Chebyshev; OEIS Foundation;
+  google-deepmind/formal-conjectures.

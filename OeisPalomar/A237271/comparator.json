@@ -1,0 +1,19 @@
+{
+  "challenge_module": "OeisPalomar.A237271.Challenge",
+  "solution_module": "OeisPalomar.A237271.Solution",
+  "theorem_names": [
+    "OeisA237271.conjecture_2",
+    "OeisA237271.conjecture_1",
+    "OeisA237271.a_odd_prime_pow",
+    "OeisA237271.conjecture_3",
+    "OeisA237271.conjecture_4",
+    "OeisA237271.conjecture_5",
+    "OeisA237271.observation_carmichael"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,159 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A237271: Symmetric Representation of sigma(n), 2-Dense Divisor Sublists, and Parity"
+  description: >-
+    Lean 4 formalization of all seven research-solved statements in
+    FormalConjectures/OEIS/237271.lean on Omar E. Pol's sequence A237271 counting
+    parts in the symmetric representation of sigma(n): equivalence with maximal
+    2-dense divisor sublists (conjecture_2 and conjecture_3), the odd-divisor
+    difference identity a(n) = A001227(n) - A239657(n) (conjecture_1, proved
+    informally by Hartmut F. W. Hoft), the odd prime-power formula a(p^k) = k + 1
+    (a_odd_prime_pow), oddness on squares a(n^2) and hexagonal numbers a(n(2n - 1))
+    via divisor-complement involution (conjecture_4 and conjecture_5), and
+    a(k) >= 3 for every Carmichael number k (observation_carmichael).
+  authors: ["Alp Albayrak"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Alp Albayrak"]
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A25", "11A51"]
+
+sources:
+  - title: "OEIS A237271: Number of parts in the symmetric representation of sigma(n)"
+    contributors:
+      - name: "Omar E. Pol"
+        role: "conjecture-author"
+      - name: "Hartmut F. W. Hoft"
+        role: "other"
+    id: "https://oeis.org/A237271"
+    type: "other"
+    location: "Comments and formulas (2014-2025)"
+    relationship: "independently-proves"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Records Omar E. Pol's conjectures and Hartmut F. W. Hoft's formulas.
+  - title: "Advancing Mathematics Research with AI-Driven Formal Proof Search"
+    authors: ["George Tsoukalas"]
+    id: "arXiv:2605.22763"
+    type: "preprint"
+    location: "arXiv:2605.22763 (2026)"
+    relationship: "other"
+    license: "unknown"
+    author_endorsement: "not-contacted"
+    note: >-
+      Cited in FormalConjectures for conjecture_2; our Lean proof was developed independently.
+  - title: "FormalConjectures/OEIS/237271.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/5df6107b116f0228108cccd7ef0a8158c8aa7234/FormalConjectures/OEIS/237271.lean"
+    type: "formalization"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      All helper definitions and all seven theorem statements copied verbatim.
+
+related_formalizations:
+  - id: "https://github.com/anatoliiohorodnyk/lean-fc-proofs"
+    relationship: "independent"
+    note: >-
+      Independent unindexed Lean 4 proofs of conjecture_1, a_odd_prime_pow, and observation_carmichael.
+  - id: "https://github.com/KitaKen1/oeis-a237271-square-hexagonal-parity"
+    relationship: "independent"
+    note: >-
+      Independent unindexed Lean 4 proofs of conjecture_4 and conjecture_5.
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Uses FormalConjectures/OEIS/237271.lean and Carmichael.lean (Apache-2.0) verbatim.
+
+status:
+  scope: >-
+    Proves all seven solved declarations in FormalConjectures/OEIS/237271.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OeisA237271.conjecture_2"
+      file: "OeisPalomar/A237271/Solution.lean"
+    - declaration: "OeisA237271.conjecture_1"
+      file: "OeisPalomar/A237271/Solution.lean"
+    - declaration: "OeisA237271.conjecture_4"
+      file: "OeisPalomar/A237271/Solution.lean"
+    - declaration: "OeisA237271.conjecture_5"
+      file: "OeisPalomar/A237271/Solution.lean"
+    - declaration: "OeisA237271.observation_carmichael"
+      file: "OeisPalomar/A237271/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "Gemini web app in Task mode with local Lake and Comparator verification"
+      tool_setup: >-
+        An AI coding agent formalized sorted divisor jump bijections, symmetric
+        jump-index involution, and odd-composite Carmichael bounds on Lean v4.37.0-rc1.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Unified all seven solved theorems of FormalConjectures/OEIS/237271.lean.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced by an AI coding agent and mechanically verified via lake comparator.
+
+fidelity:
+  divergences: >-
+    None in the statements: IsCarmichael, a, sortedDivisorsList, num2DenseSublists,
+    A001227, A239657, and all seven theorems match FormalConjectures verbatim.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Checked textually and with lake comparator (Lean, NanoDa, con-ron).
+
+alignment:
+  namespace: "OeisA237271"
+  statements:
+    - source: "Omar E. Pol (OEIS A237271); FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.conjecture_2"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Omar E. Pol and Hartmut F. W. Hoft; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.conjecture_1"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Hartmut F. W. Hoft; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.a_odd_prime_pow"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Omar E. Pol; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.conjecture_3"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Omar E. Pol; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.conjecture_4"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Omar E. Pol; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.conjecture_5"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+    - source: "Omar E. Pol; FormalConjectures/OEIS/237271.lean"
+      lean: "OeisA237271.observation_carmichael"
+      module: "OeisPalomar.A237271.Solution"
+      status: "proved"
+      note: "Identical to FormalConjectures."
+
+acknowledgements: >-
+  Mathlib; Omar E. Pol; Hartmut F. W. Hoft; OEIS Foundation;
+  google-deepmind/formal-conjectures.
