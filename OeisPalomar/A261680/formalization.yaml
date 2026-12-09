@@ -1,0 +1,119 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A261680: Every Natural Number is the Sum of Four Binary Palindromes"
+  description: >-
+    Lean 4 formalization of the Rajasekaran-Shallit-Smith (2017, arXiv:1706.10206) theorem
+    for OEIS A261680 (OeisA261680.conjecture in FormalConjectures/OEIS/261680.lean): for
+    every natural number n, a(n) > 0 where a(n) counts ordered quadruples (u, v, w, x) of
+    base-2 palindromes summing to n. The proof establishes that every odd integer is a sum
+    of three binary palindromes via coupled dyadic interval coverings R_cover and S_cover,
+    using 0 sorry, 0 native_decide, 7 small finite decide checks on base constants, and
+    only Lean's standard axioms [propext, Classical.choice, Quot.sound].
+  authors:
+    - "Alp Albayrak"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Alp Albayrak"
+
+classification:
+  arxiv: ["math.NT", "cs.FL"]
+  msc2020: ["11A63", "11B13"]
+
+sources:
+  - title: "Sums of Palindromes: an Approach via Nested-Word Automata"
+    authors:
+      - "Aayush Rajasekaran"
+      - "Jeffrey Shallit"
+      - "Tim Smith"
+    id: "https://arxiv.org/abs/1706.10206"
+    type: "paper"
+    location: "Theorem 4 / Binary palindrome representation"
+    relationship: "independently-proves"
+    license: "arXiv.org perpetual non-exclusive license"
+    author_endorsement: "not-contacted"
+    note: >-
+      Establishes via nested-word automata that every natural number is a sum of at most
+      four binary palindromes; the Lean proof uses an elementary dyadic interval-covering
+      induction instead of automata decision procedures.
+  - title: "OEIS A261680: Number of ways to write n as an ordered sum of 4 binary palindromes"
+    id: "https://oeis.org/A261680"
+    type: "other"
+    location: "Main sequence entry and comments"
+    relationship: "other"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Original OEIS sequence entry conjecturing a(n) > 0 for all n >= 0.
+  - title: "FormalConjectures/OEIS/261680.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/bb62a851667e87cea0d288363166dd4931ef14bf/FormalConjectures/OEIS/261680.lean"
+    type: "formalization"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Definitions isBinaryPalindrome and a and theorem statement OeisA261680.conjecture
+      in Challenge.lean and Solution.lean match this file verbatim.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Uses FormalConjectures/OEIS/261680.lean (Apache-2.0) verbatim.
+
+status:
+  scope: >-
+    Proves OeisA261680.conjecture unconditionally for all n : Nat.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "OeisA261680.conjecture"
+      file: "OeisPalomar/A261680/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "AlpLab MASA-4 COI=0 referee verification and Lean v4.37.0-rc1 kernel check"
+      tool_setup: >-
+        AI coding and referee agents produced the dyadic interval-covering proof, added
+        Palomar v0.4 module headers and metadata, and verified compilation with
+        lean --trust=0 -DwarningAsError=true and independent Python exhaustive checks.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "0.0000 USD"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Prepared and COI=0 audited as a standalone Palomar v0.4 formalization for
+        FormalConjectures/OEIS/261680.lean.
+  spend_usd: "0.0000 USD"
+  notes: >-
+    Produced and independently audited by AI agents with mechanical verification under
+    Lean v4.37.0-rc1 (--trust=0 -DwarningAsError=true). The human author directed the
+    work and maintains the repository.
+
+fidelity:
+  divergences: >-
+    None in definitions or statement: isBinaryPalindrome, a, and conjecture match
+    FormalConjectures/OEIS/261680.lean character-for-character.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Independently verified by AlpLab COI=0 referee audit (live GitHub collision check,
+    exhaustive Python check for n=0..10000, check-lean-sources.py, and Lean --trust=0).
+
+alignment:
+  namespace: "OeisA261680"
+  statements:
+    - source: "Rajasekaran-Shallit-Smith (2017, arXiv:1706.10206); FormalConjectures/OEIS/261680.lean"
+      lean: "OeisA261680.conjecture"
+      module: "OeisPalomar.A261680.Solution"
+      status: "proved"
+      note: "Identical to OeisA261680.conjecture in google-deepmind/formal-conjectures."
+
+acknowledgements: >-
+  Mathlib; Aayush Rajasekaran, Jeffrey Shallit, and Tim Smith; OEIS Foundation;
+  google-deepmind/formal-conjectures.
