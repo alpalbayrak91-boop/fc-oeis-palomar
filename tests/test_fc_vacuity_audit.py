@@ -9,13 +9,12 @@ import tempfile
 import unittest
 
 _HERE = Path(__file__).resolve().parent
-_CANDIDATES = [_HERE.parent / "tools", _HERE / "tools", _HERE]
-for _p in _CANDIDATES:
-    if (_p / "fc_vacuity_audit.py").exists() and str(_p) not in sys.path:
-        sys.path.insert(0, str(_p))
+for _root in (_HERE.parent, _HERE):
+    if (_root / "tools" / "fc_vacuity_audit.py").exists() and str(_root) not in sys.path:
+        sys.path.insert(0, str(_root))
         break
 
-from fc_vacuity_audit import SCHEMA_VERSION, audit_lean_source, main, strip_lean_comments
+from tools.fc_vacuity_audit import SCHEMA_VERSION, audit_lean_source, main, strip_lean_comments
 
 
 class TestFcVacuityAuditV14(unittest.TestCase):
@@ -204,7 +203,7 @@ class TestFcVacuityAuditV14(unittest.TestCase):
 
 
     def test_kural3_zero_chr36_hygiene(self):
-        import fc_vacuity_audit as _mod
+        import tools.fc_vacuity_audit as _mod
         self.assertEqual(Path(_mod.__file__).read_bytes().count(36), 0)
         self.assertEqual(Path(__file__).read_bytes().count(36), 0)
 
