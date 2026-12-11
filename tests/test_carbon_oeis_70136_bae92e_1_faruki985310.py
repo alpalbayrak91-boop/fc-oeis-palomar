@@ -1,15 +1,25 @@
+import importlib.util
 import pathlib
 import sys
 import unittest
 
 THIS_DIR = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = THIS_DIR.parent
-for candidate_dir in (REPO_ROOT / "oeis_hakem", THIS_DIR):
-    if (candidate_dir / "carbon_coi0_verify_oeis_70136_bae92e_1_faruki985310.py").exists():
-        sys.path.insert(0, str(candidate_dir))
-        break
-
-import carbon_coi0_verify_oeis_70136_bae92e_1_faruki985310 as verifier
+VERIFIER_PATH = next(
+    p
+    for p in (
+        REPO_ROOT / "oeis_hakem" / "carbon_coi0_verify_oeis_70136_bae92e_1_faruki985310.py",
+        THIS_DIR / "carbon_coi0_verify_oeis_70136_bae92e_1_faruki985310.py",
+    )
+    if p.exists()
+)
+_SPEC = importlib.util.spec_from_file_location(
+    "carbon_coi0_verify_oeis_70136_bae92e_1_faruki985310", VERIFIER_PATH
+)
+assert _SPEC is not None and _SPEC.loader is not None
+verifier = importlib.util.module_from_spec(_SPEC)
+sys.modules[_SPEC.name] = verifier
+_SPEC.loader.exec_module(verifier)
 
 
 class TestCarbonOeis70136Bae92e1(unittest.TestCase):
