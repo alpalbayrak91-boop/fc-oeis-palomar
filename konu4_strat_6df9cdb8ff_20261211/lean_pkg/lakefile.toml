@@ -1,0 +1,15 @@
+name = "nanobelt_strat_6df9cdb8ff"
+version = "0.1.0"
+defaultTargets = ["Konu10NanobeltPlasticTwist", "Konu10NanobeltPlasticTwistCarbon", "Konu10NanobeltMod8AndSignInvariants"]
+
+[[lean_lib]]
+name = "Konu10NanobeltPlasticTwist"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Konu10NanobeltPlasticTwistCarbon"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Konu10NanobeltMod8AndSignInvariants"
+srcDir = "src"

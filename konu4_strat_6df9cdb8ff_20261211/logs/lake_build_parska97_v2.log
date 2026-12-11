@@ -1,0 +1,40 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+ℹ [2/10] Replayed Konu10NanobeltPlasticTwist
+info: src/Konu10NanobeltPlasticTwist.lean:103:0: 'Konu10NanobeltPlasticTwist.plastic_poly_factor' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwist.lean:104:0: 'Konu10NanobeltPlasticTwist.plastic_root_annihilates' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwist.lean:105:0: 'Konu10NanobeltPlasticTwist.plastic_cos_angle_cross_mul' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwist.lean:106:0: 'Konu10NanobeltPlasticTwist.charpoly_recurrence_all_n' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwist.lean:107:0: 'Konu10NanobeltPlasticTwist.twist_defect_always_even' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwist.lean:108:0: 'Konu10NanobeltPlasticTwist.antisym_seq_rec' does not depend on any axioms
+ℹ [5/10] Replayed Konu10NanobeltPlasticTwistCarbon
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:879:0: 'Konu10NanobeltPlasticTwistCarbon.trace_T9_decomposition' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:880:0: 'Konu10NanobeltPlasticTwistCarbon.trace_P9_T9_decomposition' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:881:0: 'Konu10NanobeltPlasticTwistCarbon.nanobelt_twist_defect_exact' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:882:0: 'Konu10NanobeltPlasticTwistCarbon.nanobelt_cyl_ne_mobius_all_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:883:0: 'Konu10NanobeltPlasticTwistCarbon.antisym_mod4_period7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:884:0: 'Konu10NanobeltPlasticTwistCarbon.antisym_seq_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:885:0: 'Konu10NanobeltPlasticTwistCarbon.twist_defect_not_div8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:886:0: 'Konu10NanobeltPlasticTwistCarbon.antisym_four_step_identity' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:887:0: 'Konu10NanobeltPlasticTwistCarbon.antisym_infinitely_often_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:888:0: 'Konu10NanobeltPlasticTwistCarbon.antisym_infinitely_often_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:889:0: 'Konu10NanobeltPlasticTwistCarbon.sym_open_polyacene_cross_law' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltPlasticTwistCarbon.lean:890:0: 'Konu10NanobeltPlasticTwistCarbon.plastic_poly_factor' depends on axioms: [propext, Quot.sound]
+ℹ [8/10] Built Konu10NanobeltMod8AndSignInvariants (5.6s)
+info: src/Konu10NanobeltMod8AndSignInvariants.lean:104:0: 'Konu10NanobeltMod8AndSignInvariants.antisym_mod8_period14' depends on axioms: [propext, Quot.sound]
+info: src/Konu10NanobeltMod8AndSignInvariants.lean:105:0: 'Konu10NanobeltMod8AndSignInvariants.antisym_mod8_never_0_4_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/Konu10NanobeltMod8AndSignInvariants.lean:106:0: 'Konu10NanobeltMod8AndSignInvariants.twist_defect_mod16_never_0_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/Konu10NanobeltMod8AndSignInvariants.lean:107:0: 'Konu10NanobeltMod8AndSignInvariants.antisym_ne_zero_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/Konu10NanobeltMod8AndSignInvariants.lean:108:0: 'Konu10NanobeltMod8AndSignInvariants.antisym_seven_step_mod4' depends on axioms: [propext, Quot.sound]
+Build completed successfully (10 jobs).
+LAKE_EXIT=0

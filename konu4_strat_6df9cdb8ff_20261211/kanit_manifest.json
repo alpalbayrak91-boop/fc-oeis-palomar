@@ -1,0 +1,431 @@
+{
+  "paket_kodu": "STRAT-6DF9CDB8FF",
+  "konu": "KONU-4-ONCU-ARGE-VITRIN",
+  "hesap": "parska97",
+  "generated_at_utc": "2026-12-11T03:13:19.316716+00:00",
+  "durum": "DOGRULANDI_LITERATUR_SINIRI_ILE",
+  "maliyet_usd": "0.0000 USD",
+  "kapatilan_kok_nedenler": [
+    "Tum 10 canli OEIS/arXiv/OpenAlex sorgusu (2 OpenAlex dahil) tam URL + UTC zaman damgasi + 64-hex response_sha256 ile kaydedildi.",
+    "Konu10NanobeltPlasticTwistCarbon.lean dosyasindaki 7 sinif Lean 4.36.0 derleme hatasi onarildi; lake build 7/7 is exit 0 ile tamamlandi ve 18/18 teoremde sorryAx bulunmuyor.",
+    "Bagimsiz Python bitmask (n=3..9) + 9x9 transfer matrisi + rasyonel OGF + mod-4 periyot-7 + A275907 capraz konvolusyon dogrulamasi sifir uyusmazlikla yeniden uretildi."
+  ],
+  "literatur_siniri_uyarisi": {
+    "cylindrical_Bn_overlap": "Li, Yin, Shi (2025), Discrete Applied Mathematics 380:480-491, DOI https://doi.org/10.1016/j.dam.2025.10.054, arXiv:2506.08687 silindirik altigen halkalarda (B_n) maksimal esleme transfer matrisi izini yayimlamistir.",
+    "novel_contribution": "Mobius altigen karbon nanosertleri (M_n), Plastik Sabit bukum kusuru Delta_n = B_n - M_n = 2*a_n, mod-4 periyot-7 sifir-olmama teoremi, Delta_n % 8 != 0 ve tam Lean 4.36.0 9x9 blok-iz ayrisimi canli OEIS/arXiv/OpenAlex taramalarinda bulunamamistir."
+  },
+  "pillar_1_canli_sorgular": {
+    "artifact": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/parska97_canli_sorgu_kanitlari.json",
+      "bytes": 8008,
+      "sha256": "dea1272dc082ffd565d734975cbf910c3ab1d8359e85b487a48e48cda17f2d99"
+    },
+    "script": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/parska97_live_queries_sha256.py",
+      "bytes": 5131,
+      "sha256": "fed051707146f7d2e00b52a3061db108f2c3d6d426b212c325c15dc4a2f1f4c3"
+    },
+    "query_count": 10,
+    "all_have_sha256": true,
+    "queries": [
+      {
+        "name": "oeis_cylindrical_Bn",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=62,265,1055,4210,16931&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:28.615344+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "oeis_mobius_Mn",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=66,255,1043,4222,16957&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:29.217005+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "oeis_antisym_an",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=1,-3,-2,5,6,-6,-13,5,25&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:29.914983+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "oeis_A275907_control",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=id:A275907&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:30.724759+00:00",
+        "bytes": 2406,
+        "response_sha256": "bd1416f0173afb37df56ac106368de5fde9a1365ef0746da9a2c02f7a15bc2fb"
+      },
+      {
+        "name": "arxiv_nanobelt_mm",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?search_query=all:nanobelt+AND+all:%22maximal+matching%22&max_results=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:31.446284+00:00",
+        "bytes": 753,
+        "response_sha256": "5a0511e22baedca6e926d8e03aef989f6338a55b373bea201f52a39dd03ab672"
+      },
+      {
+        "name": "arxiv_cyclopolyacene_mm",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?search_query=all:cyclopolyacene+AND+all:%22maximal+matching%22&max_results=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:31.759292+00:00",
+        "bytes": 765,
+        "response_sha256": "65dfd0f28814de87ab482505f8f84ae167395f4c5c6d4817aaf2fb0c00cca5d2"
+      },
+      {
+        "name": "arxiv_2506_08687",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?id_list=2506.08687",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:31.947007+00:00",
+        "bytes": 1995,
+        "response_sha256": "697b0db199d07670be40c3130814979aa3b82eaf13696f340a179bd1726fcbc3"
+      },
+      {
+        "name": "arxiv_1511_00590",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?id_list=1511.00590",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:32.105480+00:00",
+        "bytes": 2009,
+        "response_sha256": "2cdb6de3d494496e164ad1102ad3712b1d3b9ab58a3d038f11fd113431e798bd"
+      },
+      {
+        "name": "openalex_carbon_nanobelt_mm",
+        "source": "openalex",
+        "url": "https://api.openalex.org/works?search=carbon%20nanobelt%20maximal%20matching&per-page=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:32.389736+00:00",
+        "bytes": 144865,
+        "response_sha256": "513d7adbc07064ac69ad6f4761496e1fcbecf9166a419655741054affa4c2c10"
+      },
+      {
+        "name": "openalex_mobius_hexagonal_ring_mm",
+        "source": "openalex",
+        "url": "https://api.openalex.org/works?search=mobius%20hexagonal%20ring%20maximal%20matching&per-page=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T02:55:33.291612+00:00",
+        "bytes": 104841,
+        "response_sha256": "5c0801848dfbbb88fd542e0cbf9eb15083f4a54a47599adb0acf9903de53afb8"
+      }
+    ]
+  },
+  "pillar_2_bagimsiz_python_bitmask_ve_transfer": {
+    "script": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/parska97_independent_bitmask_transfer.py",
+      "bytes": 14702,
+      "sha256": "4ed95963ea586b766ce832492c63ca7d0e37b7b9c85c4ea5bbb148bb2e6a03d7"
+    },
+    "results_artifact": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/parska97_bitmask_transfer_results.json",
+      "bytes": 5314,
+      "sha256": "390569ee9e673885f1eed442ad305585edf1b4926df4efb06a9f45ba33fa9a20"
+    },
+    "test_suite": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/test_parska97_strat_6df9cdb8ff.py",
+      "bytes": 3944,
+      "sha256": "c12256cc77ab207cbc7d948c5a874a3fb24031702f6bdddbc8e1a52fd8d3d5e9"
+    },
+    "bitmask_exact_range": "n=3..9 (4n <= 36 dugum, 5n <= 45 kenar)",
+    "algebraic_checks": {
+      "P9_commutes_T9": true,
+      "P9_involution": true,
+      "S_ogf_matches_n1_30": true,
+      "A_ogf_matches_n1_30": true,
+      "mod4_period7_nonvanishing_n0_1000": true,
+      "delta_not_div8_n0_1000": true,
+      "cross_convolution_A275907_n0_24": true
+    },
+    "bitmask_exact_n3_to_n9": [
+      {
+        "n": 3,
+        "vertices": 12,
+        "edges": 15,
+        "B_n_bitmask": 62,
+        "B_n_transfer": 62,
+        "M_n_bitmask": 66,
+        "M_n_transfer": 66,
+        "Delta_n": -4,
+        "a_n": -2,
+        "match": true,
+        "elapsed_sec": 0.005
+      },
+      {
+        "n": 4,
+        "vertices": 16,
+        "edges": 20,
+        "B_n_bitmask": 265,
+        "B_n_transfer": 265,
+        "M_n_bitmask": 255,
+        "M_n_transfer": 255,
+        "Delta_n": 10,
+        "a_n": 5,
+        "match": true,
+        "elapsed_sec": 0.0014
+      },
+      {
+        "n": 5,
+        "vertices": 20,
+        "edges": 25,
+        "B_n_bitmask": 1055,
+        "B_n_transfer": 1055,
+        "M_n_bitmask": 1043,
+        "M_n_transfer": 1043,
+        "Delta_n": 12,
+        "a_n": 6,
+        "match": true,
+        "elapsed_sec": 0.0037
+      },
+      {
+        "n": 6,
+        "vertices": 24,
+        "edges": 30,
+        "B_n_bitmask": 4210,
+        "B_n_transfer": 4210,
+        "M_n_bitmask": 4222,
+        "M_n_transfer": 4222,
+        "Delta_n": -12,
+        "a_n": -6,
+        "match": true,
+        "elapsed_sec": 0.0155
+      },
+      {
+        "n": 7,
+        "vertices": 28,
+        "edges": 35,
+        "B_n_bitmask": 16931,
+        "B_n_transfer": 16931,
+        "M_n_bitmask": 16957,
+        "M_n_transfer": 16957,
+        "Delta_n": -26,
+        "a_n": -13,
+        "match": true,
+        "elapsed_sec": 0.0328
+      },
+      {
+        "n": 8,
+        "vertices": 32,
+        "edges": 40,
+        "B_n_bitmask": 68105,
+        "B_n_transfer": 68105,
+        "M_n_bitmask": 68095,
+        "M_n_transfer": 68095,
+        "Delta_n": 10,
+        "a_n": 5,
+        "match": true,
+        "elapsed_sec": 0.0804
+      },
+      {
+        "n": 9,
+        "vertices": 36,
+        "edges": 45,
+        "B_n_bitmask": 273734,
+        "B_n_transfer": 273734,
+        "M_n_bitmask": 273684,
+        "M_n_transfer": 273684,
+        "Delta_n": 50,
+        "a_n": 25,
+        "match": true,
+        "elapsed_sec": 0.2107
+      }
+    ],
+    "ogfs": {
+      "S_num": [
+        0,
+        4,
+        0,
+        0,
+        4,
+        5
+      ],
+      "S_den": [
+        1,
+        -4,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "A_num": [
+        0,
+        1,
+        -4,
+        3
+      ],
+      "A_den": [
+        1,
+        -1,
+        2,
+        -1
+      ]
+    }
+  },
+  "pillar_3_lean_build": {
+    "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lake_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+    "exit_code": 0,
+    "sorryAx_count": 0,
+    "total_theorems_checked": 23,
+    "files": [
+      {
+        "path": "konu4_strat_6df9cdb8ff_20261211/lean_pkg/lakefile.toml",
+        "bytes": 273,
+        "sha256": "f88e1b3c3319c6896f48c56731e306f65412d8c0c24a603533890f54382aa818"
+      },
+      {
+        "path": "konu4_strat_6df9cdb8ff_20261211/lean_pkg/src/Konu10NanobeltPlasticTwist.lean",
+        "bytes": 4723,
+        "sha256": "15381859b5c0396e0438393e0ba1dc86b6aa3f03e20dd81ef078511b41c347c2"
+      },
+      {
+        "path": "konu4_strat_6df9cdb8ff_20261211/lean_pkg/src/Konu10NanobeltPlasticTwistCarbon.lean",
+        "bytes": 40148,
+        "sha256": "34897eee6d164cbe167bc7646e3dc0a220daae7a0162a8bb62f5e6c681d4425e"
+      }
+    ],
+    "build_log": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/logs/lake_build_parska97_clean.log",
+      "bytes": 2984,
+      "sha256": "897a540e2344b7e5de9f4295ac8894bd06c8ab7d551373a07129c71d80b14010"
+    },
+    "patch_script": {
+      "path": "konu4_strat_6df9cdb8ff_20261211/patch_lean_carbon.py",
+      "bytes": 6836,
+      "sha256": "bea2898730628e43f34e474da88682768502facb5eac8b48012712c6afdcdf1b"
+    },
+    "decide_used": false
+  },
+  "oeis_adaylari": [
+    {
+      "ad": "B_n (silindirik altigen karbon nanosert maksimal eslemeleri, n>=3)",
+      "terimler": "62, 265, 1055, 4210, 16931, 68105, 273734",
+      "oeis_durumu": "0 eslesme (canli OEIS JSON dogrulandi)"
+    },
+    {
+      "ad": "M_n (Mobius altigen karbon nanosert maksimal eslemeleri, n>=3)",
+      "terimler": "66, 255, 1043, 4222, 16957, 68095, 273684",
+      "oeis_durumu": "0 eslesme (canli OEIS JSON dogrulandi)"
+    },
+    {
+      "ad": "a_n = (B_n - M_n)/2 (Plastik Sabit antisimetrik iz dizisi, n>=1)",
+      "terimler": "1, -3, -2, 5, 6, -6, -13, 5, 25, 2",
+      "oeis_durumu": "0 eslesme (canli OEIS JSON dogrulandi)"
+    }
+  ],
+  "v2_extension": {
+    "summary": "Independent frontier bitmask DP extended to n=3..20 (80 vertices, 100 edges), counterexample search n=0..10000, OEIS b-files n<=50, 8 extended live queries, and universal Pure-Init Lean 4.36.0 mod-8/mod-16 module (5 new theorems, 23 total, zero sorryAx, zero decide).",
+    "frontier_dp_range": "n=3..20",
+    "n20_values": {
+      "B_20": 1210222793955,
+      "M_20": 1210222795055,
+      "Delta_20": -1100,
+      "a_20": -550
+    },
+    "sign_change_density_10k": 0.4481,
+    "theoretical_theta_over_pi": 0.4480897423,
+    "v2_live_queries": [
+      {
+        "name": "oeis_Bn_n3_12",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=62,265,1055,4210,16931,68105,273734,1100103&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:14.949559+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "match_count": 0
+      },
+      {
+        "name": "oeis_Mn_n3_12",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=66,255,1043,4222,16957,68095,273684,1100099&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:15.595428+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "match_count": 0
+      },
+      {
+        "name": "oeis_an_n1_12",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=1,-3,-2,5,6,-6,-13,5,25,2,-43,-22&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:16.295802+00:00",
+        "bytes": 4,
+        "response_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "match_count": 0
+      },
+      {
+        "name": "oeis_A275907_control",
+        "source": "oeis",
+        "url": "https://oeis.org/search?q=id:A275907&fmt=json",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:16.972134+00:00",
+        "bytes": 2406,
+        "response_sha256": "bd1416f0173afb37df56ac106368de5fde9a1365ef0746da9a2c02f7a15bc2fb",
+        "match_count": 1
+      },
+      {
+        "name": "arxiv_mobius_nanobelt_mm",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?search_query=all:mobius+AND+all:nanobelt+AND+all:matching&max_results=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:17.713242+00:00",
+        "bytes": 761,
+        "response_sha256": "c23cdfc18208e28728918404419503385b8b5745d8ceff2f88741a5e1e882652",
+        "entry_count": 0
+      },
+      {
+        "name": "arxiv_2506_08687",
+        "source": "arxiv",
+        "url": "https://export.arxiv.org/api/query?id_list=2506.08687",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:17.899130+00:00",
+        "bytes": 1995,
+        "response_sha256": "697b0db199d07670be40c3130814979aa3b82eaf13696f340a179bd1726fcbc3",
+        "entry_count": 1
+      },
+      {
+        "name": "openalex_mobius_cyclopolyacene_mm",
+        "source": "openalex",
+        "url": "https://api.openalex.org/works?search=mobius%20cyclopolyacene%20maximal%20matching&per-page=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:18.074758+00:00",
+        "bytes": 1148,
+        "response_sha256": "ac6d6fb1c52e3d000699e790f8806b89a695570a2cf2caa62367f33f2833517a",
+        "meta_count": 0
+      },
+      {
+        "name": "openalex_plastic_number_matching",
+        "source": "openalex",
+        "url": "https://api.openalex.org/works?search=plastic%20number%20maximal%20matching%20mobius&per-page=5",
+        "http_status": 200,
+        "timestamp_utc": "2026-12-11T03:13:18.459558+00:00",
+        "bytes": 107751,
+        "response_sha256": "cd9e87143fe2e74fd516b8864250fd877304cba40a9e654cd04e699c9af06d58",
+        "meta_count": 153
+      }
+    ],
+    "artifact_sha256": {
+      "parska97_v2_frontier_dp_verifier.py": "6cb0f4fa9f962638004634a1e11630672d5cb8e63eba694db0d1967fb7a9b027",
+      "parska97_v2_frontier_dp_results.json": "11e6b553a03249eaa91bde6c428ac9d8b05155aeabe8ee0843d6bd6c1991eac1",
+      "parska97_v2_live_queries_sha256.py": "0ff0ed6de9f29c7b55e0420f250e52271261685d5ee5d722d13b4ca45cef03dd",
+      "parska97_v2_canli_sorgu_kanitlari.json": "b17bd29da4ecceda6f3ef60d1dccc51561932c8b65af94a70df9a265c26846b9",
+      "b_mobius_nanobelt_Mn.txt": "7d240d6621507e7505b9ba71a6b551ba8c2b573157c5cc7ae3ca45a2c1f19cf7",
+      "b_plastic_twist_an.txt": "fcc0efb8a50f232962cd0af1e4d4578aa8e4e9d7e68a9fccc9876dc4bd4cf8ff",
+      "lean_pkg/lakefile.toml": "91ad05a7e594bd59e1b69109228a0008d4c283979451e7387735dbb11f93bf54",
+      "lean_pkg/src/Konu10NanobeltMod8AndSignInvariants.lean": "95853171629cd0cb4eac3db523ba42f04acde71da9da18fd8730160930648bae",
+      "logs/lake_build_parska97_v2.log": "249ca2831cdf7a4b15faa99cbfb50a1f10d3f0cb8193d775dd92e8d2cc662b7c",
+      "test_parska97_v2_strat_6df9cdb8ff.py": "0fa68a1dfd3e9a98dfd01b627de7de0c27bbab67fb56a1069ef3ad0b6fa696f3"
+    }
+  }
+}
