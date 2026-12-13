@@ -1,8 +1,14 @@
-import Mathlib.Combinatorics.SimpleGraph.Basic
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
-import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-import Mathlib.Data.Finset.Card
+/-
+Copyright 2026 Alp Albayrak.
+SPDX-License-Identifier: Apache-2.0
+-/
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Data.Finset.Card
 
 /-!
 # Universal Structural & Series-Reduced Tree Theorems for Leaf-Seeded Bootstrap Percolation
@@ -28,6 +34,8 @@ extension, `mahmutmaho3169@gmail.com`): unlabeled trees `T` on `n` vertices whos
 6. `p4_leaves_do_not_2percolate`: Finite `Fin 4` (`decide`-assisted) sharpness witness on `P_4`,
    the unique smallest tree whose leaves fail to 2-bootstrap percolate `V(T)` (`a(4) = 1 < 2`).
 -/
+
+@[expose] public section
 
 namespace AlpLab.BootstrapPercolation
 
@@ -427,3 +435,5 @@ theorem p4_leaves_do_not_2percolate :
   exact hno ⟨({1, 2} : Finset (Fin 4)), ⟨1, by decide⟩, by decide, by decide⟩
 
 end AlpLab.BootstrapPercolation
+
+end

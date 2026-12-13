@@ -23,6 +23,9 @@
   5. Finite table verification (`decide` used explicitly and solely on finite closed-form
      table equality for n = 5..40 and extended n = 5..64, plus n = 12 witness edge count).
 -/
+module
+
+@[expose] public section
 
 namespace CayleySum4RegularFreeCarbon
 
@@ -458,6 +461,8 @@ theorem sporadic_n12_witness_edges :
   decide
 
 end CayleySum4RegularFreeCarbon
+
+end
 
 #print axioms CayleySum4RegularFreeCarbon.even_four_odd_sums_has_four_regular
 #print axioms CayleySum4RegularFreeCarbon.odd_0123_no_four_regular
