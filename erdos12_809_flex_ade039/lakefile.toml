@@ -1,0 +1,24 @@
+name = "Erdos12And809Integration"
+version = "0.1.0"
+defaultTargets = ["Erdos12Sarkozy", "Erdos12ResidueExclusion", "Erdos809BurrErdosGrahamSos", "Erdos809IsEquivalentBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "6ebcce37335bcb6bca64596e5d57bb3035648030"
+
+[[lean_lib]]
+name = "Erdos12Sarkozy"
+roots = ["Erdos12Sarkozy"]
+
+[[lean_lib]]
+name = "Erdos12ResidueExclusion"
+roots = ["Erdos12ResidueExclusion"]
+
+[[lean_lib]]
+name = "Erdos809BurrErdosGrahamSos"
+roots = ["Erdos809BurrErdosGrahamSos"]
+
+[[lean_lib]]
+name = "Erdos809IsEquivalentBridge"
+roots = ["Erdos809IsEquivalentBridge"]
