@@ -1,0 +1,194 @@
+version: "v0.4"
+
+project:
+  name: "Erdos Problem #778: Unified Clique and Star Edge-Coloring Games (9 Solved Variants)"
+  description: >-
+    Lean 4 formalization of nine solved theorems on Erdos Problem #778
+    (FormalConjectures/ErdosProblems/778.lean): Malekshahian and Spiro's
+    adjacency exclusions and lower asymptotic density bounds for both the
+    unbiased Clique game (clique_succ, clique_add_three, clique_density >= 3/4)
+    and the unbiased Star game (star_succ, star_density >= 2/3), together with
+    four new unconditional and small-order symbolic theorems: Cambie and
+    Provoost's unconditional Proposition 9 (clique_add_three_all for all n : Nat,
+    proved completely without computer search via Completion-Edge Cross-Pairing
+    for n >= 6 and Z/5Z symmetric 5-pairing for n = 5), the complete n <= 6
+    Clique game classification (clique_le_six_iff: AliceWinsClique n <-> n = 2),
+    star_four_five_six (Bob wins Star on K_4, K_5, K_6), and the complete n <= 6
+    Star game classification (star_le_six_iff: AliceWinsStar n <-> n = 2 or n = 3).
+    All proofs avoid decide and native_decide and rely only on standard axioms.
+  authors:
+    - "Alp Albayrak"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Alp Albayrak"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C57", "91A43", "05C55", "11B05"]
+
+sources:
+  - title: "On a Clique-Building Game of Erdos"
+    authors:
+      - "Arash Malekshahian"
+      - "Sam Spiro"
+    id: "https://doi.org/10.1002/jgt.70061"
+    type: "paper"
+    location: "Journal of Graph Theory 113(2), 208-221 (2026); arXiv:2410.18304v2, Theorems 1-2, Propositions 5-7, 9-10"
+    relationship: "formalizes"
+    license: "other"
+    author_endorsement: "not-contacted"
+    note: >-
+      Establishes clique_succ, clique_add_three (for n >= 25 / Remark 8),
+      clique_density (>= 3/4), star_succ, and star_density (>= 2/3).
+  - title: "On edge-colouring-games by Erdos, and Bensmail and Mc Inerney"
+    authors:
+      - "Stijn Cambie"
+      - "Michiel Provoost"
+    id: "https://arxiv.org/abs/2505.03497"
+    type: "preprint"
+    location: "arXiv:2505.03497v2 (Oct 2025), Proposition 9 and Conjecture 7"
+    relationship: "independently-proves"
+    license: "CC-BY-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Proves Proposition 9 unconditionally for all n using computer checks at
+      n <= 8 (HoG 588, 640, 26996); our Lean proof eliminates all computer checks
+      by lowering the strategy-stealing threshold to n >= 6 via Completion-Edge
+      Cross-Pairing and proving n <= 6 symbolically.
+  - title: "FormalConjectures/ErdosProblems/778.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
+    type: "formalization"
+    location: "PR #7923 (merged 2026-12-12), blob 8be5ede879be4c0f5d9a6ccb109b498b36b80e4f"
+    relationship: "builds-on"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Definitions boardEdges, FirstWins, BiasedFirstWins, graphOf,
+      AliceWinsClique, AliceWinsStar, and the five upstream theorem statements
+      match FormalConjectures/ErdosProblems/778.lean verbatim.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "builds-on"
+    note: >-
+      Targets FormalConjectures/ErdosProblems/778.lean (Apache-2.0) and extends
+      it with four new solved variants.
+
+status:
+  scope: >-
+    Proves all nine target theorems unconditionally with zero sorry, zero decide,
+    and zero native_decide. Open conjectures erdos_778.parts.i..iii remain open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Erdos778.erdos_778.variants.clique_succ"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.clique_add_three"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.clique_add_three_all"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.clique_le_six_iff"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.clique_density"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.star_succ"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.star_density"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.star_four_five_six"
+      file: "Solution.lean"
+    - declaration: "Erdos778.erdos_778.variants.star_le_six_iff"
+      file: "Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini Carbon (Google)"]
+      framework: "AlpLab autonomous formalization pipeline with local Lake and 3-kernel Comparator verification"
+      tool_setup: >-
+        Constructed Completion-Edge Cross-Pairing (lowering clique_add_three
+        strategy stealing to n >= 6), Z/5Z symmetric 5-pairing for K_5, and
+        depth-2 permutation-orbit 5-pairing certificates for Clique(6) and
+        Star(6), then verified Solution against Challenge with lake comparator
+        across Lean default, NanoDa, and con-ron on Lean v4.37.0-rc1.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Unified Palomar module for Erdos Problem #778 Clique and Star solved variants.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced by an AI coding agent and mechanically verified by Lean, NanoDa,
+    and con-ron via lake comparator.
+
+fidelity:
+  divergences: >-
+    None on the five upstream declarations: boardEdges, FirstWins,
+    BiasedFirstWins, graphOf, AliceWinsClique, AliceWinsStar, clique_succ,
+    clique_add_three, clique_density, star_succ, and star_density match
+    FormalConjectures/ErdosProblems/778.lean character-for-character. Four
+    strengthening variants (clique_add_three_all, clique_le_six_iff,
+    star_four_five_six, star_le_six_iff) are proved over the identical
+    definitions.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Statements compared textually with FormalConjectures/ErdosProblems/778.lean
+    and checked with lake comparator across Lean default, NanoDa, and con-ron.
+
+alignment:
+  namespace: "Erdos778"
+  statements:
+    - source: "Malekshahian & Spiro (2026), Propositions 5-6; FormalConjectures/ErdosProblems/778.lean"
+      lean: "Erdos778.erdos_778.variants.clique_succ"
+      module: "Solution"
+      status: "proved"
+      note: "Identical to upstream."
+    - source: "Malekshahian & Spiro (2026), Proposition 7; FormalConjectures/ErdosProblems/778.lean"
+      lean: "Erdos778.erdos_778.variants.clique_add_three"
+      module: "Solution"
+      status: "proved"
+      note: "Identical to upstream."
+    - source: "Cambie & Provoost (2025, arXiv:2505.03497v2), Proposition 9"
+      lean: "Erdos778.erdos_778.variants.clique_add_three_all"
+      module: "Solution"
+      status: "proved"
+      note: "Unconditional strengthening removing 25 <= n for all n : Nat without decide."
+    - source: "Cambie & Provoost (2025), Proposition 9 (n <= 6)"
+      lean: "Erdos778.erdos_778.variants.clique_le_six_iff"
+      module: "Solution"
+      status: "proved"
+      note: "Complete symbolic Clique classification for n <= 6."
+    - source: "Malekshahian & Spiro (2026), Theorem 1; FormalConjectures/ErdosProblems/778.lean"
+      lean: "Erdos778.erdos_778.variants.clique_density"
+      module: "Solution"
+      status: "proved"
+      note: "Identical to upstream, proved with sharpened finite partial-density error 3/(4b)."
+    - source: "Malekshahian & Spiro (2026), Propositions 9-10; FormalConjectures/ErdosProblems/778.lean"
+      lean: "Erdos778.erdos_778.variants.star_succ"
+      module: "Solution"
+      status: "proved"
+      note: "Identical to upstream."
+    - source: "Malekshahian & Spiro (2026), Theorem 2; FormalConjectures/ErdosProblems/778.lean"
+      lean: "Erdos778.erdos_778.variants.star_density"
+      module: "Solution"
+      status: "proved"
+      note: "Identical to upstream."
+    - source: "Cambie & Provoost (2025), Conjecture 7 / small regular cliques K_4, K_5, K_6"
+      lean: "Erdos778.erdos_778.variants.star_four_five_six"
+      module: "Solution"
+      status: "proved"
+      note: "Symbolic zero-decide proof that Bob wins Star(4), Star(5), and Star(6)."
+    - source: "Cambie & Provoost (2025), Star(n) for n <= 6"
+      lean: "Erdos778.erdos_778.variants.star_le_six_iff"
+      module: "Solution"
+      status: "proved"
+      note: "Complete symbolic Star classification for n <= 6."
+
+acknowledgements: >-
+  Mathlib; Arash Malekshahian and Sam Spiro; Stijn Cambie and Michiel Provoost;
+  google-deepmind/formal-conjectures.

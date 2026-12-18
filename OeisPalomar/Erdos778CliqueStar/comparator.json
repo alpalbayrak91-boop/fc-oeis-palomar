@@ -1,0 +1,21 @@
+{
+  "challenge_module": "OeisPalomar.Erdos778CliqueStar.Challenge",
+  "solution_module": "OeisPalomar.Erdos778CliqueStar.Solution",
+  "theorem_names": [
+    "Erdos778.erdos_778.variants.clique_succ",
+    "Erdos778.erdos_778.variants.clique_add_three",
+    "Erdos778.erdos_778.variants.clique_add_three_all",
+    "Erdos778.erdos_778.variants.clique_le_six_iff",
+    "Erdos778.erdos_778.variants.clique_density",
+    "Erdos778.erdos_778.variants.star_succ",
+    "Erdos778.erdos_778.variants.star_density",
+    "Erdos778.erdos_778.variants.star_four_five_six",
+    "Erdos778.erdos_778.variants.star_le_six_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
