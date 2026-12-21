@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: "Kourovka Notebook Problem 20.52 (Burnside Odd-Order Congruence mod 16)"
+  description: >-
+    Formal proof in Lean 4 of Burnside's odd-order character-table congruence (1911, Ch. XXII, sec. 222):
+    for every finite group G of odd order, the number of conjugacy classes of G is congruent to |G| modulo 16.
+    The statement matches Kourovka.«20.52».kourovka_20_52.variants.burnside verbatim from google-deepmind/formal-conjectures.
+  authors:
+    - Alp Albayrak
+  license: Apache-2.0
+  responsible_maintainers:
+    - Alp Albayrak
+classification:
+  arxiv:
+    - math.GR
+  msc2020:
+    - 20C15
+sources:
+  - title: "FormalConjectures/Kourovka/20_52.lean in google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/3b372d14798747d5b5d7b949149393f11923604d/FormalConjectures/Kourovka/20_52.lean"
+    type: formalization
+    relationship: independently-proves
+    note: >-
+      The statement Kourovka.«20.52».kourovka_20_52.variants.burnside is copied verbatim from
+      FormalConjectures/Kourovka/20_52.lean (W. Burnside, Theory of Groups of Finite Order, 2nd ed., 1911).
+    license: Apache-2.0
+    author_endorsement: not-contacted
+related_formalizations: []
+status:
+  scope: "Proved: Kourovka.«20.52».kourovka_20_52.variants.burnside. Nothing else."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models:
+        - Gemini (Google)
+      framework: AlpLab Research Fleet
+      tool_setup: >-
+        AI research agents authored the Lean 4 module proof and independently audited it across
+        Lean's default kernel, NanoDa, and con-ron via sandboxed lake comparator.
+      cost:
+        wall_time: under two hours
+        spend_usd: not tracked
+        hardware: cloud virtual machine used for Lean 4 compilation and 3-kernel verification
+      prompting_notes: >-
+        Structured representation-theoretic decomposition over finite group algebras, central idempotents,
+        Wedderburn simple components, and Burnside's non-real irreducible character pairing.
+  spend_usd: not tracked
+  notes: "Independently audited with zero conflict of interest prior to submission."
+fidelity:
+  divergences: "None: statement verbatim from google-deepmind/formal-conjectures."
+review:
+  status: self-assessed
+  reviewers:
+    - none
+  notes: >-
+    Sandboxed lake comparator accepts Solution against Challenge across Lean default, nanoda,
+    and con-ron (52,826 verified declarations); axioms restricted to propext, Classical.choice, Quot.sound.
+alignment:
+  namespace: Kourovka.«20.52»
+  statements:
+    - source: "Burnside (1911), Theory of Groups of Finite Order, 2nd ed., Ch. XXII, sec. 222, as stated in formal-conjectures"
+      lean: "Kourovka.«20.52».kourovka_20_52.variants.burnside"
+      module: Solution
+      status: proved
+      note: "Statement identical to the formal-conjectures declaration of the same name."
+acknowledgements: "Mathlib community; google-deepmind/formal-conjectures maintainers for the problem statement."
