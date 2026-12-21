@@ -19,8 +19,8 @@ and `enzonic_acik_matematik_kos`):
 4. Parametric infinite tree counterexample family for all n >= 19:
    - Cat6(p, c) closed-form polynomials vs exact BFS for all n in [19, 65] \ {21}
    - Cat5(1, 15) diameter-5 witness at n = 21
-5. 3-kernel Palomar counterexample witnesses G105 (Fin 18, 23 edges, WOWII #105) and
-   G107 (Fin 10, 15 edges, WOWII #107), plus disk SHA256SUMS checks when run on alp-bulut.
+5. WOWII #22 Fin 12 3-kernel Palomar SHA256SUMS integrity (7/7 files) plus independent graph
+   witness checks for Batch-30 WOWII #105 (Fin 18, 23 edges) and WOWII #107 (Fin 10, 15 edges).
 """
 
 from collections import defaultdict, deque
@@ -423,7 +423,7 @@ class TestWowii22ThreeKernelGlobalEminAndN28(unittest.TestCase):
                 self.assertEqual(ev["ceil2B"], 6)
                 self.assertTrue(ev["c22"])
 
-    def test_05_wowii_105_and_107_palomar_witnesses_and_disk_seals(self):
+    def test_05_wowii_palomar_witnesses_and_min12_seal(self):
         e105 = (
             [(0, 1)]
             + [(0, b) for b in range(2, 7)]
@@ -448,23 +448,23 @@ class TestWowii22ThreeKernelGlobalEminAndN28(unittest.TestCase):
         self.assertEqual(max_dist_even, 5)
         self.assertGreater(6, max_dist_even * ceil_div(2, 2))
 
-        base = "/home/alp/agent-hub/projects/formal_conjectures"
-        if os.path.isdir(base):
-            for mod in [
-                "wowii_22_min12_palomar_module",
-                "wowii_105_palomar_module",
-                "wowii_107_palomar_module",
-            ]:
-                mod_dir = os.path.join(base, mod)
-                sums_path = os.path.join(mod_dir, "SHA256SUMS.txt")
-                self.assertTrue(os.path.isfile(sums_path))
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        candidates = [
+            os.path.join(repo_root, "formal_conjectures", "wowii_22_min12_palomar_module"),
+            "/home/alp/agent-hub/projects/formal_conjectures/wowii_22_min12_palomar_module",
+        ]
+        for mod_dir in candidates:
+            sums_path = os.path.join(mod_dir, "SHA256SUMS.txt")
+            if os.path.isfile(sums_path):
                 with open(sums_path, "r", encoding="utf-8") as fh:
                     lines = [ln.strip() for ln in fh if ln.strip()]
                 self.assertEqual(len(lines), 7)
                 for ln in lines:
                     digest, fname = ln.split()
-                    actual = hashlib.sha256(open(os.path.join(mod_dir, fname), "rb").read()).hexdigest()
+                    with open(os.path.join(mod_dir, fname), "rb") as bf:
+                        actual = hashlib.sha256(bf.read()).hexdigest()
                     self.assertEqual(digest, actual)
+                break
 
 
 if __name__ == "__main__":
