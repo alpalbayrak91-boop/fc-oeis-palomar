@@ -1,0 +1,3976 @@
+{
+  "kourovka2052_burnside_palomar_bundle": {
+    "ok": true,
+    "issues": [],
+    "sha256_rc": 0,
+    "check_lean_sources_rc": 0,
+    "source_url_statuses": {
+      "https://github.com/google-deepmind/formal-conjectures/blob/e8220070c3edde09d4c8f41a1235cbfd60ba6892/FormalConjectures/Kourovka/20_52.lean": 200
+    },
+    "schema_error_count": 0
+  },
+  "fleet_158_audit": {
+    "total_modules": 158,
+    "unique_theorems": 178,
+    "duplicate_theorem_count": 17,
+    "duplicate_theorems": {
+      "Erdos1111.erdos_1111.variants.three_three": [
+        "erdos1111_el_zahar_erdos_palomar_module",
+        "erdos1111_three_three_palomar_module"
+      ],
+      "Erdos131.erdos_131.variants.elrss": [
+        "erdos131_elrss_palomar_module",
+        "erdos_131_elrss_palomar_module"
+      ],
+      "Erdos418.erdos_418.variants.soln": [
+        "erdos418_soln_palomar_module",
+        "erdos_418_soln_palomar_module"
+      ],
+      "Erdos590.erdos_590.variants.ge_three_false": [
+        "erdos590_ge_three_false_palomar_module",
+        "erdos590_specker_ge_three_palomar_module"
+      ],
+      "Erdos739.erdos_739.variants.induced": [
+        "erdos739_galvin_induced_palomar_module",
+        "erdos739_induced_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.clique_add_three": [
+        "erdos778_clique_density_palomar_module",
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_complete_clique_star_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.clique_density": [
+        "erdos778_clique_density_palomar_module",
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_complete_clique_star_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.clique_succ": [
+        "erdos778_clique_density_palomar_module",
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_clique_succ_palomar_module",
+        "erdos778_complete_clique_star_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.star_density": [
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_complete_clique_star_palomar_module",
+        "erdos778_star_density_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.star_four_five_six": [
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_complete_clique_star_palomar_module"
+      ],
+      "Erdos778.erdos_778.variants.star_succ": [
+        "erdos778_clique_star456_palomar_module",
+        "erdos778_complete_clique_star_palomar_module",
+        "erdos778_star_density_palomar_module"
+      ],
+      "Erdos961.erdos_961.sylvester_schur": [
+        "erdos961_sylvester_schur_palomar_module",
+        "erdos_961_sylvester_schur_palomar_module"
+      ],
+      "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga": [
+        "kriesell_katona_soltesz_varga_palomar_module",
+        "mathoverflow_210811_katona_soltesz_varga_palomar_module"
+      ],
+      "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament": [
+        "seymour_dean_tournament_palomar_module",
+        "seymour_second_neighborhood_tournament_palomar_module",
+        "seymour_tournament_palomar_module"
+      ],
+      "WrittenOnTheWallII.GraphConjecture22.conjecture22": [
+        "wowii_22_min12_palomar_module",
+        "wowii_22_palomar_module"
+      ],
+      "WrittenOnTheWallII.GraphConjecture60.conjecture60": [
+        "wowii_60_counterexample_palomar_module",
+        "wowii_60_palomar_module"
+      ],
+      "WrittenOnTheWallII.GraphConjecture91.conjecture91": [
+        "wowii91_counterexample_palomar_module",
+        "wowii_91_palomar_module"
+      ]
+    },
+    "external_kernels_count": 150,
+    "accepted_3kernel_count": 153,
+    "report_issues": [
+      {
+        "module_dir": "almost_perfect_numbers_palomar_module",
+        "report_judgement": "failure"
+      },
+      {
+        "module_dir": "dedekind_kisielewicz_palomar_module",
+        "report_judgement": "MISSING_REPORT"
+      },
+      {
+        "module_dir": "erdos454_pomerance_palomar_module",
+        "report_judgement": "MISSING_REPORT"
+      },
+      {
+        "module_dir": "erdos539_sq_isbigo_palomar_module",
+        "report_judgement": "MISSING_REPORT"
+      }
+    ],
+    "sha256_drift_modules": [
+      {
+        "module_dir": "erdos368_polya_tendsto_palomar_module",
+        "failed": [
+          "comparator.json: FAILED"
+        ]
+      },
+      {
+        "module_dir": "erdos670_dim_one_palomar_module",
+        "failed": [
+          "comparator.json: FAILED"
+        ]
+      },
+      {
+        "module_dir": "erdos856_erdos_upper_palomar_module",
+        "failed": [
+          "comparator.json: FAILED"
+        ]
+      },
+      {
+        "module_dir": "euler_brick_cuboid_palomar_module",
+        "failed": [
+          "comparator.json: FAILED"
+        ]
+      },
+      {
+        "module_dir": "wowii_422c_palomar_module",
+        "failed": [
+          "Challenge.lean: FAILED",
+          "Solution.lean: FAILED",
+          "comparator.json: FAILED",
+          "lakefile.toml: FAILED"
+        ]
+      }
+    ],
+    "palomar_registered_theorem_count": 84,
+    "palomar_unregistered_theorem_count": 94,
+    "palomar_query_error_count": 0,
+    "clean_unregistered_module_count": 74,
+    "clean_unregistered_modules": [
+      "apery_central_binomial_palomar_module",
+      "descartes_butson_palomar_module",
+      "descartes_cube_free_lt_seven_palomar_module",
+      "erdos1066_pach_toth_palomar_module",
+      "erdos1084_easy_upper_d2_palomar_module",
+      "erdos1171_k_one_palomar_module",
+      "erdos1189_simpson_palomar_module",
+      "erdos1203_lower_bound_palomar_module",
+      "erdos133_lower_bound_palomar_module",
+      "erdos150_nesetril_palomar_module",
+      "erdos174_brick_palomar_module",
+      "erdos269_infinite_palomar_module",
+      "erdos302_upper_nine_tenths_palomar_module",
+      "erdos348_geneson_palomar_module",
+      "erdos357_infinite_set_lower_density_palomar_module",
+      "erdos367_k_ge_three_palomar_module",
+      "erdos456_m_div_n_palomar_module",
+      "erdos506_segre_palomar_module",
+      "erdos533_delta_four_palomar_module",
+      "erdos576_upper_bound_palomar_module",
+      "erdos588_karteszi_palomar_module",
+      "erdos668_four_points_palomar_module",
+      "erdos669_upper_limit_palomar_module",
+      "erdos732_parts_ii_palomar_module",
+      "erdos739_galvin_induced_palomar_module",
+      "erdos739_induced_palomar_module",
+      "erdos760_erdos_gimbel_palomar_module",
+      "erdos782_no_four_term_ap_palomar_module",
+      "erdos786_selfridge_palomar_module",
+      "erdos818_solymosi_palomar_module",
+      "erdos827_n_four_le_palomar_module",
+      "erdos889_v0gt1_palomar_module",
+      "erdos890_liminf_lower_bound_palomar_module",
+      "erdos912_selfridge_palomar_module",
+      "erdos961_sylvester_schur_palomar_module",
+      "erdos973_le_one_palomar_module",
+      "erdos_961_sylvester_schur_palomar_module",
+      "eswarathasan_levine_p2_palomar_module",
+      "green22_lower_nine_palomar_module",
+      "green40_f_tilde_two_palomar_module",
+      "green40_upper_bound_f_two_palomar_module",
+      "green44_less_than_sqrt_palomar_module",
+      "hall_ratio_conjecture_palomar_module",
+      "kourovka_20_52_burnside_palomar_module",
+      "kourovka_20_76_muliarchyk_palomar_module",
+      "oeis_a100478_palomar_module",
+      "oeis_a261680_palomar_module",
+      "oeis_a261876_palomar_module",
+      "property_b_three_palomar_module",
+      "pudlak_p_optimal_palomar_module",
+      "weighing_matrix_asymptotic_palomar_module",
+      "whitehead_subsingleton_palomar_module",
+      "wowii_104_palomar_module",
+      "wowii_105_palomar_module",
+      "wowii_107_palomar_module",
+      "wowii_128_palomar_module",
+      "wowii_132_palomar_module",
+      "wowii_193_palomar_module",
+      "wowii_202_palomar_module",
+      "wowii_204_palomar_module",
+      "wowii_210_palomar_module",
+      "wowii_212_palomar_module",
+      "wowii_214_palomar_module",
+      "wowii_21_palomar_module",
+      "wowii_22_min12_palomar_module",
+      "wowii_22_palomar_module",
+      "wowii_26_palomar_module",
+      "wowii_28_palomar_module",
+      "wowii_3_palomar_module",
+      "wowii_60_counterexample_palomar_module",
+      "wowii_60_palomar_module",
+      "wowii_6_palomar_module",
+      "wowii_87_palomar_module",
+      "wowii_88_palomar_module"
+    ],
+    "registered_theorems_detail": {
+      "AlbertCyclicityProblem.degree_two_isCyclicDivisionAlgebra": {
+        "dirs": [
+          "albert_cyclicity_degree_two_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000156"
+        ]
+      },
+      "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture": {
+        "dirs": [
+          "alon_saks_seymour_huang_sudakov_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000175",
+          "PALOMAR-2026-12-04-000052"
+        ]
+      },
+      "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov": {
+        "dirs": [
+          "alon_saks_seymour_huang_sudakov_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000175"
+        ]
+      },
+      "ArtinTitsGroup.right_angled_torsion_free": {
+        "dirs": [
+          "artin_tits_right_angled_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-16-000060"
+        ]
+      },
+      "Arxiv.«2107.00295».independentDominationEven": {
+        "dirs": [
+          "independent_domination_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000159",
+          "PALOMAR-2026-12-15-000013"
+        ]
+      },
+      "Arxiv.«2107.00295».independentDominationOdd": {
+        "dirs": [
+          "independent_domination_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000159",
+          "PALOMAR-2026-12-15-000013"
+        ]
+      },
+      "Arxiv.«2604.22375».isRegular_preimage_of_isVPLOver_of_not_isSymmetric": {
+        "dirs": [
+          "arxiv_2604_22375_vpl_thm2_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000115"
+        ]
+      },
+      "CasasAlvero.casas_alvero.double_prime_power": {
+        "dirs": [
+          "casas_alvero_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-04-000085",
+          "PALOMAR-2026-11-30-000002"
+        ]
+      },
+      "CasasAlvero.casas_alvero.prime_power": {
+        "dirs": [
+          "casas_alvero_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-04-000085",
+          "PALOMAR-2026-11-30-000002"
+        ]
+      },
+      "ColossallyAbundantNumber.infinite_colossallyAbundant": {
+        "dirs": [
+          "colossally_abundant_infinite_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-07-000056"
+        ]
+      },
+      "Constant6a.c6a_lower_bound_first": {
+        "dirs": [
+          "constant6a_union_closed_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000160"
+        ]
+      },
+      "Constant6a.c6a_upper_bound": {
+        "dirs": [
+          "constant6a_union_closed_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000160"
+        ]
+      },
+      "DedekindNumber.M_eq_M'": {
+        "dirs": [
+          "dedekind_kisielewicz_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-11-24-000019"
+        ]
+      },
+      "DedekindNumber.M_eq_kisielewiczFormula": {
+        "dirs": [
+          "dedekind_kisielewicz_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-11-24-000019"
+        ]
+      },
+      "Erdos1010.erdos_1010.variants.erdos": {
+        "dirs": [
+          "erdos1010_erdos_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-14-000054",
+          "PALOMAR-2026-12-13-000001",
+          "PALOMAR-2026-12-04-000084"
+        ]
+      },
+      "Erdos1048.erdos_1048.variants.pommerenke_ncard_components": {
+        "dirs": [
+          "erdos1048_pommerenke_ncard_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-13-000008"
+        ]
+      },
+      "Erdos1111.erdos_1111.variants.el_zahar_erdos": {
+        "dirs": [
+          "erdos1111_el_zahar_erdos_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000059",
+          "PALOMAR-2026-12-14-000033",
+          "PALOMAR-2026-12-14-000029",
+          "PALOMAR-2026-12-13-000005",
+          "PALOMAR-2026-11-14-000024"
+        ]
+      },
+      "Erdos1111.erdos_1111.variants.three_three": {
+        "dirs": [
+          "erdos1111_el_zahar_erdos_palomar_module",
+          "erdos1111_three_three_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000059",
+          "PALOMAR-2026-12-14-000033",
+          "PALOMAR-2026-12-13-000005"
+        ]
+      },
+      "Erdos1198.erdos_1198": {
+        "dirs": [
+          "erdos1198_hindman_smith_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-16-000037",
+          "PALOMAR-2026-12-13-000011"
+        ]
+      },
+      "Erdos127.erdos_127.variants.alon_upper": {
+        "dirs": [
+          "erdos127_alon_upper_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-07-000055"
+        ]
+      },
+      "Erdos131.erdos_131.variants.elrss": {
+        "dirs": [
+          "erdos131_elrss_palomar_module",
+          "erdos_131_elrss_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-13-000011"
+        ]
+      },
+      "Erdos168.erdos_168.variants.limit_exists": {
+        "dirs": [
+          "erdos168_limit_exists_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-13-000005"
+        ]
+      },
+      "Erdos193.erdos_193_z2": {
+        "dirs": [
+          "erdos193_gerver_ramsey_z2_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000018",
+          "PALOMAR-2026-12-14-000071"
+        ]
+      },
+      "Erdos214.erdos_214.variants.csizmadia_toth": {
+        "dirs": [
+          "erdos214_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000008"
+        ]
+      },
+      "Erdos214.erdos_214.variants.egmrss": {
+        "dirs": [
+          "erdos214_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239",
+          "PALOMAR-2026-12-15-000008",
+          "PALOMAR-2026-12-14-000015"
+        ]
+      },
+      "Erdos214.erdos_214.variants.juhasz_twelve_points": {
+        "dirs": [
+          "erdos214_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239",
+          "PALOMAR-2026-12-15-000008",
+          "PALOMAR-2026-12-14-000010"
+        ]
+      },
+      "Erdos351.erdos_351.variants.X": {
+        "dirs": [
+          "erdos351_X_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-12-000080"
+        ]
+      },
+      "Erdos351.erdos_351.variants.X_sq": {
+        "dirs": [
+          "erdos351_xsq_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-12-000080"
+        ]
+      },
+      "Erdos418.erdos_418.variants.sigma": {
+        "dirs": [
+          "erdos418_sigma_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000013"
+        ]
+      },
+      "Erdos418.erdos_418.variants.soln": {
+        "dirs": [
+          "erdos418_soln_palomar_module",
+          "erdos_418_soln_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000013",
+          "PALOMAR-2026-12-14-000071"
+        ]
+      },
+      "Erdos436.erdos_436.variants.two_two": {
+        "dirs": [
+          "erdos436_two_two_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000015"
+        ]
+      },
+      "Erdos454.erdos_454.variants.two_le_limsup": {
+        "dirs": [
+          "erdos454_pomerance_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-04-000087"
+        ]
+      },
+      "Erdos455.erdos_455.variants.liminf": {
+        "dirs": [
+          "erdos455_liminf_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000015"
+        ]
+      },
+      "Erdos480.erdos_480.variants.chung_graham_best_possible": {
+        "dirs": [
+          "erdos480_chung_graham_best_possible_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000015"
+        ]
+      },
+      "Erdos535.erdos_535.variants.abbott_hanson": {
+        "dirs": [
+          "erdos535_abbott_hanson_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000008"
+        ]
+      },
+      "Erdos535.erdos_535.variants.erdos_upper_bound": {
+        "dirs": [
+          "erdos535_abbott_hanson_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000192",
+          "PALOMAR-2026-12-15-000008"
+        ]
+      },
+      "Erdos535.erdos_535.variants.lower_bound": {
+        "dirs": [
+          "erdos535_lower_bound_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000192",
+          "PALOMAR-2026-12-15-000008"
+        ]
+      },
+      "Erdos539.erdos_539.variants.sq_isBigO": {
+        "dirs": [
+          "erdos539_sq_isbigo_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-13-000005"
+        ]
+      },
+      "Erdos590.erdos_590.variants.ge_three_false": {
+        "dirs": [
+          "erdos590_ge_three_false_palomar_module",
+          "erdos590_specker_ge_three_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239",
+          "PALOMAR-2026-12-12-000038"
+        ]
+      },
+      "Erdos590.erdos_590.variants.two": {
+        "dirs": [
+          "erdos590_specker_two_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239",
+          "PALOMAR-2026-12-12-000038"
+        ]
+      },
+      "Erdos629.erdos_629.variants.hmt_recursion": {
+        "dirs": [
+          "erdos629_hmt_recursion_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-20-000006",
+          "PALOMAR-2026-12-13-000001"
+        ]
+      },
+      "Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five": {
+        "dirs": [
+          "erdos633_similicuttable_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000077"
+        ]
+      },
+      "Erdos639.erdos_639.variants.exact": {
+        "dirs": [
+          "erdos639_exact_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000155"
+        ]
+      },
+      "Erdos670.erdos_670.variants.dim_one": {
+        "dirs": [
+          "erdos670_dim_one_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000013"
+        ]
+      },
+      "Erdos778.erdos_778.variants.biased_four": {
+        "dirs": [
+          "erdos778_biased_four_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.clique_add_three": {
+        "dirs": [
+          "erdos778_clique_density_palomar_module",
+          "erdos778_clique_star456_palomar_module",
+          "erdos778_complete_clique_star_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.clique_add_three_all": {
+        "dirs": [
+          "erdos778_complete_clique_star_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.clique_density": {
+        "dirs": [
+          "erdos778_clique_density_palomar_module",
+          "erdos778_clique_star456_palomar_module",
+          "erdos778_complete_clique_star_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.clique_succ": {
+        "dirs": [
+          "erdos778_clique_density_palomar_module",
+          "erdos778_clique_star456_palomar_module",
+          "erdos778_clique_succ_palomar_module",
+          "erdos778_complete_clique_star_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.star_density": {
+        "dirs": [
+          "erdos778_clique_star456_palomar_module",
+          "erdos778_complete_clique_star_palomar_module",
+          "erdos778_star_density_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000270",
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos778.erdos_778.variants.star_succ": {
+        "dirs": [
+          "erdos778_clique_star456_palomar_module",
+          "erdos778_complete_clique_star_palomar_module",
+          "erdos778_star_density_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000270",
+          "PALOMAR-2026-12-18-000124"
+        ]
+      },
+      "Erdos781.erdos_781.variants.brown_erdos_freedman": {
+        "dirs": [
+          "erdos781_brown_erdos_freedman_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-20-000007",
+          "PALOMAR-2026-12-15-000047"
+        ]
+      },
+      "Erdos812.erdos_812.variants.lower_bound": {
+        "dirs": [
+          "erdos812_befs_lower_bound_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000047"
+        ]
+      },
+      "Erdos856.erdos_856.variants.erdos_upper": {
+        "dirs": [
+          "erdos856_erdos_upper_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000008",
+          "PALOMAR-2026-12-14-000054"
+        ]
+      },
+      "Erdos877.erdos_877.variants.cameron_erdos": {
+        "dirs": [
+          "erdos877_cameron_erdos_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239",
+          "PALOMAR-2026-12-12-000038"
+        ]
+      },
+      "Erdos934.erdos_934.variants.h_two": {
+        "dirs": [
+          "erdos934_h_two_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-16-000020",
+          "PALOMAR-2026-12-15-000013"
+        ]
+      },
+      "Erdos940.erdos_940.variants.two": {
+        "dirs": [
+          "erdos940_baker_brudern_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000057"
+        ]
+      },
+      "Erdos965.erdos_965.variants.generalization": {
+        "dirs": [
+          "erdos965_komjath_generalization_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000047"
+        ]
+      },
+      "Erdos974.erdos_974.variants.two_tuples": {
+        "dirs": [
+          "erdos974_tijdeman_two_tuples_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000157"
+        ]
+      },
+      "Erdos977.erdos_977.variants.schinzel": {
+        "dirs": [
+          "erdos977_schinzel_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000057"
+        ]
+      },
+      "EulerBrick.cuboid_perfect_euler_brick": {
+        "dirs": [
+          "euler_brick_cuboid_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000047",
+          "PALOMAR-2026-08-20-000005"
+        ]
+      },
+      "Kourovka.«19.25».kourovka_19_25": {
+        "dirs": [
+          "kourovka_19_25_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000291"
+        ]
+      },
+      "Kourovka.«20.49».kourovka_20_49.variants.solvable": {
+        "dirs": [
+          "kourovka_20_49_solvable_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000291",
+          "PALOMAR-2026-12-14-000017"
+        ]
+      },
+      "LogRankConjecture.log_lower_bound": {
+        "dirs": [
+          "log_rank_lower_bound_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-21-000081"
+        ]
+      },
+      "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga": {
+        "dirs": [
+          "kriesell_katona_soltesz_varga_palomar_module",
+          "mathoverflow_210811_katona_soltesz_varga_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-15-000015"
+        ]
+      },
+      "NiemenmaaConjecture.csorgo_abelian_inner_mapping_class_three": {
+        "dirs": [
+          "niemenmaa_csorgo_class_three_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000291"
+        ]
+      },
+      "NonInnerAutomorphism.gaschutz_hasNonInnerAut_of_card_gt_prime": {
+        "dirs": [
+          "non_inner_gaschutz_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-16-000060",
+          "PALOMAR-2026-12-16-000028"
+        ]
+      },
+      "NonInnerAutomorphism.gaschutz_non_inner_p_power_automorphism": {
+        "dirs": [
+          "non_inner_gaschutz_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-16-000060",
+          "PALOMAR-2026-12-16-000028"
+        ]
+      },
+      "RamseyNumbers.ramsey_number_three_six": {
+        "dirs": [
+          "ramsey_3_6_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-12-000080"
+        ]
+      },
+      "RotaBasisConjecture.rota_basis_conjecture.variants.rank_le_three": {
+        "dirs": [
+          "rota_basis_rank3_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000093",
+          "PALOMAR-2026-12-16-000060"
+        ]
+      },
+      "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.chen_shen_yuster": {
+        "dirs": [
+          "seymour_chen_shen_yuster_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000096"
+        ]
+      },
+      "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament": {
+        "dirs": [
+          "seymour_dean_tournament_palomar_module",
+          "seymour_second_neighborhood_tournament_palomar_module",
+          "seymour_tournament_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000096",
+          "PALOMAR-2026-12-18-000157"
+        ]
+      },
+      "SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree": {
+        "dirs": [
+          "tournament_anti_sidorenko_single_even_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000175"
+        ]
+      },
+      "SmithNumber.mcdaniel_infinitely_many_smith_numbers": {
+        "dirs": [
+          "smith_number_mcdaniel_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-04-000053"
+        ]
+      },
+      "SnakeInBox.snake_upper_bound": {
+        "dirs": [
+          "snake_upper_bound_dk67_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-13-000005"
+        ]
+      },
+      "TuzaConjecture.tuza_conjecture.variants.haxell": {
+        "dirs": [
+          "tuza_wang_haxell_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000175"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture16.conjecture16": {
+        "dirs": [
+          "wowii_graph_conjecture_16_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000096"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture184.conjecture184": {
+        "dirs": [
+          "wowii_184_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000147"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture23.conjecture23": {
+        "dirs": [
+          "wowii_23_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000155"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture255.conjecture255.variants.fixed_total_domination": {
+        "dirs": [
+          "wowii_255_fixed_total_domination_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture269.conjecture269": {
+        "dirs": [
+          "wowii_269_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000057"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture401a.conjecture401a": {
+        "dirs": [
+          "wowii_401a_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-19-000239"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture422c.conjecture422c": {
+        "dirs": [
+          "wowii_422c_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000057"
+        ]
+      },
+      "WrittenOnTheWallII.GraphConjecture91.conjecture91": {
+        "dirs": [
+          "wowii91_counterexample_palomar_module",
+          "wowii_91_palomar_module"
+        ],
+        "palomar_ids": [
+          "PALOMAR-2026-12-18-000154"
+        ]
+      }
+    },
+    "modules": [
+      {
+        "module_dir": "albert_cyclicity_degree_two_palomar_module",
+        "theorem_names": [
+          "AlbertCyclicityProblem.degree_two_isCyclicDivisionAlgebra"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "AlbertCyclicityProblem.degree_two_isCyclicDivisionAlgebra",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000156"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "almost_perfect_numbers_palomar_module",
+        "theorem_names": [
+          "AlmostPerfectNumbers.not_almostPerfect_zero",
+          "AlmostPerfectNumbers.almostPerfect_pos",
+          "AlmostPerfectNumbers.odd_sigma_of_almostPerfect",
+          "AlmostPerfectNumbers.almostPerfect_pow_two",
+          "AlmostPerfectNumbers.odd_sigma_one_prime_pow_iff",
+          "AlmostPerfectNumbers.odd_sigma_one_iff",
+          "AlmostPerfectNumbers.almostPerfect_isSquare_or_two_mul_sq",
+          "AlmostPerfectNumbers.almostPerfect_not_pow_two_has_odd_prime_sq"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "failure",
+        "sandboxed": true,
+        "three_kernels_ok": false,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "alon_saks_seymour_huang_sudakov_palomar_module",
+        "theorem_names": [
+          "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture",
+          "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000175",
+              "PALOMAR-2026-12-04-000052"
+            ]
+          },
+          {
+            "theorem": "AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000175"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "apery_central_binomial_palomar_module",
+        "theorem_names": [
+          "RiemannZetaValues.apery_central_binomial_series"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "artin_tits_right_angled_palomar_module",
+        "theorem_names": [
+          "ArtinTitsGroup.right_angled_torsion_free"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "ArtinTitsGroup.right_angled_torsion_free",
+            "palomar_ids": [
+              "PALOMAR-2026-12-16-000060"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "arxiv_2604_22375_vpl_thm2_palomar_module",
+        "theorem_names": [
+          "Arxiv.«2604.22375».isRegular_preimage_of_isVPLOver_of_not_isSymmetric"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Arxiv.«2604.22375».isRegular_preimage_of_isVPLOver_of_not_isSymmetric",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000115"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "casas_alvero_palomar_module",
+        "theorem_names": [
+          "CasasAlvero.casas_alvero.prime_power",
+          "CasasAlvero.casas_alvero.double_prime_power"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "CasasAlvero.casas_alvero.prime_power",
+            "palomar_ids": [
+              "PALOMAR-2026-12-04-000085",
+              "PALOMAR-2026-11-30-000002"
+            ]
+          },
+          {
+            "theorem": "CasasAlvero.casas_alvero.double_prime_power",
+            "palomar_ids": [
+              "PALOMAR-2026-12-04-000085",
+              "PALOMAR-2026-11-30-000002"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "colossally_abundant_infinite_palomar_module",
+        "theorem_names": [
+          "ColossallyAbundantNumber.infinite_colossallyAbundant"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "ColossallyAbundantNumber.infinite_colossallyAbundant",
+            "palomar_ids": [
+              "PALOMAR-2026-12-07-000056"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "constant6a_union_closed_palomar_module",
+        "theorem_names": [
+          "Constant6a.c6a_upper_bound",
+          "Constant6a.c6a_lower_bound_first"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Constant6a.c6a_upper_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000160"
+            ]
+          },
+          {
+            "theorem": "Constant6a.c6a_lower_bound_first",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000160"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "dedekind_kisielewicz_palomar_module",
+        "theorem_names": [
+          "DedekindNumber.M_eq_M'",
+          "DedekindNumber.M_eq_kisielewiczFormula"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "MISSING_REPORT",
+        "sandboxed": null,
+        "three_kernels_ok": false,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "DedekindNumber.M_eq_M'",
+            "palomar_ids": [
+              "PALOMAR-2026-11-24-000019"
+            ]
+          },
+          {
+            "theorem": "DedekindNumber.M_eq_kisielewiczFormula",
+            "palomar_ids": [
+              "PALOMAR-2026-11-24-000019"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "descartes_butson_palomar_module",
+        "theorem_names": [
+          "DescartesNumber.isDescartesNumber_odd_and_gt_one",
+          "DescartesNumber.isDescartesNumber_of_odd_almostPerfect"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "descartes_cube_free_lt_seven_palomar_module",
+        "theorem_names": [
+          "DescartesNumber.descartes_cubeFree_lt_seven_primeFactors_unique"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos1010_erdos_palomar_module",
+        "theorem_names": [
+          "Erdos1010.erdos_1010.variants.erdos"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos1010.erdos_1010.variants.erdos",
+            "palomar_ids": [
+              "PALOMAR-2026-12-14-000054",
+              "PALOMAR-2026-12-13-000001",
+              "PALOMAR-2026-12-04-000084"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos1048_pommerenke_ncard_palomar_module",
+        "theorem_names": [
+          "Erdos1048.erdos_1048.variants.pommerenke_ncard_components"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos1048.erdos_1048.variants.pommerenke_ncard_components",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000008"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos1066_pach_toth_palomar_module",
+        "theorem_names": [
+          "Erdos1066.erdos_1066.variants.pach_toth"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos1084_easy_upper_d2_palomar_module",
+        "theorem_names": [
+          "Erdos1084.erdos_1084.variants.easy_upper_d2"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos1111_el_zahar_erdos_palomar_module",
+        "theorem_names": [
+          "Erdos1111.erdos_1111.variants.el_zahar_erdos",
+          "Erdos1111.erdos_1111.variants.three_three"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos1111.erdos_1111.variants.el_zahar_erdos",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000059",
+              "PALOMAR-2026-12-14-000033",
+              "PALOMAR-2026-12-14-000029",
+              "PALOMAR-2026-12-13-000005",
+              "PALOMAR-2026-11-14-000024"
+            ]
+          },
+          {
+            "theorem": "Erdos1111.erdos_1111.variants.three_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000059",
+              "PALOMAR-2026-12-14-000033",
+              "PALOMAR-2026-12-13-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos1111_three_three_palomar_module",
+        "theorem_names": [
+          "Erdos1111.erdos_1111.variants.three_three"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos1111.erdos_1111.variants.three_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000059",
+              "PALOMAR-2026-12-14-000033",
+              "PALOMAR-2026-12-13-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos1171_k_one_palomar_module",
+        "theorem_names": [
+          "Erdos1171.erdos_1171.variants.k_one"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos1189_simpson_palomar_module",
+        "theorem_names": [
+          "Erdos1189.erdos_1189.variants.simpson"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos1198_hindman_smith_palomar_module",
+        "theorem_names": [
+          "Erdos1198.erdos_1198"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos1198.erdos_1198",
+            "palomar_ids": [
+              "PALOMAR-2026-12-16-000037",
+              "PALOMAR-2026-12-13-000011"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos1203_lower_bound_palomar_module",
+        "theorem_names": [
+          "Erdos1203.erdos_1203.variants.lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos127_alon_upper_palomar_module",
+        "theorem_names": [
+          "Erdos127.erdos_127.variants.alon_upper"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos127.erdos_127.variants.alon_upper",
+            "palomar_ids": [
+              "PALOMAR-2026-12-07-000055"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos131_elrss_palomar_module",
+        "theorem_names": [
+          "Erdos131.erdos_131.variants.elrss"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos131.erdos_131.variants.elrss",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000011"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos133_lower_bound_palomar_module",
+        "theorem_names": [
+          "Erdos133.erdos_133.variants.lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos150_nesetril_palomar_module",
+        "theorem_names": [
+          "Erdos150.erdos_150.variants.erdos_nesetril"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos168_limit_exists_palomar_module",
+        "theorem_names": [
+          "Erdos168.erdos_168.variants.limit_exists"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos168.erdos_168.variants.limit_exists",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos174_brick_palomar_module",
+        "theorem_names": [
+          "Erdos174.erdos_174.variants.brick"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos193_gerver_ramsey_z2_palomar_module",
+        "theorem_names": [
+          "Erdos193.erdos_193_z2"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos193.erdos_193_z2",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000018",
+              "PALOMAR-2026-12-14-000071"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos214_palomar_module",
+        "theorem_names": [
+          "Erdos214.erdos_214.variants.csizmadia_toth",
+          "Erdos214.erdos_214.variants.juhasz_twelve_points",
+          "Erdos214.erdos_214.variants.egmrss"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos214.erdos_214.variants.csizmadia_toth",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000008"
+            ]
+          },
+          {
+            "theorem": "Erdos214.erdos_214.variants.juhasz_twelve_points",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-15-000008",
+              "PALOMAR-2026-12-14-000010"
+            ]
+          },
+          {
+            "theorem": "Erdos214.erdos_214.variants.egmrss",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-15-000008",
+              "PALOMAR-2026-12-14-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos269_infinite_palomar_module",
+        "theorem_names": [
+          "Erdos269.erdos_269.variants.infinite"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos302_upper_nine_tenths_palomar_module",
+        "theorem_names": [
+          "Erdos302.erdos_302.variants.upper_nine_tenths"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos348_geneson_palomar_module",
+        "theorem_names": [
+          "Erdos348.erdos_348"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos351_X_palomar_module",
+        "theorem_names": [
+          "Erdos351.erdos_351.variants.X"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos351.erdos_351.variants.X",
+            "palomar_ids": [
+              "PALOMAR-2026-12-12-000080"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos351_xsq_palomar_module",
+        "theorem_names": [
+          "Erdos351.erdos_351.variants.X_sq"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos351.erdos_351.variants.X_sq",
+            "palomar_ids": [
+              "PALOMAR-2026-12-12-000080"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos357_infinite_set_lower_density_palomar_module",
+        "theorem_names": [
+          "Erdos357.erdos_357.variants.infinite_set_lower_density"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos367_k_ge_three_palomar_module",
+        "theorem_names": [
+          "Erdos367.erdos_367.variants.k_ge_three_lower"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos368_polya_tendsto_palomar_module",
+        "theorem_names": [
+          "Erdos368.erdos_368.variants.tendsto"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": false,
+        "sha256_failed_files": [
+          "comparator.json: FAILED"
+        ],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos418_sigma_palomar_module",
+        "theorem_names": [
+          "Erdos418.erdos_418.variants.sigma"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos418.erdos_418.variants.sigma",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000013"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos418_soln_palomar_module",
+        "theorem_names": [
+          "Erdos418.erdos_418.variants.soln"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos418.erdos_418.variants.soln",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000013",
+              "PALOMAR-2026-12-14-000071"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos436_two_two_palomar_module",
+        "theorem_names": [
+          "Erdos436.erdos_436.variants.two_two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos436.erdos_436.variants.two_two",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos454_pomerance_palomar_module",
+        "theorem_names": [
+          "Erdos454.erdos_454.variants.two_le_limsup"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "MISSING_REPORT",
+        "sandboxed": null,
+        "three_kernels_ok": false,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos454.erdos_454.variants.two_le_limsup",
+            "palomar_ids": [
+              "PALOMAR-2026-12-04-000087"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos455_liminf_palomar_module",
+        "theorem_names": [
+          "Erdos455.erdos_455.variants.liminf"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos455.erdos_455.variants.liminf",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos456_m_div_n_palomar_module",
+        "theorem_names": [
+          "Erdos456.erdos_456.variants.m_div_n"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos480_chung_graham_best_possible_palomar_module",
+        "theorem_names": [
+          "Erdos480.erdos_480.variants.chung_graham_best_possible"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos480.erdos_480.variants.chung_graham_best_possible",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos506_segre_palomar_module",
+        "theorem_names": [
+          "Erdos506.erdos_506.variants.segre_n_eq_eight"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos533_delta_four_palomar_module",
+        "theorem_names": [
+          "Erdos533.erdos_533.variants.delta_four_eq_zero"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos535_abbott_hanson_palomar_module",
+        "theorem_names": [
+          "Erdos535.erdos_535.variants.abbott_hanson",
+          "Erdos535.erdos_535.variants.erdos_upper_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos535.erdos_535.variants.abbott_hanson",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000008"
+            ]
+          },
+          {
+            "theorem": "Erdos535.erdos_535.variants.erdos_upper_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000192",
+              "PALOMAR-2026-12-15-000008"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos535_lower_bound_palomar_module",
+        "theorem_names": [
+          "Erdos535.erdos_535.variants.lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos535.erdos_535.variants.lower_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000192",
+              "PALOMAR-2026-12-15-000008"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos539_sq_isbigo_palomar_module",
+        "theorem_names": [
+          "Erdos539.erdos_539.variants.sq_isBigO"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "MISSING_REPORT",
+        "sandboxed": null,
+        "three_kernels_ok": false,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos539.erdos_539.variants.sq_isBigO",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos576_upper_bound_palomar_module",
+        "theorem_names": [
+          "Erdos576.erdos_576.variants.upper_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos588_karteszi_palomar_module",
+        "theorem_names": [
+          "Erdos588.erdos_588.variants.karteszi"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos590_ge_three_false_palomar_module",
+        "theorem_names": [
+          "Erdos590.erdos_590.variants.ge_three_false"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos590.erdos_590.variants.ge_three_false",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-12-000038"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos590_specker_ge_three_palomar_module",
+        "theorem_names": [
+          "Erdos590.erdos_590.variants.ge_three_false"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos590.erdos_590.variants.ge_three_false",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-12-000038"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos590_specker_two_palomar_module",
+        "theorem_names": [
+          "Erdos590.erdos_590.variants.two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos590.erdos_590.variants.two",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-12-000038"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos629_hmt_recursion_palomar_module",
+        "theorem_names": [
+          "Erdos629.erdos_629.variants.hmt_recursion"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos629.erdos_629.variants.hmt_recursion",
+            "palomar_ids": [
+              "PALOMAR-2026-12-20-000006",
+              "PALOMAR-2026-12-13-000001"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos633_similicuttable_palomar_module",
+        "theorem_names": [
+          "Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000077"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos639_exact_palomar_module",
+        "theorem_names": [
+          "Erdos639.erdos_639.variants.exact"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos639.erdos_639.variants.exact",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000155"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos668_four_points_palomar_module",
+        "theorem_names": [
+          "Erdos668.erdos_668.variants.four_points",
+          "Erdos668.erdos_668.parts.ii"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos669_upper_limit_palomar_module",
+        "theorem_names": [
+          "Erdos669.erdos_669.variants.upper_bound",
+          "Erdos669.erdos_669.variants.limit_le"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos670_dim_one_palomar_module",
+        "theorem_names": [
+          "Erdos670.erdos_670.variants.dim_one"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": false,
+        "sha256_failed_files": [
+          "comparator.json: FAILED"
+        ],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos670.erdos_670.variants.dim_one",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000013"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos732_parts_ii_palomar_module",
+        "theorem_names": [
+          "Erdos732.erdos_732.parts.ii"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos739_galvin_induced_palomar_module",
+        "theorem_names": [
+          "Erdos739.erdos_739.variants.induced"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos739_induced_palomar_module",
+        "theorem_names": [
+          "Erdos739.erdos_739.variants.induced"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos760_erdos_gimbel_palomar_module",
+        "theorem_names": [
+          "Erdos760.erdos_760.variants.erdos_gimbel"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos778_biased_four_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.biased_four"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.biased_four",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos778_clique_density_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.clique_succ",
+          "Erdos778.erdos_778.variants.clique_add_three",
+          "Erdos778.erdos_778.variants.clique_density"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_add_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos778_clique_star456_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.clique_succ",
+          "Erdos778.erdos_778.variants.clique_add_three",
+          "Erdos778.erdos_778.variants.clique_density",
+          "Erdos778.erdos_778.variants.star_succ",
+          "Erdos778.erdos_778.variants.star_density",
+          "Erdos778.erdos_778.variants.clique_add_three_ge_eight",
+          "Erdos778.erdos_778.variants.star_small_one_to_five",
+          "Erdos778.erdos_778.variants.star_four_five_six",
+          "Erdos778.erdos_778.variants.clique_small_one_to_six",
+          "Erdos778.erdos_778.variants.clique_add_three_except_seven",
+          "Erdos778.erdos_778.variants.tight_prefix_bounds"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_add_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos778_clique_succ_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.clique_succ"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos778_complete_clique_star_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.clique_succ",
+          "Erdos778.erdos_778.variants.clique_add_three",
+          "Erdos778.erdos_778.variants.clique_add_three_all",
+          "Erdos778.erdos_778.variants.clique_le_six_iff",
+          "Erdos778.erdos_778.variants.clique_density",
+          "Erdos778.erdos_778.variants.star_succ",
+          "Erdos778.erdos_778.variants.star_density",
+          "Erdos778.erdos_778.variants.star_four_five_six",
+          "Erdos778.erdos_778.variants.star_le_six_iff"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_add_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_add_three_all",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.clique_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos778_star_density_palomar_module",
+        "theorem_names": [
+          "Erdos778.erdos_778.variants.star_succ",
+          "Erdos778.erdos_778.variants.star_density"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_succ",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          },
+          {
+            "theorem": "Erdos778.erdos_778.variants.star_density",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000270",
+              "PALOMAR-2026-12-18-000124"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos781_brown_erdos_freedman_palomar_module",
+        "theorem_names": [
+          "Erdos781.erdos_781.variants.brown_erdos_freedman"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos781.erdos_781.variants.brown_erdos_freedman",
+            "palomar_ids": [
+              "PALOMAR-2026-12-20-000007",
+              "PALOMAR-2026-12-15-000047"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos782_no_four_term_ap_palomar_module",
+        "theorem_names": [
+          "Erdos782.erdos_782.variants.no_four_term_ap"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos786_selfridge_palomar_module",
+        "theorem_names": [
+          "Erdos786.erdos_786.parts.i.selfridge"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos812_befs_lower_bound_palomar_module",
+        "theorem_names": [
+          "Erdos812.erdos_812.variants.lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos812.erdos_812.variants.lower_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000047"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos818_solymosi_palomar_module",
+        "theorem_names": [
+          "Erdos818.erdos_818.variants.solymosi"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos827_n_four_le_palomar_module",
+        "theorem_names": [
+          "Erdos827.erdos_827.variants.n_four_le"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos856_erdos_upper_palomar_module",
+        "theorem_names": [
+          "Erdos856.erdos_856.variants.erdos_upper"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": false,
+        "sha256_failed_files": [
+          "comparator.json: FAILED"
+        ],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos856.erdos_856.variants.erdos_upper",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000008",
+              "PALOMAR-2026-12-14-000054"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos877_cameron_erdos_palomar_module",
+        "theorem_names": [
+          "Erdos877.erdos_877.variants.cameron_erdos"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos877.erdos_877.variants.cameron_erdos",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239",
+              "PALOMAR-2026-12-12-000038"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos889_v0gt1_palomar_module",
+        "theorem_names": [
+          "Erdos889.erdos_889.variants.v0_gt_1"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos890_liminf_lower_bound_palomar_module",
+        "theorem_names": [
+          "Erdos890.erdos_890.variants.liminf_lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos912_selfridge_palomar_module",
+        "theorem_names": [
+          "Erdos912.erdos_912.variants.selfridge"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos934_h_two_palomar_module",
+        "theorem_names": [
+          "Erdos934.erdos_934.variants.h_two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos934.erdos_934.variants.h_two",
+            "palomar_ids": [
+              "PALOMAR-2026-12-16-000020",
+              "PALOMAR-2026-12-15-000013"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos940_baker_brudern_palomar_module",
+        "theorem_names": [
+          "Erdos940.erdos_940.variants.two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos940.erdos_940.variants.two",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000057"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos961_sylvester_schur_palomar_module",
+        "theorem_names": [
+          "Erdos961.erdos_961.sylvester_schur"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos965_komjath_generalization_palomar_module",
+        "theorem_names": [
+          "Erdos965.erdos_965.variants.generalization"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos965.erdos_965.variants.generalization",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000047"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos973_le_one_palomar_module",
+        "theorem_names": [
+          "Erdos973.erdos_973.variants.le_one"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "erdos974_tijdeman_two_tuples_palomar_module",
+        "theorem_names": [
+          "Erdos974.erdos_974.variants.two_tuples"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos974.erdos_974.variants.two_tuples",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000157"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos977_schinzel_palomar_module",
+        "theorem_names": [
+          "Erdos977.erdos_977.variants.schinzel"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos977.erdos_977.variants.schinzel",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000057"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos_131_elrss_palomar_module",
+        "theorem_names": [
+          "Erdos131.erdos_131.variants.elrss"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos131.erdos_131.variants.elrss",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000011"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos_418_soln_palomar_module",
+        "theorem_names": [
+          "Erdos418.erdos_418.variants.soln"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Erdos418.erdos_418.variants.soln",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000013",
+              "PALOMAR-2026-12-14-000071"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "erdos_961_sylvester_schur_palomar_module",
+        "theorem_names": [
+          "Erdos961.erdos_961.sylvester_schur"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "eswarathasan_levine_p2_palomar_module",
+        "theorem_names": [
+          "EswarathasanLevineConjecture.harmonicNumDivisibleSet_two_empty"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "euler_brick_cuboid_palomar_module",
+        "theorem_names": [
+          "EulerBrick.cuboid_perfect_euler_brick"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": false,
+        "sha256_failed_files": [
+          "comparator.json: FAILED"
+        ],
+        "palomar_hits": [
+          {
+            "theorem": "EulerBrick.cuboid_perfect_euler_brick",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000047",
+              "PALOMAR-2026-08-20-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "green22_lower_nine_palomar_module",
+        "theorem_names": [
+          "Green22.green_22.variants.lower_nine"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "green40_f_tilde_two_palomar_module",
+        "theorem_names": [
+          "Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "green40_upper_bound_f_two_palomar_module",
+        "theorem_names": [
+          "Green40.green_40.upper_bound_f_two"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "green44_less_than_sqrt_palomar_module",
+        "theorem_names": [
+          "Green44.green_44.variants.less_than_sqrt"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "hall_ratio_conjecture_palomar_module",
+        "theorem_names": [
+          "HallRatioConjecture.hall_ratio_conjecture.variants.unbounded",
+          "HallRatioConjecture.hall_ratio_conjecture"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "independent_domination_palomar_module",
+        "theorem_names": [
+          "Arxiv.«2107.00295».independentDominationEven",
+          "Arxiv.«2107.00295».independentDominationOdd"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Arxiv.«2107.00295».independentDominationEven",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000159",
+              "PALOMAR-2026-12-15-000013"
+            ]
+          },
+          {
+            "theorem": "Arxiv.«2107.00295».independentDominationOdd",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000159",
+              "PALOMAR-2026-12-15-000013"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "kourovka_19_25_palomar_module",
+        "theorem_names": [
+          "Kourovka.«19.25».kourovka_19_25"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Kourovka.«19.25».kourovka_19_25",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000291"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "kourovka_20_49_solvable_palomar_module",
+        "theorem_names": [
+          "Kourovka.«20.49».kourovka_20_49.variants.solvable"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Kourovka.«20.49».kourovka_20_49.variants.solvable",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000291",
+              "PALOMAR-2026-12-14-000017"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "kourovka_20_52_burnside_palomar_module",
+        "theorem_names": [
+          "Kourovka.«20.52».kourovka_20_52.variants.burnside"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "kourovka_20_76_muliarchyk_palomar_module",
+        "theorem_names": [
+          "Kourovka.«20.76».kourovka_20_76"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "kriesell_katona_soltesz_varga_palomar_module",
+        "theorem_names": [
+          "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "log_rank_lower_bound_palomar_module",
+        "theorem_names": [
+          "LogRankConjecture.log_lower_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "LogRankConjecture.log_lower_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-21-000081"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "mathoverflow_210811_katona_soltesz_varga_palomar_module",
+        "theorem_names": [
+          "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "Mathoverflow210811.kriesell_conjecture.variants.katona_soltesz_varga",
+            "palomar_ids": [
+              "PALOMAR-2026-12-15-000015"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "niemenmaa_csorgo_class_three_palomar_module",
+        "theorem_names": [
+          "NiemenmaaConjecture.csorgo_abelian_inner_mapping_class_three"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "NiemenmaaConjecture.csorgo_abelian_inner_mapping_class_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000291"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "non_inner_gaschutz_palomar_module",
+        "theorem_names": [
+          "NonInnerAutomorphism.gaschutz_non_inner_p_power_automorphism",
+          "NonInnerAutomorphism.gaschutz_hasNonInnerAut_of_card_gt_prime"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "NonInnerAutomorphism.gaschutz_non_inner_p_power_automorphism",
+            "palomar_ids": [
+              "PALOMAR-2026-12-16-000060",
+              "PALOMAR-2026-12-16-000028"
+            ]
+          },
+          {
+            "theorem": "NonInnerAutomorphism.gaschutz_hasNonInnerAut_of_card_gt_prime",
+            "palomar_ids": [
+              "PALOMAR-2026-12-16-000060",
+              "PALOMAR-2026-12-16-000028"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "oeis_a100478_palomar_module",
+        "theorem_names": [
+          "OeisA100478.conjecture"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "oeis_a261680_palomar_module",
+        "theorem_names": [
+          "OeisA261680.conjecture"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "oeis_a261876_palomar_module",
+        "theorem_names": [
+          "OeisA261876.conjecture_2"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "property_b_three_palomar_module",
+        "theorem_names": [
+          "Finset.hasPropertyB_of_card_le_six",
+          "PropertyBNumber.propertyBNumber_three"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "pudlak_p_optimal_palomar_module",
+        "theorem_names": [
+          "PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "ramsey_3_6_palomar_module",
+        "theorem_names": [
+          "RamseyNumbers.ramsey_number_three_six"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "RamseyNumbers.ramsey_number_three_six",
+            "palomar_ids": [
+              "PALOMAR-2026-12-12-000080"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "rota_basis_rank3_palomar_module",
+        "theorem_names": [
+          "RotaBasisConjecture.rota_basis_conjecture.variants.rank_le_three"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "RotaBasisConjecture.rota_basis_conjecture.variants.rank_le_three",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000093",
+              "PALOMAR-2026-12-16-000060"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "rotkiewicz_mersenne_palomar_module",
+        "theorem_names": [
+          "Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": false,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "seymour_chen_shen_yuster_palomar_module",
+        "theorem_names": [
+          "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.chen_shen_yuster"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.chen_shen_yuster",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000096"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "seymour_dean_tournament_palomar_module",
+        "theorem_names": [
+          "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000096",
+              "PALOMAR-2026-12-18-000157"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "seymour_second_neighborhood_tournament_palomar_module",
+        "theorem_names": [
+          "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000096",
+              "PALOMAR-2026-12-18-000157"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "seymour_tournament_palomar_module",
+        "theorem_names": [
+          "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000096",
+              "PALOMAR-2026-12-18-000157"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "smith_number_mcdaniel_palomar_module",
+        "theorem_names": [
+          "SmithNumber.mcdaniel_infinitely_many_smith_numbers"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SmithNumber.mcdaniel_infinitely_many_smith_numbers",
+            "palomar_ids": [
+              "PALOMAR-2026-12-04-000053"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "snake_upper_bound_dk67_palomar_module",
+        "theorem_names": [
+          "SnakeInBox.snake_upper_bound"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SnakeInBox.snake_upper_bound",
+            "palomar_ids": [
+              "PALOMAR-2026-12-13-000005"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "tournament_anti_sidorenko_single_even_palomar_module",
+        "theorem_names": [
+          "SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000175"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "tuza_wang_haxell_palomar_module",
+        "theorem_names": [
+          "TuzaConjecture.tuza_conjecture.variants.wang",
+          "TuzaConjecture.tuza_conjecture.variants.haxell"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "TuzaConjecture.tuza_conjecture.variants.haxell",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000175"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "weighing_matrix_asymptotic_palomar_module",
+        "theorem_names": [
+          "WeighingMatrix.weighing_matrix_conjecture.variants.asymptotic"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "whitehead_subsingleton_palomar_module",
+        "theorem_names": [
+          "WhiteheadGroup.hasTrivialWhiteheadGroup_of_subsingleton"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii91_counterexample_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture91.conjecture91"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture91.conjecture91",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000154"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_104_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture104.conjecture104"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_105_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture105.conjecture105"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_107_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture107.conjecture107"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_128_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture128.conjecture128"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_132_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture132.conjecture132"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_184_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture184.conjecture184"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture184.conjecture184",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000147"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_193_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture193.conjecture193"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_202_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture202.conjecture202"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_204_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture204.conjecture204"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_210_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture210.conjecture210"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_212_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture212.conjecture212"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_214_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture214.conjecture214"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_21_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture21.conjecture21"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_22_min12_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture22.conjecture22"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_22_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture22.conjecture22"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_23_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture23.conjecture23"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture23.conjecture23",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000155"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_255_fixed_total_domination_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture255.conjecture255.variants.fixed_total_domination"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture255.conjecture255.variants.fixed_total_domination",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_269_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture269.conjecture269"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture269.conjecture269",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000057"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_26_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture26.conjecture26"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_28_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture28.conjecture28"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_3_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture3.conjecture3"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_401a_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture401a.conjecture401a"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture401a.conjecture401a",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000239"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_422c_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture422c.conjecture422c"
+        ],
+        "has_external_kernels": false,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": false,
+        "sha256_failed_files": [
+          "Challenge.lean: FAILED",
+          "Solution.lean: FAILED",
+          "comparator.json: FAILED",
+          "lakefile.toml: FAILED"
+        ],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture422c.conjecture422c",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000057"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_60_counterexample_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture60.conjecture60"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_60_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture60.conjecture60"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_6_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture6.conjecture6"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_87_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture87.conjecture87"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_88_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture88.conjecture88"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [],
+        "all_theorems_unregistered": true
+      },
+      {
+        "module_dir": "wowii_91_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture91.conjecture91"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture91.conjecture91",
+            "palomar_ids": [
+              "PALOMAR-2026-12-18-000154"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      },
+      {
+        "module_dir": "wowii_graph_conjecture_16_palomar_module",
+        "theorem_names": [
+          "WrittenOnTheWallII.GraphConjecture16.conjecture16"
+        ],
+        "has_external_kernels": true,
+        "report_judgement": "accepted",
+        "sandboxed": true,
+        "three_kernels_ok": true,
+        "sha256_ok": true,
+        "sha256_failed_files": [],
+        "palomar_hits": [
+          {
+            "theorem": "WrittenOnTheWallII.GraphConjecture16.conjecture16",
+            "palomar_ids": [
+              "PALOMAR-2026-12-19-000096"
+            ]
+          }
+        ],
+        "all_theorems_unregistered": false
+      }
+    ]
+  }
+}

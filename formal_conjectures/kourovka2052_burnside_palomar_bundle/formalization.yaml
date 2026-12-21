@@ -18,7 +18,7 @@ classification:
     - 20C15
 sources:
   - title: "FormalConjectures/Kourovka/20_52.lean in google-deepmind/formal-conjectures"
-    id: "https://github.com/google-deepmind/formal-conjectures/blob/3b372d14798747d5b5d7b949149393f11923604d/FormalConjectures/Kourovka/20_52.lean"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/e8220070c3edde09d4c8f41a1235cbfd60ba6892/FormalConjectures/Kourovka/20_52.lean"
     type: formalization
     relationship: independently-proves
     note: >-
