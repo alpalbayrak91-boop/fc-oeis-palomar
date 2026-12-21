@@ -1,0 +1,21 @@
+name = "wowii_22_min12_palomar_module"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "6ebcce37335bcb6bca64596e5d57bb3035648030"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

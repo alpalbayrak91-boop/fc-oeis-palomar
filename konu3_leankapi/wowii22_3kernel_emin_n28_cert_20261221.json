@@ -1,0 +1,84 @@
+{
+  "paket_kodu": "FLEX-202612141818-A1F4E6",
+  "konu": "KONU-3-LEAN4-META-DENETIM",
+  "hesap": "faruki985310@gmail.com",
+  "model": "Carbon",
+  "tarih_utc": "2026-12-21",
+  "upstream_target": {
+    "repo": "google-deepmind/formal-conjectures",
+    "path": "FormalConjectures/WrittenOnTheWallII/GraphConjecture22.lean",
+    "blob_sha": "21dac435e59557b26b4f8e5a4711f7512d057e97",
+    "open_solution_prs": 0
+  },
+  "palomar_3kernel_seals": [
+    {
+      "module": "formal_conjectures/wowii_22_min12_palomar_module",
+      "witness": "Fin 12, 29 edges (doubly extremal n_min=12, m_min(12)=29)",
+      "kernels": ["Lean default v4.37.0-rc1", "nanoda", "con-ron (--verified, 9376 decls)"],
+      "judgement": "accepted",
+      "comparator_rc": 0,
+      "sha256sums_ok": "7/7"
+    },
+    {
+      "module": "formal_conjectures/wowii_105_palomar_module",
+      "witness": "Fin 18, 23 edges (indepNum>=16, domNum<=2, largestInducedTree<=12)",
+      "kernels": ["Lean default v4.37.0-rc1", "nanoda", "con-ron (--verified, 11363 decls)"],
+      "judgement": "accepted",
+      "comparator_rc": 0,
+      "sha256sums_ok": "7/7"
+    },
+    {
+      "module": "formal_conjectures/wowii_107_palomar_module",
+      "witness": "Fin 10, 15 edges (ediam=3, |B|=8, avgB=2, distEven<=5, indepNum>=6)",
+      "kernels": ["Lean default v4.37.0-rc1", "nanoda", "con-ron (--verified, 9661 decls)"],
+      "judgement": "accepted",
+      "comparator_rc": 0,
+      "sha256sums_ok": "7/7"
+    }
+  ],
+  "global_minimum_edge_theorem": {
+    "e_min_c22": 18,
+    "unique_e_min_c22_witness": {
+      "name": "T_19 = Cat6(2, 11)",
+      "n": 19,
+      "m": 18,
+      "is_tree": true,
+      "graph6": "RhG`@?_G@?C?G?G?O???@??C??_?@?",
+      "diam": 6,
+      "kB": 12,
+      "sumAll": 1036,
+      "sumB": 648,
+      "ceil2V": 7,
+      "ceil2B": 6
+    },
+    "e_min_w22": 15,
+    "e_min_w22_counts": {
+      "n10_m15": 5,
+      "n12_m15": 1
+    },
+    "non_tree_connected_graphs_scanned_12_to_18_m_le_18": 201716771,
+    "non_tree_c22_hits_m_le_18": 0,
+    "sparse_m_min_upper_bounds_12_to_19": {
+      "12": 29,
+      "13": 33,
+      "14": 31,
+      "15": 32,
+      "16": 30,
+      "17": 25,
+      "18": 22,
+      "19": 18
+    },
+    "m_min_exact_for_all_n_ge_19": "n - 1 (attained by trees Cat6(p,c) and Cat5(1,15) at n=21)"
+  },
+  "unlabeled_tree_census_1_to_28": {
+    "cumulative_trees_evaluated": 3222181088,
+    "w_22_tree_n17_to_28": [1, 6, 30, 74, 174, 366, 871, 1927, 4371, 9628, 21674, 48228],
+    "c_22_tree_n19_to_28": [1, 3, 13, 36, 85, 189, 463, 1146, 2575, 6099],
+    "new_terms_computed_in_this_turn": {
+      "n27": {"A000055": 751065460, "w_22_tree": 21674, "c_22_tree": 2575},
+      "n28": {"A000055": 2023443032, "w_22_tree": 48228, "c_22_tree": 6099}
+    },
+    "oeis_local_392k_matches": 0,
+    "oeis_live_api_http200_matches": 0
+  }
+}
