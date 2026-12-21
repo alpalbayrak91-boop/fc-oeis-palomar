@@ -36,15 +36,13 @@
   "build_solution":
   {"output":
    {"proc":
-    {"stdout":
-     "⚠ [3369/3371] Built Solution (8.1s)\nwarning: Solution.lean:192:18: This simp argument is unused:\n  Sym2.eq_iff\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hne_ab, hne_bc, hne_ca, hne_ab.symm, hne_ca.symm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nBuild completed successfully (3371 jobs).\n",
-     "stderr": ""}},
+    {"stdout": "Build completed successfully (3371 jobs).\n", "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [3369/3371] Built Challenge (7.5s)\nwarning: Challenge.lean:40:8: declaration uses `sorry`\nBuild completed successfully (3371 jobs).\n",
+     "⚠ [3369/3371] Replayed Challenge\nwarning: Challenge.lean:40:8: declaration uses `sorry`\nBuild completed successfully (3371 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

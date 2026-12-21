@@ -36,15 +36,13 @@
   "build_solution":
   {"output":
    {"proc":
-    {"stdout":
-     "⚠ [2415/2417] Built Solution (9.2s)\nwarning: Solution.lean:16:100: This line exceeds the 100 character limit, please shorten it!\n\nNote: This linter can be disabled with `set_option linter.style.longLine false`\nBuild completed successfully (2417 jobs).\n",
-     "stderr": ""}},
+    {"stdout": "Build completed successfully (2417 jobs).\n", "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [2415/2417] Built Challenge (5.4s)\nwarning: Challenge.lean:33:8: declaration uses `sorry`\nBuild completed successfully (2417 jobs).\n",
+     "⚠ [2415/2417] Replayed Challenge\nwarning: Challenge.lean:33:8: declaration uses `sorry`\nBuild completed successfully (2417 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}
