@@ -1,0 +1,116 @@
+version: "v0.4"
+
+project:
+  name: "OEIS A015976: Base-b Reverse-and-Add Carry Symmetry and Exact n-Digit Palindrome Recurrence"
+  description: >-
+    Pure-Init Lean 4 formalization of universal carry-symmetry theorems for base-b
+    Reverse-and-Add (x + rev_b(x)) and the exact closed-form enumeration of n-digit
+    positive base-10 integers in OEIS A015976 (integers reaching a palindrome in one
+    Reverse-and-Add step, x + A004086(x) in A002113). Proves that even-length digit
+    vectors can never trigger exactly one carry, characterizes all single-carry odd
+    digit lengths, evaluates 2D digit-pair triangle counts in closed form, establishes
+    universal even-base and odd-base odd/even step ratios, and proves the fourth-order
+    linear recurrence a(n) = 64 * a(n - 2) - 495 * a(n - 4) for n >= 6 with twin
+    eigenvalues 55 and 9.
+  authors:
+    - "Alp Albayrak"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Alp Albayrak"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11A63", "05A15", "11B37"]
+
+sources:
+  - title: "OEIS A015976: Numbers k such that k + reverse(k) is a palindrome"
+    contributors:
+      - name: "Olivier Gerard"
+        role: "author"
+    id: "https://oeis.org/A015976"
+    type: "other"
+    location: "Sequence definition and base-10 Reverse-and-Add map A056964"
+    relationship: "extends"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Defines the base-10 one-step Reverse-and-Add palindrome locus A015976 whose
+      exact n-digit term counts (4, 53, 233, 2547, 12447, 136773, ...) are governed
+      by P1_all_closed 10 n and P1_all_b10_order4_recurrence.
+  - title: "OEIS A370842: Positive integers k such that k + reverse(k) has no carries in base 10"
+    id: "https://oeis.org/A370842"
+    type: "other"
+    relationship: "other"
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Carry-free locus corresponding to carryCount 10 0 (digitSumVec ds) = 0,
+      contributing 45 * 55^(k - 1) even-length and 225 * 55^(k - 1) odd-length
+      n-digit integers alongside 8 * 9^(k - 1) top-overflow 1...1 bridge sums.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: "other"
+    note: >-
+      Follows the standalone OEIS Palomar package layout used across OeisPalomar.
+
+status:
+  scope: >-
+    Proves 11 exported universal theorems on base-b Reverse-and-Add carry symmetry,
+    2D digit-pair grid enumeration, and the base-10 fourth-order recurrence for
+    n-digit A015976 counts from Lean's Init prelude alone (zero Mathlib imports).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext"]
+  main_results:
+    - declaration: "OeisA015976.P1_all_b10_order4_recurrence"
+      file: "OeisPalomar/A015976/Solution.lean"
+    - declaration: "OeisA015976.even_digits_carryCount_ne_one"
+      file: "OeisPalomar/A015976/Solution.lean"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini (Google)"]
+      framework: "Gemini web app with local Lake, Comparator, and 4-engine Python verification"
+      tool_setup: >-
+        AI coding agents drafted the Pure-Init Lean 4 proofs and 4-engine Python
+        verification script, and verified Solution against Challenge with lake
+        comparator (Lean, NanoDa, and con-ron kernels) on Lean v4.37.0-rc1.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "one cloud virtual machine, used for compilation"
+      prompting_notes: >-
+        Prepared as a standalone Pure-Init Lean 4 Palomar formalization accompanying
+        the base-10 one-step Reverse-and-Add n-digit palindrome enumeration.
+  spend_usd: "not tracked"
+  notes: >-
+    Produced with AI coding agent assistance and mechanically verified across Lean,
+    NanoDa, and con-ron via lake comparator plus exhaustive 4-engine Python checks.
+    The human author directed the work and is responsible for the repository.
+
+fidelity:
+  divergences: >-
+    Formulates carry propagation directly on little-endian base-b digit vectors and
+    closed-form n-digit enumerators E0_closed, E1_closed, P1_all_closed, and
+    P1_full_closed using only Lean's Init prelude.
+
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: >-
+    Checked with lake comparator across Lean, NanoDa, and con-ron kernels and
+    cross-checked against 1,400,226 exhaustive integer evaluations in Python.
+
+alignment:
+  namespace: "OeisA015976"
+  statements:
+    - source: "OEIS A015976 n-digit term count and base-10 twin-eigenvalue (55, 9) recurrence"
+      lean: "OeisA015976.P1_all_b10_order4_recurrence"
+      module: "OeisPalomar.A015976.Solution"
+      status: "proved"
+      note: "Proves P1_all_closed 10 n + 495 * P1_all_closed 10 (n - 4) = 64 * P1_all_closed 10 (n - 2) for all n >= 6."
+
+acknowledgements: >-
+  OEIS Foundation; Olivier Gerard (A015976); Lean 4 and Palomar Comparator maintainers.
