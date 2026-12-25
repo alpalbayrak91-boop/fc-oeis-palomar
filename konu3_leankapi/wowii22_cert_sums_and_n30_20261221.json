@@ -1,0 +1,135 @@
+{
+  "paket_kodu": "FLEX-202612141818-A1F4E6",
+  "konu": "KONU-3-LEAN4-META-DENETIM",
+  "hesap": "faruki985310@gmail.com",
+  "model": "Carbon",
+  "tarih_utc": "2026-12-21",
+  "upstream_target": {
+    "repo": "google-deepmind/formal-conjectures",
+    "file": "FormalConjectures/WrittenOnTheWallII/GraphConjecture22.lean",
+    "theorem": "WrittenOnTheWallII.GraphConjecture22.conjecture22",
+    "open_prs": 0,
+    "closed_statement_fix_pr": "https://github.com/google-deepmind/formal-conjectures/pull/3823"
+  },
+  "certified_tree_metric_sums_lean4": {
+    "file": "konu3_leankapi/Wowii22CertifiedTreeMetricSums_20261221.lean",
+    "bytes": 40515,
+    "sha256": "4811f57aeaf28f3de5f7643f213724222d94d4b324e6a848eeb9daf1817084bc",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "flags": [
+      "--trust=0",
+      "-DwarningAsError=true"
+    ],
+    "lean_rc": 0,
+    "hub_sandbox_lean_rc": 0,
+    "uses_decide": false,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cat6_sum_all_formula": "2*c^2 + 10*c*p + 40*c + 2*p^2 + 28*p + 70",
+    "cat6_sum_periph_formula": "2*c^2 + 5*c*p + 25*c + 3*p + 15",
+    "cat5_1_c_sum_all_formula": "2*c^2 + 36*c + 62",
+    "cat5_1_c_sum_periph_formula": "2*c^2 + 22*c + 13",
+    "scope_proved": "forall n >= 19, exists connected tree T on n vertices (n - 1 edges) whose actual finite double vertex-distance sums over V x V and B(T) x V refute WOWII Conjecture 22"
+  },
+  "unlabeled_tree_census_n1_to_30": {
+    "cpp_engine": "konu3_leankapi/wowii22_streaming_n30_20261221.cpp",
+    "cpp_sha256": "21446ac1bef261e9cce62ee023fcba434229e5e01385bcce54a0c89056a0181d",
+    "n_range": [
+      1,
+      30
+    ],
+    "cumulative_unlabeled_trees": 23522619475,
+    "speedup_at_n28": {
+      "prior_nonstreaming_sec": 385.41,
+      "streaming_sec": 18.45,
+      "ratio": 20.89
+    },
+    "new_terms_computed": {
+      "n29": {
+        "A000055": 5469566585,
+        "w_22_tree": 108571,
+        "c_22_tree": 13752,
+        "sec": 50.14
+      },
+      "n30": {
+        "A000055": 14830871802,
+        "w_22_tree": 242286,
+        "c_22_tree": 32169,
+        "sec": 107.2
+      }
+    },
+    "w_22_tree_offset17_to_30": [
+      1,
+      6,
+      30,
+      74,
+      174,
+      366,
+      871,
+      1927,
+      4371,
+      9628,
+      21674,
+      48228,
+      108571,
+      242286
+    ],
+    "c_22_tree_offset19_to_30": [
+      1,
+      3,
+      13,
+      36,
+      85,
+      189,
+      463,
+      1146,
+      2575,
+      6099,
+      13752,
+      32169
+    ],
+    "oeis_local_392k_matches": 0,
+    "oeis_live_web_matches": 0
+  },
+  "palomar_3kernel_zero_warning_modules": {
+    "wowii_22_palomar_module": {
+      "vertices": 42,
+      "edges": 80,
+      "con_ron_decls": 9508,
+      "sha256sums_ok": "7/7",
+      "warnings": 0
+    },
+    "wowii_22_min12_palomar_module": {
+      "vertices": 12,
+      "edges": 29,
+      "con_ron_decls": 9376,
+      "sha256sums_ok": "7/7",
+      "warnings": 0,
+      "uses_decide_on_fin12": true
+    },
+    "wowii_105_palomar_module": {
+      "vertices": 18,
+      "con_ron_decls": 11363,
+      "sha256sums_ok": "7/7",
+      "warnings": 0,
+      "linter_fix": "removed unused Sym2.eq_iff simp arg"
+    },
+    "wowii_107_palomar_module": {
+      "vertices": 10,
+      "edges": 15,
+      "con_ron_decls": 9661,
+      "sha256sums_ok": "7/7",
+      "warnings": 0
+    }
+  },
+  "independent_python_verifications": {
+    "python_verifier": "konu3_leankapi/verify_wowii22_cert_sums_and_n30_20261221.py",
+    "python_verifier_sha256": "ed9065e7b4b69d984e230f22460392161ef10339d91789ba58e8a1ddb9c3dea1",
+    "alp_bulut_python3_O": "4/4 OK (15.302s)",
+    "hub_sandbox_python": "exit_code=0 (SANDBOX_PYTHON_CERT_SUMS_OK)",
+    "enzonic_zone2_4vcpu": "returncode=0 (ENZONIC_ZONE2_OK, 9089191 trees n=1..22, 20.7336s, stdout_sha256=38c77b2488b2fd318c3d4ae86946424ebd95822b7ecb7596f013bbd652143179)"
+  }
+}
