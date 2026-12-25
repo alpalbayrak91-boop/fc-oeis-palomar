@@ -1,0 +1,23 @@
+{
+  "challenge_module": "OeisPalomar.A015976.Challenge",
+  "solution_module": "OeisPalomar.A015976.Solution",
+  "theorem_names": [
+    "OeisA015976.carryCount_eq_zero_iff",
+    "OeisA015976.even_palindromic_sums_carryCount_ne_one",
+    "OeisA015976.even_digits_carryCount_ne_one",
+    "OeisA015976.odd_len3_single_carry_iff",
+    "OeisA015976.odd_ge5_single_carry_iff",
+    "OeisA015976.countGridSumLt_eq_closed",
+    "OeisA015976.E1_closed_even_zero",
+    "OeisA015976.ratio_even_base_universal",
+    "OeisA015976.ratio_odd_base_universal",
+    "OeisA015976.P1_all_b10_order4_recurrence",
+    "OeisA015976.base3_c1_c2_collapse_universal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
