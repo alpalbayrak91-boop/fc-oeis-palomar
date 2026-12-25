@@ -7,6 +7,8 @@ Pure-Init Lean 4 (`--trust=0 -DwarningAsError=true`):
 - Zero external imports (no Mathlib required for kernel check).
 - Zero `sorry`, zero `decide`, zero `native_decide`.
 -/
+module
+
 
 namespace WrittenOnTheWallII.GraphConjecture22.GlobalExtremal
 

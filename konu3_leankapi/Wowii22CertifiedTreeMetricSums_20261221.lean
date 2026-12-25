@@ -13,6 +13,8 @@ Pure-Init Lean 4 (`--trust=0 -DwarningAsError=true`):
   (and likewise `sumV5` on `V5 c` for `n = 21` at `c = 15`) equal the closed-form polynomials
   and refute WOWII Conjecture 22 for every `n >= 19`.
 -/
+module
+
 
 namespace WrittenOnTheWallII.GraphConjecture22.CertifiedTreeMetric
 
