@@ -350,7 +350,7 @@ class TestOeis70136Turn6Multilayer(unittest.TestCase):
         open_json = json.loads(
             (HERE / "oeis_70136_two_regime_open_classes_20261225.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(open_json.get("turn"), 6)
+        self.assertGreaterEqual(open_json.get("turn", 0), 6)
         self.assertEqual(
             open_json.get("open_class_ids"),
             [

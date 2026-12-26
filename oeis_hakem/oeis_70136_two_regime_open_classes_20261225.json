@@ -1,11 +1,12 @@
 {
   "problem_id": "OEIS-70136-BAE92E-1",
   "task_id": "OT-HAVUZ-2612221942-7e57",
-  "turn": 6,
+  "turn": 8,
   "seat": "U206",
   "date_utc": "2026-12-26",
   "target_sequence": "c+(n): maximum edges in simple Cay+(Z_n, S) with no 4-regular subgraph (offset 5,1)",
   "compiled_lean4_files": [
+    "oeis_hakem/CayleySumTurn8IsolatedD5AndPolychromatic20261226.lean",
     "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.lean",
     "oeis_hakem/CayleySumTurn5Closures20261225.lean",
     "oeis_hakem/CayleySumBSupportAndRegimeBridge20261225.lean",
@@ -19,13 +20,55 @@
       "k": 9,
       "n": 36,
       "examples": [
-        [0, 3, 12, 18, 21],
-        [0, 3, 12, 18, 30],
-        [0, 3, 18, 21, 30],
-        [0, 6, 9, 18, 24],
-        [0, 6, 9, 24, 27],
-        [0, 6, 15, 18, 24],
-        [0, 6, 18, 24, 27]
+        [
+          0,
+          3,
+          12,
+          18,
+          21
+        ],
+        [
+          0,
+          3,
+          12,
+          18,
+          30
+        ],
+        [
+          0,
+          3,
+          18,
+          21,
+          30
+        ],
+        [
+          0,
+          6,
+          9,
+          18,
+          24
+        ],
+        [
+          0,
+          6,
+          9,
+          24,
+          27
+        ],
+        [
+          0,
+          6,
+          15,
+          18,
+          24
+        ],
+        [
+          0,
+          6,
+          18,
+          24,
+          27
+        ]
       ],
       "mechanism": "All 7 sets satisfy S subset 3*Z_36 (3x lifts of the two n=12 sporadic 4-regular-free orbits [0,1,4,6,7] and [0,1,4,6,10]). G splits into C0 (12 vertices, isomorphic to n=12 exception, 0 4-regular subgraphs) disjoint from C1 U C2 (24 vertices, 5-regular bipartite). Hence |B|=1 and |B|=2 are infeasible (min |B|=12), and all 7 are already closed for all k by coset_four_any_divisor_ge3_has_four_regular (d=3)."
     }
@@ -161,10 +204,13 @@
           "div4_odd2_symmetric_evens_has_four_regular",
           "div4_odd2_one_layer_bridge_has_four_regular",
           "div4_half_period_evens_two_odds_has_four_regular",
-          "div4_half_period_evens_antipodal_one_odd_has_four_regular"
+          "div4_half_period_evens_antipodal_one_odd_has_four_regular",
+          "polychromatic_disjoint_walks_has_four_regular",
+          "d5_four_layer_odd_defect_cut_obstruction",
+          "d5_four_layer_tutte_barrier_inequality"
         ],
         "empirical_verification": "100% possess an L<=4 multi-layer D5 decomposition across k=8..35 (and 721/721 = 100.0% of span4 orbits across k=4..7); single-even-walk + odd-bridge with s0 in S_even covers 505/515 (98.1%) of ODD2 and 200/206 (97.1%) of ODD1 span4 orbits at k=4..7.",
-        "smallest_missing_lemma": "Universal existence of L<=4 pairwise-disjoint walk layers (or Tutte inequality on G[D5]) for general asymmetric |S_odd| in {1, 2} outside F1..F4 and the closed r1+r2 in {k, 2k, 3k} / 1-layer families."
+        "smallest_missing_lemma": "Sufficiency of non-coset4 + outside {F1..F4, E1..E3} to exclude Tutte barriers q > |U| (conversely necessary by d5_four_layer_tutte_barrier_inequality / d5_four_layer_odd_defect_cut_obstruction) for general asymmetric |S_odd| in {1, 2} at k > 35."
       }
     ]
   },
@@ -219,10 +265,31 @@
           "two_walks_and_two_bridges_four_defects_has_four_regular",
           "mod4_2_m2_symmetric_evens_has_four_regular",
           "mod4_2_m2_one_layer_bridge_has_four_regular",
-          "mod4_2_m2_sporadic_n14_has_four_regular"
+          "mod4_2_m2_sporadic_n14_has_four_regular",
+          "polychromatic_disjoint_walks_has_four_regular",
+          "d5_four_layer_odd_defect_cut_obstruction",
+          "d5_four_layer_tutte_barrier_inequality"
         ],
         "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); across k=2..7 (741 orbits), 740/741 have L<=4 D5 walk layers (739/740 via single-even-walk + odd-bridge with s0 in S_even) and the sole non-span4 orbit n=14 [0,1,3,8,10] is now closed in Lean 4 via B={0}, s0=8, L=0.",
-        "smallest_missing_lemma": "Universal existence of disjoint (K1, K2)-step walk + odd-bridge layers for general non-coset4 M2 triples with r1+r2 != 2k+1."
+        "smallest_missing_lemma": "General Menger/Tutte sufficiency (absence of odd-defect alternating cuts blocking polychromatic_disjoint_walks_has_four_regular) for non-coset4 M2 triples with r1+r2 != 2k+1 at k > 18."
+      },
+      {
+        "class_id": "4K2_M3_ISOLATED_D5_DOUBLING_ALL",
+        "condition": "100% of |S|=6, |S_odd|=0 sets S = 2*T on Z_{2m} (m odd) having a 5-subset with an isolated G[D5] vertex (classified via 2*A=A into 31|m 5-cycle and 21|m (2+3)-cycle across all odd q >= 1, all unit multiples, and all even shifts)",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "isolated_d5_implies_shifted_doubling_invariant",
+          "derangement_five_cycles",
+          "div31_of_mul32_mod_eq",
+          "div21_of_mul4_and_mul8_mod_eq",
+          "isolated_d5_orbit_classification",
+          "odd_order_m21_doubling_five_has_four_regular",
+          "odd_order_m31_doubling_five_has_four_regular",
+          "mod4_2_m3_n62_doubling_six_has_four_regular",
+          "odd_order_isolated_d5_all_has_four_regular",
+          "mod4_2_m3_any_isolated_five_subset_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
       },
       {
         "class_id": "4K2_M3",
@@ -240,10 +307,15 @@
           "isolated_d5_no_d5_involutive_mate",
           "isolated_d5_valid_b_support_hits_neighbor",
           "odd_order_m21_doubling_five_has_four_regular",
-          "mod4_2_m3_n42_doubling_six_has_four_regular"
+          "mod4_2_m3_n42_doubling_six_has_four_regular",
+          "isolated_d5_orbit_classification",
+          "odd_order_m31_doubling_five_has_four_regular",
+          "mod4_2_m3_n62_doubling_six_has_four_regular",
+          "odd_order_isolated_d5_all_has_four_regular",
+          "mod4_2_m3_any_isolated_five_subset_has_four_regular"
         ],
         "empirical_verification": "Across all 716 |T'|=5 affine orbits for odd m=7..29: 710/716 satisfy span4 (B=empty) and 6/6 non-span4 orbits close via |B|=1 Lemma-A supports (5/6 in the generalized 3|m two-coset family verified 110/110 for all 1<=r<d<=21 and closed for all q>=1, 1<=r<2q+1 in Lean 4; 1/6 in the m=21 doubling family closed via B={11}, L=1 in Lean 4).",
-        "smallest_missing_lemma": "Existence of a valid B-support (B=empty for asymmetric span4 |T'|=5 sets or |B|=1 for doubling-invariant isolated-D5 sets at m>=31) on Z_{2k+1} outside centered-symmetric, coset-4, and the closed generalized 3|m two-coset family."
+        "smallest_missing_lemma": "General Menger/Tutte G[D5] 1-factor sufficiency for non-isolated asymmetric |T|=6 sets on Z_{2k+1} (m >= 37, e.g. T=[0,1,2,3,5,7] mod 37) outside centered-symmetric, coset-4, generalized 3|m two-coset, and the now-100%-closed isolated-D5 doubling family (31|m and 21|m for all odd q >= 1)."
       },
       {
         "class_id": "4K2_M4_SYMMETRIC_AND_B3_A3_FAMILIES",
@@ -274,15 +346,27 @@
           "mod4_2_m4_two_defect_quotient_two_layers_has_four_regular",
           "mod4_2_m4_two_defect_same_arc_has_four_regular",
           "mod4_2_m4_two_defect_single_bridge_has_four_regular",
-          "mod4_2_m4_m19_nontwin_cross_fiber_has_four_regular"
+          "mod4_2_m4_m19_nontwin_cross_fiber_has_four_regular",
+          "polychromatic_disjoint_walks_has_four_regular",
+          "mod4_2_m4_m9_no_monochromatic_walk_from_7",
+          "mod4_2_m4_m9_polychromatic_has_four_regular",
+          "d5_four_layer_odd_defect_cut_obstruction",
+          "d5_four_layer_tutte_barrier_inequality"
         ],
         "empirical_verification": "Dropping +m-twin invariance on Z_{2m} closes 1767/1767 (100.0%) of non-A_3 2-defect canonical sets for m=5..35 (including all 26 cross-fiber non-twin cases on m=7..25) and 814/814 (100.0%) of non-B_3 4-defect canonical sets for m=9..23 via L<=4 disjoint M_m-alternating walks; 13/13 total failures across both sets are exclusively A_3 and B_3 (already 100% closed in Lean 4 via Lemma A).",
-        "smallest_missing_lemma": "Universal Tutte / disjoint Z_{2m} M_m-alternating-walk existence proof for 2-defect sets outside A_3 and 4-defect sets outside B_3 for all odd m >= 37."
+        "smallest_missing_lemma": "General Menger/Tutte sufficiency excluding odd-defect M_m-alternating cuts / Tutte barriers q > |U| (conversely necessary by d5_four_layer_odd_defect_cut_obstruction and d5_four_layer_tutte_barrier_inequality) so polychromatic_disjoint_walks_has_four_regular applies to all 2-defect sets outside A_3 and 4-defect sets outside B_3 for odd m >= 37."
       }
     ]
   },
   "turn5_compile_receipt": "oeis_hakem/CayleySumTurn5Closures20261225.compile_receipt.json",
   "turn5_lean_sha256": "cb050efaad009d8ddce31ec7b91bcbb1edd3a993e45bd8b6a317a4551343a820",
   "turn6_compile_receipt": "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.compile_receipt.json",
-  "turn6_lean_sha256": "edd6d4da90a0094d9df4850e0702c558a8a5a14bea6d13c390f26fb334c802f5"
+  "turn6_lean_sha256": "edd6d4da90a0094d9df4850e0702c558a8a5a14bea6d13c390f26fb334c802f5",
+  "progress_in_turn8": [
+    "Formalized complete 2*A = A isolated-D5 classification in Pure-Init Lean 4.37.1 (isolated_d5_implies_shifted_doubling_invariant, derangement_five_cycles, div31_of_mul32_mod_eq, div21_of_mul4_and_mul8_mod_eq, isolated_d5_orbit_classification: orbit sizes 5 or 2+3, forcing 31|m or 21|m with q dividing all shifted elements), compiled m=31 B={1}, s0=4, g1=16, P1={19,20,27,28} closure (odd_order_m31_doubling_five_has_four_regular) and 6-generator n=62 lift (mod4_2_m3_n62_doubling_six_has_four_regular) purely symbolically, and integrated q>=3 (coset4), m=21 (q=1), and m=31 (q=1) into end-to-end all-odd-m theorems odd_order_isolated_d5_all_has_four_regular and mod4_2_m3_any_isolated_five_subset_has_four_regular.",
+    "Kept 4K2_M3 in open_class_ids per epistemic honesty rules ('ancak siniflandirma+lift entegrasyonundan sonra 4K2_M3u JSONdan sil' + 'Genel Menger/Tutte cekirdegini ispatlanmis sayma'): 100% of isolated-D5 sets across all odd m are now closed in Lean 4, whereas non-isolated asymmetric |T|=6 sets for m>=37 (e.g. m=37, T=[0,1,2,3,5,7]) have no isolated D5 vertex, no coset4 subset, and no centered-symmetric 5-subset, requiring the unproved general Menger/Tutte G[D5] 1-factor sufficiency core.",
+    "Connected polychromatic_disjoint_walks_has_four_regular directly to d5_involutive_mate_iff_four_layer_walks, proved formal monochromatic-walk refutation mod4_2_m4_m9_no_monochromatic_walk_from_7 and 2-walk polychromatic closure mod4_2_m4_m9_polychromatic_has_four_regular on m=9, T'=[1,2,4,5] (n=18, S=[9,2,4,8,10]), and narrowed any L=4 bridge failure to the single M_{s0}-alternating odd-defect cut obstruction (d5_four_layer_odd_defect_cut_obstruction) and Tutte barrier inequality q <= |U| (d5_four_layer_tutte_barrier_inequality)."
+  ],
+  "turn8_compile_receipt": "oeis_hakem/CayleySumTurn8IsolatedD5AndPolychromatic20261226.compile_receipt.json",
+  "turn8_lean_sha256": "7ac4a2b56fd3d1b097c58911c83b90b7053bf7dddc352a9db12f6678d479ef8f"
 }
