@@ -6,6 +6,8 @@
   "date_utc": "2026-12-26",
   "target_sequence": "c+(n): maximum edges in simple Cay+(Z_n, S) with no 4-regular subgraph (offset 5,1)",
   "compiled_lean4_files": [
+    "oeis_hakem/CayleySumTurn10TutteSufficiencyAndCut7Bridge20261226.lean",
+    "oeis_hakem/CayleySumTurn9BarrierAndKneserBridge20261226.lean",
     "oeis_hakem/CayleySumTurn8IsolatedD5AndPolychromatic20261226.lean",
     "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.lean",
     "oeis_hakem/CayleySumTurn5Closures20261225.lean",
@@ -207,10 +209,22 @@
           "div4_half_period_evens_antipodal_one_odd_has_four_regular",
           "polychromatic_disjoint_walks_has_four_regular",
           "d5_four_layer_odd_defect_cut_obstruction",
-          "d5_four_layer_tutte_barrier_inequality"
+          "d5_four_layer_tutte_barrier_inequality",
+          "div4_ge32_no_noncoset4_isolated_d5",
+          "div4_n24_sporadic_isolated_d5_has_four_regular",
+          "div4_n28_sporadic_isolated_d5_has_four_regular",
+          "d5_aperiodic_ap_barrier_d4_eq_6_impossible",
+          "d5_aperiodic_5ap_g_odd_at_most_three_evens",
+          "finite_tutte_one_factor_iff",
+          "d5_tutte_condition_iff_four_layer_walks",
+          "d5_tutte_sufficiency_has_four_regular",
+          "d5_size3_subset_full_cut_ge_nine",
+          "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
+          "d5_tutte_barrier_odd_union_diffset_bound",
+          "d5_unified_master_closure_from_barrier_exclusion"
         ],
         "empirical_verification": "100% possess an L<=4 multi-layer D5 decomposition across k=8..35 (and 721/721 = 100.0% of span4 orbits across k=4..7); single-even-walk + odd-bridge with s0 in S_even covers 505/515 (98.1%) of ODD2 and 200/206 (97.1%) of ODD1 span4 orbits at k=4..7.",
-        "smallest_missing_lemma": "Sufficiency of non-coset4 + outside {F1..F4, E1..E3} to exclude Tutte barriers q > |U| (conversely necessary by d5_four_layer_tutte_barrier_inequality / d5_four_layer_odd_defect_cut_obstruction) for general asymmetric |S_odd| in {1, 2} at k > 35."
+        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod 4k| > |d5OddCompUnion(U)| + |U| + |D_4| in d5_unified_master_closure_from_barrier_exclusion for non-coset4 sets outside {F1..F4, E1..E3} at k > 35 (U=empty closed for all k; |C|=3 full cut >=9 and zero-slack coprime APs closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of finite periodic/quasi-periodic Kemperman window (k_S-1)*c <= 3*|D_4|-7)."
       }
     ]
   },
@@ -268,10 +282,19 @@
           "mod4_2_m2_sporadic_n14_has_four_regular",
           "polychromatic_disjoint_walks_has_four_regular",
           "d5_four_layer_odd_defect_cut_obstruction",
-          "d5_four_layer_tutte_barrier_inequality"
+          "d5_four_layer_tutte_barrier_inequality",
+          "mod4_2_m2_ge18_no_noncoset4_isolated_d5",
+          "d5_aperiodic_ap_barrier_d4_eq_6_impossible",
+          "finite_tutte_one_factor_iff",
+          "d5_tutte_condition_iff_four_layer_walks",
+          "d5_tutte_sufficiency_has_four_regular",
+          "d5_size3_subset_full_cut_ge_nine",
+          "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
+          "d5_tutte_barrier_odd_union_diffset_bound",
+          "d5_unified_master_closure_from_barrier_exclusion"
         ],
         "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); across k=2..7 (741 orbits), 740/741 have L<=4 D5 walk layers (739/740 via single-even-walk + odd-bridge with s0 in S_even) and the sole non-span4 orbit n=14 [0,1,3,8,10] is now closed in Lean 4 via B={0}, s0=8, L=0.",
-        "smallest_missing_lemma": "General Menger/Tutte sufficiency (absence of odd-defect alternating cuts blocking polychromatic_disjoint_walks_has_four_regular) for non-coset4 M2 triples with r1+r2 != 2k+1 at k > 18."
+        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod (4k+2)| > |d5OddCompUnion(U)| + |U| + 6 in d5_unified_master_closure_from_barrier_exclusion for non-coset4 M2 at k > 18 (U=empty, |C|=3 full cut >=9, and r=0 zero-slack coprime-AP Vosper branch closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of |H|=2 quasi-periodic Kemperman and c<=11 periodic window)."
       },
       {
         "class_id": "4K2_M3_ISOLATED_D5_DOUBLING_ALL",
@@ -312,10 +335,18 @@
           "odd_order_m31_doubling_five_has_four_regular",
           "mod4_2_m3_n62_doubling_six_has_four_regular",
           "odd_order_isolated_d5_all_has_four_regular",
-          "mod4_2_m3_any_isolated_five_subset_has_four_regular"
+          "mod4_2_m3_any_isolated_five_subset_has_four_regular",
+          "d5_barrier_m3_aperiodic_no_singleton_barrier",
+          "finite_tutte_one_factor_iff",
+          "d5_tutte_condition_iff_four_layer_walks",
+          "d5_tutte_sufficiency_has_four_regular",
+          "d5_size3_subset_full_cut_ge_nine",
+          "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
+          "d5_tutte_barrier_odd_union_diffset_bound",
+          "d5_unified_master_closure_from_barrier_exclusion"
         ],
         "empirical_verification": "Across all 716 |T'|=5 affine orbits for odd m=7..29: 710/716 satisfy span4 (B=empty) and 6/6 non-span4 orbits close via |B|=1 Lemma-A supports (5/6 in the generalized 3|m two-coset family verified 110/110 for all 1<=r<d<=21 and closed for all q>=1, 1<=r<2q+1 in Lean 4; 1/6 in the m=21 doubling family closed via B={11}, L=1 in Lean 4).",
-        "smallest_missing_lemma": "General Menger/Tutte G[D5] 1-factor sufficiency for non-isolated asymmetric |T|=6 sets on Z_{2k+1} (m >= 37, e.g. T=[0,1,2,3,5,7] mod 37) outside centered-symmetric, coset-4, generalized 3|m two-coset, and the now-100%-closed isolated-D5 doubling family (31|m and 21|m for all odd q >= 1)."
+        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(T_5 - W) mod (2k+1)| > |d5OddCompUnion(U)| + |U| + 5 in d5_unified_master_closure_from_barrier_exclusion on a selected non-coset4 5-subset T_5 subset T (|T|=6) outside centered-symmetric, generalized 3|m two-coset, and isolated-D5 doubling families for odd m >= 37 (U=empty, r=0 aperiodic c=1, and |C|=3 full cut >=9 closed; remains: |C|>=5 fullCayleyCut5 >= 7 + c<=8 periodic window)."
       },
       {
         "class_id": "4K2_M4_SYMMETRIC_AND_B3_A3_FAMILIES",
@@ -351,10 +382,19 @@
           "mod4_2_m4_m9_no_monochromatic_walk_from_7",
           "mod4_2_m4_m9_polychromatic_has_four_regular",
           "d5_four_layer_odd_defect_cut_obstruction",
-          "d5_four_layer_tutte_barrier_inequality"
+          "d5_four_layer_tutte_barrier_inequality",
+          "mod4_2_m4_all_no_noncoset4_isolated_d5",
+          "d5_aperiodic_5ap_g_odd_at_most_three_evens",
+          "finite_tutte_one_factor_iff",
+          "d5_tutte_condition_iff_four_layer_walks",
+          "d5_tutte_sufficiency_has_four_regular",
+          "d5_size3_subset_full_cut_ge_nine",
+          "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
+          "d5_tutte_barrier_odd_union_diffset_bound",
+          "d5_unified_master_closure_from_barrier_exclusion"
         ],
         "empirical_verification": "Dropping +m-twin invariance on Z_{2m} closes 1767/1767 (100.0%) of non-A_3 2-defect canonical sets for m=5..35 (including all 26 cross-fiber non-twin cases on m=7..25) and 814/814 (100.0%) of non-B_3 4-defect canonical sets for m=9..23 via L<=4 disjoint M_m-alternating walks; 13/13 total failures across both sets are exclusively A_3 and B_3 (already 100% closed in Lean 4 via Lemma A).",
-        "smallest_missing_lemma": "General Menger/Tutte sufficiency excluding odd-defect M_m-alternating cuts / Tutte barriers q > |U| (conversely necessary by d5_four_layer_odd_defect_cut_obstruction and d5_four_layer_tutte_barrier_inequality) so polychromatic_disjoint_walks_has_four_regular applies to all 2-defect sets outside A_3 and 4-defect sets outside B_3 for odd m >= 37."
+        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod (4k+2)| > |d5OddCompUnion(U)| + |U| + 8 in d5_unified_master_closure_from_barrier_exclusion for asymmetric {m} U 2*T_prime outside A_3 U B_3 at odd m >= 37 (U=empty, |C|=3 full cut >=9, and coprime 5-AP parity closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of |H|=2 quasi-periodic and c<=17 periodic window outside A_3 U B_3)."
       }
     ]
   },
@@ -368,5 +408,19 @@
     "Connected polychromatic_disjoint_walks_has_four_regular directly to d5_involutive_mate_iff_four_layer_walks, proved formal monochromatic-walk refutation mod4_2_m4_m9_no_monochromatic_walk_from_7 and 2-walk polychromatic closure mod4_2_m4_m9_polychromatic_has_four_regular on m=9, T'=[1,2,4,5] (n=18, S=[9,2,4,8,10]), and narrowed any L=4 bridge failure to the single M_{s0}-alternating odd-defect cut obstruction (d5_four_layer_odd_defect_cut_obstruction) and Tutte barrier inequality q <= |U| (d5_four_layer_tutte_barrier_inequality)."
   ],
   "turn8_compile_receipt": "oeis_hakem/CayleySumTurn8IsolatedD5AndPolychromatic20261226.compile_receipt.json",
-  "turn8_lean_sha256": "7ac4a2b56fd3d1b097c58911c83b90b7053bf7dddc352a9db12f6678d479ef8f"
+  "turn8_lean_sha256": "7ac4a2b56fd3d1b097c58911c83b90b7053bf7dddc352a9db12f6678d479ef8f",
+  "turn9_compile_receipt": "oeis_hakem/CayleySumTurn9BarrierAndKneserBridge20261226.compile_receipt.json",
+  "turn9_lean_sha256": "7292192ac32a4de3ab1605e22d91675b1859e480493618555c14b7ee37b7ee8f",
+  "progress_in_turn9": [
+    "Executed 26,947-orbit Berge-Tutte barrier census (oeis_70136_turn9_barrier_census_20261226.json, 47 deficit>0 orbits), uncovering two sporadic R1 isolated-D5 counterexamples to strict two-coset (n=24 [0,1,4,16,18] and n=28 [0,1,8,10,24]), both closed via B={0} in div4_n24_sporadic_isolated_d5_has_four_regular and div4_n28_sporadic_isolated_d5_has_four_regular, and proved zero non-coset4 isolated-D5 (U=empty) barriers exist across R1 (n>=32), M2 (n>=18), and M4 (all n>=10).",
+    "Proved Master Kneser barrier inequality d5_barrier_master_kneser_cut_inequality ((k_S - 1)*c + deficit_H <= r + |D_4| - 2), d5_barrier_m3_aperiodic_no_singleton_barrier, and cycle-stripping equivalence d5_four_layer_walks_iff_defect_anchored_mate in CayleySumTurn9BarrierAndKneserBridge20261226.lean (2,903 lines, 25/25 #print axioms clean, commit b437e66d on PR #3)."
+  ],
+  "turn10_compile_receipt": "oeis_hakem/CayleySumTurn10TutteSufficiencyAndCut7Bridge20261226.compile_receipt.json",
+  "turn10_lean_sha256": "c18852a83825fe4d809604aa65f3b063af34ba927c832cb6c606c3ec1b343852",
+  "progress_in_turn10": [
+    "Proved regime-independent two-way finite Tutte 1-factor theorem in Pure-Init Lean 4.37.1 via Lovasz (1975) edge-saturation and alternating-walk recombination (lovasz_alternating_recombination, finite_tutte_one_factor_sufficiency, hasPerfectMatchingOn_implies_tutte, finite_tutte_one_factor_iff) and specialized to G[D_5] (d5_tutte_condition_iff_involutive_mate, d5_tutte_condition_iff_four_layer_walks, d5_tutte_sufficiency_has_four_regular).",
+    "Resolved the r>=1 non-singleton odd-cut proposition (3 <= |C| <= |D_5| - 3): refuted internal G=G[D_5] cut >= 7 with smallest span4 counterexample n=8 S=[0,1,3,5,7] C={1,2,7} (cut=5), prime extremal n=11 S=[0,1,2,4,5] C={4,7,9} (cut=2), and infinite span4 family S_n=[0,1,2,n-3,n-1] C_n={2,n-2,n-1} for all n>=10 (internalGd5Cut5 <= 5 < 7); proved on full Cay^+(Z_n,S) that |C|=3 has fullCayleyCut5 >= 9 unconditionally (d5_size3_subset_full_cut_ge_nine), cut < 7 forces Kneser (k_S-1)*c + deficit_H <= 5, and cut >= 7 across all r non-singleton odd components forces 2*r + 10 <= 4*|D_4| and uniform n-independent stabilizer cap (k_S-1)*c + deficit_H <= 3*|D_4| - 7.",
+    "Proved Kemperman/Vosper zero-slack coprime-AP exclusions for |D_4|=6 (d5_aperiodic_ap_barrier_d4_eq_6_impossible on M2 and ODD2) and |D_4|=8 (d5_aperiodic_5ap_g_odd_at_most_three_evens on ODD1 and M4), proved structural odd-union confinement d5_tutte_barrier_odd_union_diffset_bound, and united all branches in d5_unified_master_closure_from_barrier_exclusion (commit 691032b7 on PR #3). Kept all 4 open_class_ids intact pending the single |U|>=1 sumset-expansion inequality |(S - W) mod n| > |d5OddCompUnion(U)| + |U| + |D_4|."
+  ],
+  "latest_turn": 11
 }
