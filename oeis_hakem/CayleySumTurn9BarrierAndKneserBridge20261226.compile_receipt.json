@@ -1,0 +1,147 @@
+{
+  "byte_count": 136018,
+  "checked_theorem_count": 25,
+  "compile_seconds": 40.051,
+  "compiler_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "flags": [
+    "--threads=2",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false"
+  ],
+  "lean_sha256": "7292192ac32a4de3ab1605e22d91675b1859e480493618555c14b7ee37b7ee8f",
+  "line_count": 2903,
+  "module": "CayleySumTurn9BarrierAndKneserBridge20261226.lean",
+  "olean_bytes": 738632,
+  "olean_sha256": "edb58ebacf0711425dc5449056d2ad93bd4424a9ccfec1c6bb5735780f73aa26",
+  "return_code": 0,
+  "stderr": "",
+  "task_code": "OT-HAVUZ-2612221942-7e57",
+  "theorem_axioms": {
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_general_diffset_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_general_sumset_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_m3_aperiodic_no_singleton_barrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_master_kneser_cut_inequality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_periodic_stabilizer_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_singleton_diffset_subset_U_or_D4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_barrier_singleton_sumset_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_four_layer_tutte_barrier_inequality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_four_layer_walks_iff_defect_anchored_mate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_involutive_mate_iff_four_layer_walks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_kneser_violated_barrier_refutes_four_layer_walks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_mate_strip_even_cycles": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_single_polychromatic_walk_two_defects_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_tutte_barrier_one_has_unit_cut_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.d5_zero_defects_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.div4_ge32_no_noncoset4_isolated_d5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.div4_isolated_d5_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.div4_n24_sporadic_isolated_d5_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.div4_n28_sporadic_isolated_d5_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.double_even_subgraph_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.isolated_d5_implies_shifted_doubling_closed_any_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.mod4_2_isolated_d5_master_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.mod4_2_m2_ge18_no_noncoset4_isolated_d5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.mod4_2_m4_all_no_noncoset4_isolated_d5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn9BarrierAndKneserBridge.polychromatic_disjoint_walks_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "turn": 9
+}
