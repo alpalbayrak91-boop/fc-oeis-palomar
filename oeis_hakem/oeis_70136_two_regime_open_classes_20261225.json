@@ -1,11 +1,12 @@
 {
   "problem_id": "OEIS-70136-BAE92E-1",
   "task_id": "OT-HAVUZ-2612221942-7e57",
-  "turn": 5,
+  "turn": 6,
   "seat": "U206",
-  "date_utc": "2026-12-25",
+  "date_utc": "2026-12-26",
   "target_sequence": "c+(n): maximum edges in simple Cay+(Z_n, S) with no 4-regular subgraph (offset 5,1)",
   "compiled_lean4_files": [
+    "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.lean",
     "oeis_hakem/CayleySumTurn5Closures20261225.lean",
     "oeis_hakem/CayleySumBSupportAndRegimeBridge20261225.lean",
     "oeis_hakem/CayleySum4DivNUpperBoundCarbon.lean"
@@ -18,58 +19,33 @@
       "k": 9,
       "n": 36,
       "examples": [
-        [
-          0,
-          3,
-          12,
-          18,
-          21
-        ],
-        [
-          0,
-          3,
-          12,
-          18,
-          30
-        ],
-        [
-          0,
-          3,
-          18,
-          21,
-          30
-        ],
-        [
-          0,
-          6,
-          9,
-          18,
-          24
-        ],
-        [
-          0,
-          6,
-          9,
-          24,
-          27
-        ],
-        [
-          0,
-          6,
-          15,
-          18,
-          24
-        ],
-        [
-          0,
-          6,
-          18,
-          24,
-          27
-        ]
+        [0, 3, 12, 18, 21],
+        [0, 3, 12, 18, 30],
+        [0, 3, 18, 21, 30],
+        [0, 6, 9, 18, 24],
+        [0, 6, 9, 24, 27],
+        [0, 6, 15, 18, 24],
+        [0, 6, 18, 24, 27]
       ],
       "mechanism": "All 7 sets satisfy S subset 3*Z_36 (3x lifts of the two n=12 sporadic 4-regular-free orbits [0,1,4,6,7] and [0,1,4,6,10]). G splits into C0 (12 vertices, isomorphic to n=12 exception, 0 4-regular subgraphs) disjoint from C1 U C2 (24 vertices, 5-regular bipartite). Hence |B|=1 and |B|=2 are infeasible (min |B|=12), and all 7 are already closed for all k by coset_four_any_divisor_ge3_has_four_regular (d=3)."
     }
+  },
+  "turn6_unified_multilayer_bridge": {
+    "file": "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.lean",
+    "core_theorems": [
+      "active_involutive_mate_of_layer_family",
+      "d5_four_regular_of_multi_layer_walks",
+      "valid_b_support_of_multi_layer_walks",
+      "b_support_four_regular_of_multi_layer_walks",
+      "sub_d5_involutive_mate_iff_four_layer_walks",
+      "d5_involutive_mate_iff_four_layer_walks",
+      "active_involutive_mate_iff_four_layer_walks",
+      "single_d4_walk_has_four_regular",
+      "two_disjoint_d4_walks_has_four_regular",
+      "two_walks_and_two_bridges_four_defects_has_four_regular",
+      "four_disjoint_d4_walks_eight_defects_has_four_regular"
+    ],
+    "exact_L4_equivalence": "For any 5 distinct generators S=[s0,g0,g1,g2,g3] on Z_n, G[D5] (and G[A(B)] in Lemma A) admits an involutive fixed-point-free 1-factor iff there exist L=4 pairwise-disjoint modMate(g_i)-closed layers P_0..P_3 absorbing all M_{s0}-defects and guarding M_{s0}-exits (verified 1461/1461 = 100.0% across surviving M2, 4DIVN_S5_ODD2, and 4DIVN_S5_ODD1 orbits)."
   },
   "forensic_discrepancy_found_and_fixed": {
     "file": "oeis_hakem/CayleySum4DivNUpperBoundCarbon.lean",
@@ -109,6 +85,11 @@
         "4K2_M3: valid 6-to-5 reduction (mod4_2_m3_of_odd_five_subset), universal centered-symmetric closure (mod4_2_m3_centered_two_pairs_has_four_regular), and infinite 3|m two-coset refutation of strong span4 6-to-5 selection (odd_order_m3_coset_five_hall_obstruction) paired with its B={q+1} Lemma-A closure (mod4_2_m3_two_cosets_mod3_has_four_regular)."
       ]
     }
+  ],
+  "progress_in_turn6": [
+    "Persisted CayleySumTurn5Closures20261225.lean and its Lean 4.37.1 compile receipt into oeis_hakem/, hardened test_oeis_70136_turn5_closures_20261225.py::test_07 to fail closed if missing, and linked Turn-4/5/6 commits to local PR #3 branch feat/OEIS-02122-A33D2E-1-CARBON-COI0-20261212.",
+    "Unified M2, 4DIVN_S5_ODD1_AND_ODD2, and non-twin/4-defect M4 under one arbitrary-L multi-layer D5/Lemma-A walk engine (active_involutive_mate_of_layer_family, d5_four_regular_of_multi_layer_walks, valid_b_support_of_multi_layer_walks, exact L=4 iff d5_involutive_mate_iff_four_layer_walks, walkLayerPred, two_disjoint_d4_walks_has_four_regular, two_walks_and_two_bridges_four_defects_has_four_regular, four_disjoint_d4_walks_eight_defects_has_four_regular), closing half-period infinite families div4_half_period_evens_two_odds_has_four_regular (ODD2) and div4_half_period_evens_antipodal_one_odd_has_four_regular (ODD1), sporadic n=14 M2 (mod4_2_m2_sporadic_n14_has_four_regular), and non-twin cross-fiber Z_38 M4 (mod4_2_m4_m19_nontwin_cross_fiber_has_four_regular).",
+    "Advanced 4K2_M3 strictly inside Lemma A / B-support with zero new 6-to-5 selection claim: closed generalized 3|m two-coset M3 for all odd d=2q+1>=3 and all 1<=r<d (coprime or non-coprime) via |B|=1 (mod4_2_m3_general_two_cosets_mod3_has_four_regular), proved isolated-D5 non-span4 structural obstruction (isolated_d5_no_d5_involutive_mate, isolated_d5_valid_b_support_hits_neighbor), and closed doubling-invariant m=21/n=42 M3 via B={11}, L=1 (mod4_2_m3_n42_doubling_six_has_four_regular)."
   ],
   "regime_4divn": {
     "regime": "n = 4k (k >= 4), target c+(4k) <= 8k - 1",
@@ -173,11 +154,17 @@
         "condition": "|S|=5, |S_odd| in {1, 2}, non-coset4 and not in {F1, F2, F3, F4}",
         "status": "OPEN_FOR_K_GT_35",
         "lean_theorems": [
+          "d5_four_regular_of_multi_layer_walks",
+          "d5_involutive_mate_iff_four_layer_walks",
+          "two_disjoint_d4_walks_has_four_regular",
+          "two_walks_and_two_bridges_four_defects_has_four_regular",
           "div4_odd2_symmetric_evens_has_four_regular",
-          "div4_odd2_one_layer_bridge_has_four_regular"
+          "div4_odd2_one_layer_bridge_has_four_regular",
+          "div4_half_period_evens_two_odds_has_four_regular",
+          "div4_half_period_evens_antipodal_one_odd_has_four_regular"
         ],
-        "empirical_verification": "100% possess a spanning 4-factor (perfect matching on D5) across all k=8..35 (n=32..140); Turn 5 closed 0-defect symmetric even triples (r1+r2=2k) and 1-layer odd-bridge triples in Lean 4.",
-        "smallest_missing_lemma": "Multi-step (>=2-layer) D5 alternating-walk matching for remaining |S_odd|=2 (r1+r2!=2k outside 1-layer) and |S_odd|=1 outside F1..F4."
+        "empirical_verification": "100% possess an L<=4 multi-layer D5 decomposition across k=8..35 (and 721/721 = 100.0% of span4 orbits across k=4..7); single-even-walk + odd-bridge with s0 in S_even covers 505/515 (98.1%) of ODD2 and 200/206 (97.1%) of ODD1 span4 orbits at k=4..7.",
+        "smallest_missing_lemma": "Universal existence of L<=4 pairwise-disjoint walk layers (or Tutte inequality on G[D5]) for general asymmetric |S_odd| in {1, 2} outside F1..F4 and the closed r1+r2 in {k, 2k, 3k} / 1-layer families."
       }
     ]
   },
@@ -227,26 +214,36 @@
         "condition": "|S|=5, |S_odd|=2 (3 even + 2 odd generators)",
         "status": "OPEN_FOR_K_GT_18",
         "lean_theorems": [
+          "d5_four_regular_of_multi_layer_walks",
+          "d5_involutive_mate_iff_four_layer_walks",
+          "two_walks_and_two_bridges_four_defects_has_four_regular",
           "mod4_2_m2_symmetric_evens_has_four_regular",
-          "mod4_2_m2_one_layer_bridge_has_four_regular"
+          "mod4_2_m2_one_layer_bridge_has_four_regular",
+          "mod4_2_m2_sporadic_n14_has_four_regular"
         ],
-        "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); Turn 5 closed 0-defect symmetric even triples (r1+r2=2k+1) and 1-layer odd-bridge triples (~33.5% of asymmetric M2) in Lean 4.",
-        "smallest_missing_lemma": "Multi-step (>=2-layer) D5 alternating-walk matching for non-coset4 M2 triples with r1+r2 != 2k+1 outside the 1-layer bridge."
+        "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); across k=2..7 (741 orbits), 740/741 have L<=4 D5 walk layers (739/740 via single-even-walk + odd-bridge with s0 in S_even) and the sole non-span4 orbit n=14 [0,1,3,8,10] is now closed in Lean 4 via B={0}, s0=8, L=0.",
+        "smallest_missing_lemma": "Universal existence of disjoint (K1, K2)-step walk + odd-bridge layers for general non-coset4 M2 triples with r1+r2 != 2k+1."
       },
       {
         "class_id": "4K2_M3",
         "condition": "|S|=6, |S_odd|=0 (6 even generators S = 2*T, T subset Z_{2k+1}, |T|=6)",
         "status": "OPEN_FOR_K_GT_17",
         "lean_theorems": [
+          "valid_b_support_of_multi_layer_walks",
+          "active_involutive_mate_iff_four_layer_walks",
           "mod4_2_m3_of_odd_five_subset",
           "odd_order_centered_symmetric_five_has_four_regular",
           "mod4_2_m3_centered_two_pairs_has_four_regular",
           "odd_order_m3_coset_five_hall_obstruction",
-          "odd_order_m3_coset_five_valid_b_support",
-          "mod4_2_m3_two_cosets_mod3_has_four_regular"
+          "odd_order_m3_general_two_cosets_mod3_valid_b_support",
+          "mod4_2_m3_general_two_cosets_mod3_has_four_regular",
+          "isolated_d5_no_d5_involutive_mate",
+          "isolated_d5_valid_b_support_hits_neighbor",
+          "odd_order_m21_doubling_five_has_four_regular",
+          "mod4_2_m3_n42_doubling_six_has_four_regular"
         ],
-        "empirical_verification": "0 counterexamples across odd m=7..35 (1707 |T'|=5 orbits and 6825 |T|=6 orbits); strong span4 6-to-5 selection refuted for all m=3(2q+1) by T={0,d,2d,1,1+d,1+2d} (0/6 span4 5-subsets, Hall-Tutte +2 obstruction) and closed via B={q+1} on 6d-2 vertices.",
-        "smallest_missing_lemma": "Prove HasFourRegularWitness (2k+1) T' for asymmetric |T'|=5 subsets of Z_{2k+1} outside centered-symmetric, coset-4, and the closed 3|m two-coset family."
+        "empirical_verification": "Across all 716 |T'|=5 affine orbits for odd m=7..29: 710/716 satisfy span4 (B=empty) and 6/6 non-span4 orbits close via |B|=1 Lemma-A supports (5/6 in the generalized 3|m two-coset family verified 110/110 for all 1<=r<d<=21 and closed for all q>=1, 1<=r<2q+1 in Lean 4; 1/6 in the m=21 doubling family closed via B={11}, L=1 in Lean 4).",
+        "smallest_missing_lemma": "Existence of a valid B-support (B=empty for asymmetric span4 |T'|=5 sets or |B|=1 for doubling-invariant isolated-D5 sets at m>=31) on Z_{2k+1} outside centered-symmetric, coset-4, and the closed generalized 3|m two-coset family."
       },
       {
         "class_id": "4K2_M4_SYMMETRIC_AND_B3_A3_FAMILIES",
@@ -267,19 +264,25 @@
       },
       {
         "class_id": "4K2_M4_ASYMMETRIC_REMAINING",
-        "condition": "|S|=6, |S_odd|=1 reduced via five_distinct_has_four_nonzero to {m} U 2*T' (0 not in T', |T'|=4 in Z_{2k+1}) outside A_3 U B_3: residual two-defect (|(-T')\\\\T'|=2) multi-switch/non-twin cases and four-defect (|(-T')\\\\T'|=4)",
+        "condition": "|S|=6, |S_odd|=1 reduced via five_distinct_has_four_nonzero to {m} U 2*T' (0 not in T', |T'|=4 in Z_{2k+1}) outside A_3 U B_3: residual two-defect (|(-T')\\\\T'|=2) and four-defect (|(-T')\\\\T'|=4)",
         "status": "OPEN_FOR_K_GT_17",
         "lean_theorems": [
+          "d5_four_regular_of_multi_layer_walks",
+          "two_disjoint_d4_walks_has_four_regular",
+          "four_disjoint_d4_walks_eight_defects_has_four_regular",
           "mod4_2_m4_A3_all_family_has_four_regular",
           "mod4_2_m4_two_defect_quotient_two_layers_has_four_regular",
           "mod4_2_m4_two_defect_same_arc_has_four_regular",
-          "mod4_2_m4_two_defect_single_bridge_has_four_regular"
+          "mod4_2_m4_two_defect_single_bridge_has_four_regular",
+          "mod4_2_m4_m19_nontwin_cross_fiber_has_four_regular"
         ],
-        "empirical_verification": "100% of general-K A_3 closed in Lean 4 (verified 1518/1518 for d=3..45); twin same-arc + twin single-2b/2c-bridge cover 84.4% of all two-defect sets for m=5..35 (and 98.6% with general multi-arc single-switch for m=5..25).",
-        "smallest_missing_lemma": "Asymmetric non-twin / >=2-switch D5 matching for remaining ~15.6% of two-defect sets outside A_3 U B_3 and 4-defect (|(-T')\\\\T'|=4) matching on G[D5]."
+        "empirical_verification": "Dropping +m-twin invariance on Z_{2m} closes 1767/1767 (100.0%) of non-A_3 2-defect canonical sets for m=5..35 (including all 26 cross-fiber non-twin cases on m=7..25) and 814/814 (100.0%) of non-B_3 4-defect canonical sets for m=9..23 via L<=4 disjoint M_m-alternating walks; 13/13 total failures across both sets are exclusively A_3 and B_3 (already 100% closed in Lean 4 via Lemma A).",
+        "smallest_missing_lemma": "Universal Tutte / disjoint Z_{2m} M_m-alternating-walk existence proof for 2-defect sets outside A_3 and 4-defect sets outside B_3 for all odd m >= 37."
       }
     ]
   },
   "turn5_compile_receipt": "oeis_hakem/CayleySumTurn5Closures20261225.compile_receipt.json",
-  "turn5_lean_sha256": "cb050efaad009d8ddce31ec7b91bcbb1edd3a993e45bd8b6a317a4551343a820"
+  "turn5_lean_sha256": "cb050efaad009d8ddce31ec7b91bcbb1edd3a993e45bd8b6a317a4551343a820",
+  "turn6_compile_receipt": "oeis_hakem/CayleySumMultiLayerWalkBridge20261226.compile_receipt.json",
+  "turn6_lean_sha256": "edd6d4da90a0094d9df4850e0702c558a8a5a14bea6d13c390f26fb334c802f5"
 }

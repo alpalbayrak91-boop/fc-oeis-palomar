@@ -658,12 +658,7 @@ class TestOeis70136Turn5Closures(unittest.TestCase):
         self.assertEqual(len(assert_nodes), 0)
 
         here = self_path.parent
-        roots = [
-            here,
-            here.parent / "oeis_hakem",
-            pathlib.Path("/workspace/oeis_hakem"),
-            pathlib.Path("/home/alp/workspace/agent-hub/projects/oeis_hakem"),
-        ]
+        roots = [here]
         lean_path = next(
             (r / "CayleySumTurn5Closures20261225.lean" for r in roots if (r / "CayleySumTurn5Closures20261225.lean").is_file()),
             None,
