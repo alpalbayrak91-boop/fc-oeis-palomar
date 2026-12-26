@@ -1,0 +1,285 @@
+{
+  "problem_id": "OEIS-70136-BAE92E-1",
+  "task_id": "OT-HAVUZ-2612221942-7e57",
+  "turn": 5,
+  "seat": "U206",
+  "date_utc": "2026-12-25",
+  "target_sequence": "c+(n): maximum edges in simple Cay+(Z_n, S) with no 4-regular subgraph (offset 5,1)",
+  "compiled_lean4_files": [
+    "oeis_hakem/CayleySumTurn5Closures20261225.lean",
+    "oeis_hakem/CayleySumBSupportAndRegimeBridge20261225.lean",
+    "oeis_hakem/CayleySum4DivNUpperBoundCarbon.lean"
+  ],
+  "general_b_support_bridge": {
+    "theorem": "hasFourRegularWitness_iff_exists_b_support",
+    "direction": "iff (two-way exact equivalence)",
+    "statement": "For any n and 5 distinct generators S=[s1..s5], Cay+(Z_n,S) has a 4-regular subgraph iff there exists B subset V (V\\\\B nonempty) such that (D4\\\\B) has 0 neighbors in B, every (D5\\\\B) vertex has <=1 neighbor in B, and A(B)={u in D5\\\\B : N(u) cap B = empty} has a perfect matching in G[A(B)].",
+    "single_vertex_repair_refutation": {
+      "k": 9,
+      "n": 36,
+      "examples": [
+        [
+          0,
+          3,
+          12,
+          18,
+          21
+        ],
+        [
+          0,
+          3,
+          12,
+          18,
+          30
+        ],
+        [
+          0,
+          3,
+          18,
+          21,
+          30
+        ],
+        [
+          0,
+          6,
+          9,
+          18,
+          24
+        ],
+        [
+          0,
+          6,
+          9,
+          24,
+          27
+        ],
+        [
+          0,
+          6,
+          15,
+          18,
+          24
+        ],
+        [
+          0,
+          6,
+          18,
+          24,
+          27
+        ]
+      ],
+      "mechanism": "All 7 sets satisfy S subset 3*Z_36 (3x lifts of the two n=12 sporadic 4-regular-free orbits [0,1,4,6,7] and [0,1,4,6,10]). G splits into C0 (12 vertices, isomorphic to n=12 exception, 0 4-regular subgraphs) disjoint from C1 U C2 (24 vertices, 5-regular bipartite). Hence |B|=1 and |B|=2 are infeasible (min |B|=12), and all 7 are already closed for all k by coset_four_any_divisor_ge3_has_four_regular (d=3)."
+    }
+  },
+  "forensic_discrepancy_found_and_fixed": {
+    "file": "oeis_hakem/CayleySum4DivNUpperBoundCarbon.lean",
+    "defect": "Section 7 E3_doubled_odd_q_ge_5_has_four_regular lifted F4 ([0,2,4m+4,8m+4,12m+8], which has |S_0|=4 mod-4 zeros and is already eliminated by four_mod4_zero_generators_has_four_regular) instead of F3 ([0,2,4m+4,8m+4,12m+6], which has |S_0|=3, |S_2|=2 and bitmask-canonical rep [0,4,k,k+4,2k] / [0,6,k,k+6,2k]).",
+    "fix_theorem": "E3_true_F3_doubled_odd_q_ge_5_has_four_regular",
+    "verified_range_cpp17": "k=3..35 (n=12..140): k=4..25 has 216033 orbits (0 free), k=26..35 adds 577654 orbits (793687 total for k=4..35, 0 free); for all k=8..35 all 77 non-coset4 non-span4 orbits belong exclusively to F1..F4 (odd k) and E1, E2, E3_true=2*F3 (k==2 mod 4)."
+  },
+  "open_class_ids": [
+    "4DIVN_S5_ODD1_AND_ODD2",
+    "4K2_M2",
+    "4K2_M3",
+    "4K2_M4_ASYMMETRIC_REMAINING"
+  ],
+  "closed_in_turn4": [
+    {
+      "former_open_class_id": "4DIVN_S5_ODD3_V2_GT",
+      "resolution": "100% closed in Pure-Init Lean 4.37.1 without decide via mate4kV2Gt chain (exists_step_a_mod_q, inP2r_boundary_a_zero, inPo_boundary_t_two, coset_mod_4d_disjointness, v2GtAlpha_inj_lt_q, P_o_disjoint_P_2r_on_odd_cosets, mate4kV2Gt_invol_and_closed, even_pair_three_odds_v2_gt_has_four_regular) and united with v_2(r)<=v_2(k) in even_pair_three_odds_non_antipodal_all_has_four_regular."
+    },
+    {
+      "subclasses_of": "4K2_M4",
+      "resolution": "Formalized M4.1 (mod4_2_m4_Mm_defect_characterization), M4.2 universal |(-T')\\\\T'|=0 T'=-T' closure (mod4_2_m4_symmetric_T_has_four_regular), M4.3 no-isolated-deg5-vertex lemma (mod4_2_m4_nonzero_T_deg5_no_isolated), full non-spanning B_3 infinite family m=3*d via Lemma A B={0,3*d} (mod4_2_m4_B3_family_valid_b_support, mod4_2_m4_B3_family_has_four_regular), and resonant non-spanning A_3 m=9*r infinite family via Lemma A B={r} (mod4_2_m4_A3_m9r_family_valid_b_support, mod4_2_m4_A3_m9r_family_has_four_regular)."
+    }
+  ],
+  "closed_in_turn5": [
+    {
+      "former_open_class_id": "4K2_M1_NON_COPRIME",
+      "resolution": "100% closed in Pure-Init Lean 4.37.1 without decide in CayleySumTurn5Closures20261225.lean: abstracted mate4kV2Gt into reusable D5 bridges (four_regular_of_d5_involutive_mate, d5_involutive_mate_of_base_and_two_layers), proved Subcase 1 (o % g != 0) via even_pair_three_odds_odd_quotient_not_dvd_has_four_regular, proved Subcase 2 (all o_i % g = 0) via unit_mul_subgroup_lift_has_four_regular + mod4_2_coset_g_scaled_single_good_odd, and united g >= 3 (mod4_2_m1_non_coprime_has_four_regular) with g = 1 into universal mod4_2_m1_all_has_four_regular for all k >= 1."
+    },
+    {
+      "former_open_class_id": "4DIVN_S5_ODD0_ALL_EVEN",
+      "resolution": "100% closed unconditionally for all k >= 2 in CayleySumTurn5Closures20261225.lean (all_even_five_generators_has_four_regular): splits T subset Z_{2k} (|T|=5) into >=4 even (mod-4 coset_four), >=4 odd (mod-4 coset_four), 2 even + 3 odd (lifted via even_dilation_even_coset_lift from mod4_2_m1_all_has_four_regular when k is odd and div4_even_pair_three_odds_all_has_four_regular when k is even), and 3 even + 2 odd (flipped by -1 mod 2k to 2 even + 3 odd and lifted via even_dilation_odd_coset_shift_lift)."
+    },
+    {
+      "partial_closures": [
+        "4K2_M4_ASYMMETRIC_REMAINING: 100% of general-K non-spanning family A_3 (m=3d, d>=3 odd, K=(d/gcd(x0,d)-1)/2) closed via B={x0} Lemma-A witness (A3_K1_ab_bounds, A3_Kge2_ab_bounds, mod4_2_m4_A3_direct_valid_b_support, mod4_2_m4_A3_all_family_has_four_regular), plus two-defect (|(-T')\\\\T'|=2) twin-layer quotient bridges (mod4_2_m4_two_defect_same_arc_has_four_regular, mod4_2_m4_two_defect_single_bridge_has_four_regular).",
+        "4K2_M2 and 4DIVN_S5_ODD1_AND_ODD2: shared D5 matching closures for 0-defect symmetric pair r1+r2=M and 1-layer bridge (mod4_2_m2_symmetric_evens_has_four_regular, mod4_2_m2_one_layer_bridge_has_four_regular, div4_odd2_symmetric_evens_has_four_regular, div4_odd2_one_layer_bridge_has_four_regular).",
+        "4K2_M3: valid 6-to-5 reduction (mod4_2_m3_of_odd_five_subset), universal centered-symmetric closure (mod4_2_m3_centered_two_pairs_has_four_regular), and infinite 3|m two-coset refutation of strong span4 6-to-5 selection (odd_order_m3_coset_five_hall_obstruction) paired with its B={q+1} Lemma-A closure (mod4_2_m3_two_cosets_mod3_has_four_regular)."
+      ]
+    }
+  ],
+  "regime_4divn": {
+    "regime": "n = 4k (k >= 4), target c+(4k) <= 8k - 1",
+    "exhaustive_verified_range": "k = 4..35 (n = 16..140, 793687 surviving |S|=5 affine orbits, 0 counterexamples)",
+    "classes": [
+      {
+        "class_id": "4DIVN_LE4_OR_MOD4_COSET4",
+        "condition": "|S| <= 4 with |S_odd| <= 3, or |S_odd| >= 4, or |S_0| >= 4, or |S_2| >= 4, or exists d|4k (d>=3) with >=4 generators congruent mod d",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "card_le4_and_odd_le3_edge_upper_bound",
+          "four_mod4_zero_generators_has_four_regular",
+          "four_mod4_two_generators_has_four_regular",
+          "coset_four_any_divisor_ge3_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4DIVN_S5_NON_SPAN4_EXCEPTIONS",
+        "condition": "|S|=5 non-coset4 non-spanning-4-factor families F1..F4 (odd k>=5) and E1=2*F1, E2=2*F2, E3_true=2*F3 (k=4m+2>=10)",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "F1_odd_k_ge_5_has_four_regular",
+          "F2_odd_k_ge_5_has_four_regular",
+          "F3_odd_k_ge_5_has_four_regular",
+          "F4_odd_k_ge_5_has_four_regular",
+          "E1_doubled_odd_q_ge_5_has_four_regular",
+          "E2_doubled_odd_q_ge_5_has_four_regular",
+          "E3_true_F3_doubled_odd_q_ge_5_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4DIVN_S5_ODD3_ALL",
+        "condition": "100% of |S|=5, |S_odd|=3 on Z_{4k} for all k >= 2 (normalized via HasFourRegularWitness_translate_even to S_even={0, 2r}: r=k antipodal, v_2(r) <= v_2(k), and v_2(r) > v_2(k))",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "HasFourRegularWitness_translate_even",
+          "antipodal_even_pair_three_odds_has_four_regular",
+          "even_pair_three_odds_v2_le_has_four_regular",
+          "even_pair_three_odds_v2_gt_has_four_regular",
+          "even_pair_three_odds_non_antipodal_all_has_four_regular",
+          "div4_even_pair_three_odds_all_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4DIVN_S5_ODD0_ALL_EVEN",
+        "condition": "|S|=5, |S_odd|=0 (S = 2*T, T subset Z_{2k}, |T|=5) for all k >= 2",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "even_dilation_even_coset_lift",
+          "even_dilation_odd_coset_shift_lift",
+          "mod4_2_m1_all_has_four_regular",
+          "div4_even_pair_three_odds_all_has_four_regular",
+          "all_even_five_generators_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4DIVN_S5_ODD1_AND_ODD2",
+        "condition": "|S|=5, |S_odd| in {1, 2}, non-coset4 and not in {F1, F2, F3, F4}",
+        "status": "OPEN_FOR_K_GT_35",
+        "lean_theorems": [
+          "div4_odd2_symmetric_evens_has_four_regular",
+          "div4_odd2_one_layer_bridge_has_four_regular"
+        ],
+        "empirical_verification": "100% possess a spanning 4-factor (perfect matching on D5) across all k=8..35 (n=32..140); Turn 5 closed 0-defect symmetric even triples (r1+r2=2k) and 1-layer odd-bridge triples in Lean 4.",
+        "smallest_missing_lemma": "Multi-step (>=2-layer) D5 alternating-walk matching for remaining |S_odd|=2 (r1+r2!=2k outside 1-layer) and |S_odd|=1 outside F1..F4."
+      }
+    ]
+  },
+  "regime_4k_plus_2": {
+    "regime": "n = 4k + 2 = 2m (m = 2k + 1 odd, k >= 2; target n > 64 is k >= 16), target c+(4k+2) <= 10k + 1",
+    "exhaustive_verified_range": "All 4 cases M1..M4 verified exhaustively for k=2..17 (n=10..70, covering n=66 and n=70 > 64) and M1, M2 through k=18 (n=74), plus M3 through m=35 (n=70) with 0 counterexamples",
+    "classes": [
+      {
+        "class_id": "4K2_ARITHMETIC_AND_ODD_GE4",
+        "condition": "|S_odd| >= 4, or |S| <= 4, or (|S| = 5 and |S_odd| <= 1), plus extremal Hall-Tutte obstructions on S1=[0,2,4,6,2k+1] (deficit +1) and S2=[0,2,4,6,2k+3] (deficit +2)",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "mod4_2_card_le4_edge_upper_bound",
+          "mod4_2_card5_odd_le1_edge_upper_bound",
+          "mod4_2_exceeds_10k_plus_1_cases",
+          "mod4_2_second_family_hall_deficiency_confinement"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4K2_M1_COPRIME",
+        "condition": "|S|=5, |S_odd|=3, S_even={a, b} with gcd((b-a)/2, 2k+1) = 1",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "HasFourRegularWitness_translate_even",
+          "mod4_2_even02_three_odds_has_four_regular",
+          "mod4_2_normalized_single_good_odd_all"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4K2_M1_NON_COPRIME",
+        "condition": "|S|=5, |S_odd|=3, S_even={a, b} with g = gcd((b-a)/2, 2k+1) >= 3 (and combined universal M1 for all k >= 1)",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "d5_involutive_mate_of_base_and_two_layers",
+          "unit_mul_subgroup_lift_has_four_regular",
+          "even_pair_three_odds_odd_quotient_not_dvd_has_four_regular",
+          "mod4_2_coset_g_scaled_single_good_odd",
+          "mod4_2_m1_non_coprime_has_four_regular",
+          "mod4_2_m1_all_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4K2_M2",
+        "condition": "|S|=5, |S_odd|=2 (3 even + 2 odd generators)",
+        "status": "OPEN_FOR_K_GT_18",
+        "lean_theorems": [
+          "mod4_2_m2_symmetric_evens_has_four_regular",
+          "mod4_2_m2_one_layer_bridge_has_four_regular"
+        ],
+        "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); Turn 5 closed 0-defect symmetric even triples (r1+r2=2k+1) and 1-layer odd-bridge triples (~33.5% of asymmetric M2) in Lean 4.",
+        "smallest_missing_lemma": "Multi-step (>=2-layer) D5 alternating-walk matching for non-coset4 M2 triples with r1+r2 != 2k+1 outside the 1-layer bridge."
+      },
+      {
+        "class_id": "4K2_M3",
+        "condition": "|S|=6, |S_odd|=0 (6 even generators S = 2*T, T subset Z_{2k+1}, |T|=6)",
+        "status": "OPEN_FOR_K_GT_17",
+        "lean_theorems": [
+          "mod4_2_m3_of_odd_five_subset",
+          "odd_order_centered_symmetric_five_has_four_regular",
+          "mod4_2_m3_centered_two_pairs_has_four_regular",
+          "odd_order_m3_coset_five_hall_obstruction",
+          "odd_order_m3_coset_five_valid_b_support",
+          "mod4_2_m3_two_cosets_mod3_has_four_regular"
+        ],
+        "empirical_verification": "0 counterexamples across odd m=7..35 (1707 |T'|=5 orbits and 6825 |T|=6 orbits); strong span4 6-to-5 selection refuted for all m=3(2q+1) by T={0,d,2d,1,1+d,1+2d} (0/6 span4 5-subsets, Hall-Tutte +2 obstruction) and closed via B={q+1} on 6d-2 vertices.",
+        "smallest_missing_lemma": "Prove HasFourRegularWitness (2k+1) T' for asymmetric |T'|=5 subsets of Z_{2k+1} outside centered-symmetric, coset-4, and the closed 3|m two-coset family."
+      },
+      {
+        "class_id": "4K2_M4_SYMMETRIC_AND_B3_A3_FAMILIES",
+        "condition": "|S|=5 zero-avoiding sub-instances {m} U 2*T' (0 not in T', |T'|=4 in Z_m) with |(-T')\\\\T'|=0 (T'=-T'), full non-spanning B_3 family (m=3d, B={0,3d}), and 100% of general-K non-spanning A_3 family (m=3d, d>=3 odd, 1<=x<3d, x%d!=0, B={x0} + negation)",
+        "status": "CLOSED_LEAN4_ALL_K",
+        "lean_theorems": [
+          "five_distinct_has_four_nonzero",
+          "mod4_2_m4_Mm_defect_characterization",
+          "mod4_2_m4_symmetric_T_has_four_regular",
+          "mod4_2_m4_B3_family_valid_b_support",
+          "mod4_2_m4_B3_family_has_four_regular",
+          "A3_K1_ab_bounds",
+          "A3_Kge2_ab_bounds",
+          "mod4_2_m4_A3_direct_valid_b_support",
+          "mod4_2_m4_A3_all_family_has_four_regular"
+        ],
+        "smallest_missing_lemma": null
+      },
+      {
+        "class_id": "4K2_M4_ASYMMETRIC_REMAINING",
+        "condition": "|S|=6, |S_odd|=1 reduced via five_distinct_has_four_nonzero to {m} U 2*T' (0 not in T', |T'|=4 in Z_{2k+1}) outside A_3 U B_3: residual two-defect (|(-T')\\\\T'|=2) multi-switch/non-twin cases and four-defect (|(-T')\\\\T'|=4)",
+        "status": "OPEN_FOR_K_GT_17",
+        "lean_theorems": [
+          "mod4_2_m4_A3_all_family_has_four_regular",
+          "mod4_2_m4_two_defect_quotient_two_layers_has_four_regular",
+          "mod4_2_m4_two_defect_same_arc_has_four_regular",
+          "mod4_2_m4_two_defect_single_bridge_has_four_regular"
+        ],
+        "empirical_verification": "100% of general-K A_3 closed in Lean 4 (verified 1518/1518 for d=3..45); twin same-arc + twin single-2b/2c-bridge cover 84.4% of all two-defect sets for m=5..35 (and 98.6% with general multi-arc single-switch for m=5..25).",
+        "smallest_missing_lemma": "Asymmetric non-twin / >=2-switch D5 matching for remaining ~15.6% of two-defect sets outside A_3 U B_3 and 4-defect (|(-T')\\\\T'|=4) matching on G[D5]."
+      }
+    ]
+  },
+  "turn5_compile_receipt": "oeis_hakem/CayleySumTurn5Closures20261225.compile_receipt.json",
+  "turn5_lean_sha256": "cb050efaad009d8ddce31ec7b91bcbb1edd3a993e45bd8b6a317a4551343a820"
+}
