@@ -1,0 +1,22 @@
+{
+  "problem_id": "OEIS-70136-BAE92E-1",
+  "task_id": "OT-HAVUZ-2612221942-7e57",
+  "turn": 6,
+  "lean_file": "CayleySumMultiLayerWalkBridge20261226.lean",
+  "lean_sha256": "edd6d4da90a0094d9df4850e0702c558a8a5a14bea6d13c390f26fb334c802f5",
+  "lean_bytes": 109387,
+  "lean_lines": 2016,
+  "olean_bytes": 249240,
+  "toolchain": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "compiler_flags": [
+    "--threads=2",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 63.51,
+  "sorry_ax_present": false,
+  "stderr_empty": true,
+  "print_axioms_count": 24,
+  "print_axioms_stdout": "'CayleySumMultiLayerWalkBridge.active_involutive_mate_of_layer_family' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.d5_four_regular_of_multi_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.valid_b_support_of_multi_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.b_support_four_regular_of_multi_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.sub_d5_involutive_mate_iff_four_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.d5_involutive_mate_iff_four_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.active_involutive_mate_iff_four_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.walkLayerPred_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CayleySumMultiLayerWalkBridge.walkLayerPred_exit_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CayleySumMultiLayerWalkBridge.single_d4_walk_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.two_disjoint_d4_walks_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.two_walks_and_two_bridges_four_defects_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.four_disjoint_d4_walks_eight_defects_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.div4_half_period_evens_unified_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.div4_half_period_evens_two_odds_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.div4_half_period_evens_antipodal_one_odd_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.mod4_2_m2_sporadic_n14_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.mod4_2_m4_m19_nontwin_cross_fiber_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.odd_order_m3_general_two_cosets_mod3_valid_b_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.mod4_2_m3_general_two_cosets_mod3_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.isolated_d5_no_d5_involutive_mate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.isolated_d5_valid_b_support_hits_neighbor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.odd_order_m21_doubling_five_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumMultiLayerWalkBridge.mod4_2_m3_n42_doubling_six_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

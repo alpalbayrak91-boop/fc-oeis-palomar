@@ -1,0 +1,147 @@
+{
+  "byte_count": 179755,
+  "checked_theorem_count": 25,
+  "compile_seconds": 45.178,
+  "compiler_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "flags": [
+    "--threads=2",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false"
+  ],
+  "lean_sha256": "c18852a83825fe4d809604aa65f3b063af34ba927c832cb6c606c3ec1b343852",
+  "line_count": 3482,
+  "module": "CayleySumTurn10TutteSufficiencyAndCut7Bridge20261226.lean",
+  "olean_bytes": 259776,
+  "olean_sha256": "54e0ed95b9e13962e9a86b38bbf0ae9ebcf8ea93010cc8d394f9b0ef66987410",
+  "return_code": 0,
+  "stderr": "",
+  "task_code": "OT-HAVUZ-2612221942-7e57",
+  "theorem_axioms": {
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.card_mod2_eq_oddCompCount_mod2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.cayleyPlusAdj_d5_iff_eq_modMate5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_aperiodic_5ap_g_odd_at_most_three_evens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_aperiodic_ap_barrier_d4_eq_6_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_cut5_implies_diffset_le_card_plus_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_cut5_kneser_stabilizer_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_odd_subset_full_cut_odd_and_ge_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_odd_subset_generator_exit_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_size3_subset_full_cut_ge_nine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_tutte_barrier_odd_union_diffset_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_tutte_condition_iff_four_layer_walks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_tutte_condition_iff_involutive_mate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_tutte_sufficiency_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.d5_unified_master_closure_from_barrier_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.finite_tutte_one_factor_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.finite_tutte_one_factor_sufficiency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.fullCayleyCut5_eq_internalGd5Cut5_add_d4Leak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.gd5_internal_cut_infinite_span4_family_le_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.gd5_internal_cut_prime_n11_extremal_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.gd5_internal_cut_smallest_n8_span4_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.hasPerfectMatchingOn_implies_tutte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.lovasz_alternating_recombination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.oddCompCount_addEdge_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn10TutteSufficiencyAndCut7Bridge.universal_clique_components_has_perfect_matching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "turn": 10
+}

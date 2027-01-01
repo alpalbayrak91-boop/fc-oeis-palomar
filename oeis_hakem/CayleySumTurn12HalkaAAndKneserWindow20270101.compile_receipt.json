@@ -1,0 +1,216 @@
+{
+  "byte_count": 261676,
+  "checked_theorem_count": 40,
+  "compile_seconds": 110.654,
+  "compiler_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "flags": [
+    "--threads=2",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false"
+  ],
+  "lean_sha256": "87ae86029e8ffb49bbb14af45151cc3fa7d422f6db047491bc19cd8f64f27d35",
+  "line_count": 4916,
+  "module": "CayleySumTurn12HalkaAAndKneserWindow20270101.lean",
+  "olean_bytes": 326664,
+  "olean_sha256": "f836cee05219629339384d5ba01aea74d34a225c697c6693845673be1a8a89eb",
+  "return_code": 0,
+  "stderr": "",
+  "task_code": "OT-U206-2701010346-c4ef",
+  "theorem_axioms": {
+    "CayleySumTurn12HalkaAAndKneserWindow.cosetFive_implies_cosetFour": [
+      "propext"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d4_add_d5_eq_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_barrier_noncoset4_graph_double_count_and_diffset_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_barrier_nonsingleton_odd_comp_cut_ge_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_card_always_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_cut5_forces_coset_five_and_coset_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_five_unit_exits_all_share_u_or_all_share_v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_four_unit_exits_not_all_distinct_uv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_halka_b_d4_eq_5_m3_master_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_halka_b_d4_eq_5_m3_window_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_halka_b_d4_eq_6_m2_and_odd2_window_and_master_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_halka_b_d4_eq_8_odd1_and_m4_window_and_master_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_noncoset4_ge5_odd_subset_full_cut_ge_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_noncoset4_odd_subset_full_cut_ge_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_shared_u_pair_antipodal_and_other_v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_shared_v_pair_antipodal_and_other_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_three_unit_exits_commutativity_clause": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_tutte_sufficiency_has_four_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_tutte_violation_gap_ge_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_unified_master_closure_from_barrier_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.d5_unit_exit_reflection_diff_le_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.diffMod_inj_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.diffMod_lt": [],
+    "CayleySumTurn12HalkaAAndKneserWindow.diffMod_pos_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.even_dilation_even_coset_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.even_order_four_evens_one_odd_d4_card_eq_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.even_order_three_evens_two_odds_d4_card_eq_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.exists_unique_gen_exit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.finite_tutte_one_factor_sufficiency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.five_generators_mod_half_order_at_least_three_residues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.halfOdd_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.mod4_2_m3_halka_b_six_even_master_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.mod4_2_m3_of_odd_five_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.modMate_comp_eq_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.modMate_shift_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.modMate_three_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.odd_order_five_generators_d4_card_eq_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.two_mul_mod_odd_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.unique_exit_outside_stay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CayleySumTurn12HalkaAAndKneserWindow.unique_exit_stay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "turn": 12
+}

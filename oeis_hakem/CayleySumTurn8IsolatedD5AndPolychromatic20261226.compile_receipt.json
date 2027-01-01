@@ -1,0 +1,22 @@
+{
+  "problem_id": "OEIS-70136-BAE92E-1",
+  "task_id": "OT-HAVUZ-2612221942-7e57",
+  "turn": 8,
+  "lean_file": "CayleySumTurn8IsolatedD5AndPolychromatic20261226.lean",
+  "lean_sha256": "7ac4a2b56fd3d1b097c58911c83b90b7053bf7dddc352a9db12f6678d479ef8f",
+  "lean_bytes": 142937,
+  "lean_lines": 2776,
+  "olean_bytes": 287720,
+  "toolchain": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "compiler_flags": [
+    "--threads=2",
+    "-DwarningAsError=true",
+    "-DautoImplicit=false"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 30.02,
+  "sorry_ax_present": false,
+  "stderr_empty": true,
+  "print_axioms_count": 20,
+  "print_axioms_stdout": "'CayleySumTurn8IsolatedD5AndPolychromatic.HasFourRegularWitness_translate_even' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.HasFourRegularWitness_unit_mul' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.coset_four_any_divisor_ge3_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.d5_involutive_mate_iff_four_layer_walks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.isolated_d5_implies_shifted_doubling_invariant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.derangement_five_cycles' depends on axioms: [propext]\n'CayleySumTurn8IsolatedD5AndPolychromatic.div31_of_mul32_mod_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.div21_of_mul4_and_mul8_mod_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.isolated_d5_orbit_classification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.odd_order_m21_doubling_five_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.odd_order_m31_doubling_five_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.mod4_2_m3_n62_doubling_six_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.odd_order_isolated_d5_all_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.mod4_2_m3_any_isolated_five_subset_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.polychromatic_disjoint_walks_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.mod4_2_m4_m9_no_monochromatic_walk_from_7' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.mod4_2_m4_m9_polychromatic_has_four_regular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.involution_even_count' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.d5_four_layer_odd_defect_cut_obstruction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CayleySumTurn8IsolatedD5AndPolychromatic.d5_four_layer_tutte_barrier_inequality' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}
