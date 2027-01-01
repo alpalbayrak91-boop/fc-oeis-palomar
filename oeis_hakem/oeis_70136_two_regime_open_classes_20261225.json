@@ -3,9 +3,10 @@
   "task_id": "OT-HAVUZ-2612221942-7e57",
   "turn": 8,
   "seat": "U206",
-  "date_utc": "2026-12-26",
+  "date_utc": "2027-01-01",
   "target_sequence": "c+(n): maximum edges in simple Cay+(Z_n, S) with no 4-regular subgraph (offset 5,1)",
   "compiled_lean4_files": [
+    "oeis_hakem/CayleySumTurn12HalkaAAndKneserWindow20270101.lean",
     "oeis_hakem/CayleySumTurn10TutteSufficiencyAndCut7Bridge20261226.lean",
     "oeis_hakem/CayleySumTurn9BarrierAndKneserBridge20261226.lean",
     "oeis_hakem/CayleySumTurn8IsolatedD5AndPolychromatic20261226.lean",
@@ -221,10 +222,22 @@
           "d5_size3_subset_full_cut_ge_nine",
           "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
           "d5_tutte_barrier_odd_union_diffset_bound",
-          "d5_unified_master_closure_from_barrier_exclusion"
+          "d5_unified_master_closure_from_barrier_exclusion",
+          "d5_unit_exit_reflection_diff_le_two",
+          "d5_five_unit_exits_all_share_u_or_all_share_v",
+          "d5_cut5_forces_coset_five_and_coset_four",
+          "d5_noncoset4_odd_subset_full_cut_ge_seven",
+          "d5_noncoset4_ge5_odd_subset_full_cut_ge_seven",
+          "d5_barrier_nonsingleton_odd_comp_cut_ge_seven",
+          "d5_barrier_noncoset4_graph_double_count_and_diffset_bound",
+          "even_order_three_evens_two_odds_d4_card_eq_six",
+          "even_order_four_evens_one_odd_d4_card_eq_eight",
+          "five_generators_mod_half_order_at_least_three_residues",
+          "d5_halka_b_d4_eq_6_m2_and_odd2_window_and_master_closure",
+          "d5_halka_b_d4_eq_8_odd1_and_m4_window_and_master_closure"
         ],
         "empirical_verification": "100% possess an L<=4 multi-layer D5 decomposition across k=8..35 (and 721/721 = 100.0% of span4 orbits across k=4..7); single-even-walk + odd-bridge with s0 in S_even covers 505/515 (98.1%) of ODD2 and 200/206 (97.1%) of ODD1 span4 orbits at k=4..7.",
-        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod 4k| > |d5OddCompUnion(U)| + |U| + |D_4| in d5_unified_master_closure_from_barrier_exclusion for non-coset4 sets outside {F1..F4, E1..E3} at k > 35 (U=empty closed for all k; |C|=3 full cut >=9 and zero-slack coprime APs closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of finite periodic/quasi-periodic Kemperman window (k_S-1)*c <= 3*|D_4|-7)."
+        "smallest_missing_lemma": "Halka A (3 <= |C| <= |D_5|-3 odd non-coset4 => fullCayleyCut5 >= 7) and Halka B graph-level double-counting (r_ns <= 7 for ODD2 |D_4|=6; r_ns <= 11 for ODD1 |D_4|=8; |S - W_all| <= |W_all| + r_ns + |D_4| - 2) plus c=2 => k_S>=3 are now unconditionally proved in Turn 12. Remaining gap for end-to-end drop: unconditional Pure-Init formalization of Kneser lower bound + Kemperman composite critical-pair exclusion on the bounded window 1 <= r_ns <= 7, c <= 11 (ODD2) and 1 <= r_ns <= 11, c <= 17 (ODD1) outside {F1..F4, E1..E3} at k > 35."
       }
     ]
   },
@@ -291,10 +304,20 @@
           "d5_size3_subset_full_cut_ge_nine",
           "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
           "d5_tutte_barrier_odd_union_diffset_bound",
-          "d5_unified_master_closure_from_barrier_exclusion"
+          "d5_unified_master_closure_from_barrier_exclusion",
+          "d5_unit_exit_reflection_diff_le_two",
+          "d5_five_unit_exits_all_share_u_or_all_share_v",
+          "d5_cut5_forces_coset_five_and_coset_four",
+          "d5_noncoset4_odd_subset_full_cut_ge_seven",
+          "d5_noncoset4_ge5_odd_subset_full_cut_ge_seven",
+          "d5_barrier_nonsingleton_odd_comp_cut_ge_seven",
+          "d5_barrier_noncoset4_graph_double_count_and_diffset_bound",
+          "even_order_three_evens_two_odds_d4_card_eq_six",
+          "five_generators_mod_half_order_at_least_three_residues",
+          "d5_halka_b_d4_eq_6_m2_and_odd2_window_and_master_closure"
         ],
         "empirical_verification": "0 counterexamples for k=2..18 (24348 orbits); across k=2..7 (741 orbits), 740/741 have L<=4 D5 walk layers (739/740 via single-even-walk + odd-bridge with s0 in S_even) and the sole non-span4 orbit n=14 [0,1,3,8,10] is now closed in Lean 4 via B={0}, s0=8, L=0.",
-        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod (4k+2)| > |d5OddCompUnion(U)| + |U| + 6 in d5_unified_master_closure_from_barrier_exclusion for non-coset4 M2 at k > 18 (U=empty, |C|=3 full cut >=9, and r=0 zero-slack coprime-AP Vosper branch closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of |H|=2 quasi-periodic Kemperman and c<=11 periodic window)."
+        "smallest_missing_lemma": "Halka A (fullCayleyCut5 >= 7) and Halka B graph-level double-counting (|D_4|=6, r_ns <= 7, |S - W_all| <= |W_all| + r_ns + 4 <= |W_all| + 11, c=2 => k_S>=3) are now unconditionally proved in Turn 12. Remaining gap for end-to-end drop: unconditional Pure-Init formalization of Kneser lower bound + Kemperman exclusion on 1 <= r_ns <= 7 (c=1) and 2 <= c <= 11 (k > 18)."
       },
       {
         "class_id": "4K2_M3_ISOLATED_D5_DOUBLING_ALL",
@@ -343,10 +366,21 @@
           "d5_size3_subset_full_cut_ge_nine",
           "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
           "d5_tutte_barrier_odd_union_diffset_bound",
-          "d5_unified_master_closure_from_barrier_exclusion"
+          "d5_unified_master_closure_from_barrier_exclusion",
+          "d5_unit_exit_reflection_diff_le_two",
+          "d5_five_unit_exits_all_share_u_or_all_share_v",
+          "d5_cut5_forces_coset_five_and_coset_four",
+          "d5_noncoset4_odd_subset_full_cut_ge_seven",
+          "d5_noncoset4_ge5_odd_subset_full_cut_ge_seven",
+          "d5_barrier_nonsingleton_odd_comp_cut_ge_seven",
+          "d5_barrier_noncoset4_graph_double_count_and_diffset_bound",
+          "odd_order_five_generators_d4_card_eq_five",
+          "d5_halka_b_d4_eq_5_m3_window_classification",
+          "d5_halka_b_d4_eq_5_m3_master_closure",
+          "mod4_2_m3_halka_b_six_even_master_closure"
         ],
         "empirical_verification": "Across all 716 |T'|=5 affine orbits for odd m=7..29: 710/716 satisfy span4 (B=empty) and 6/6 non-span4 orbits close via |B|=1 Lemma-A supports (5/6 in the generalized 3|m two-coset family verified 110/110 for all 1<=r<d<=21 and closed for all q>=1, 1<=r<2q+1 in Lean 4; 1/6 in the m=21 doubling family closed via B={11}, L=1 in Lean 4).",
-        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(T_5 - W) mod (2k+1)| > |d5OddCompUnion(U)| + |U| + 5 in d5_unified_master_closure_from_barrier_exclusion on a selected non-coset4 5-subset T_5 subset T (|T|=6) outside centered-symmetric, generalized 3|m two-coset, and isolated-D5 doubling families for odd m >= 37 (U=empty, r=0 aperiodic c=1, and |C|=3 full cut >=9 closed; remains: |C|>=5 fullCayleyCut5 >= 7 + c<=8 periodic window)."
+        "smallest_missing_lemma": "Halka A (fullCayleyCut5 >= 7) and Halka B graph-level double-counting (|D_4|=5, r_ns <= 5, |T_5 - W_all| <= |W_all| + r_ns + 3 <= |W_all| + 8, confining c|m to c in {1, 3, 5, 7}) are now unconditionally proved in Turn 12. Remaining gap for end-to-end drop: unconditional Pure-Init Kneser/Kemperman exclusion of c=1 (1 <= r_ns <= 5) and c in {3, 5, 7} plus 6-to-5 non-two-coset subset selection outside centered-symmetric, generalized 3|m two-coset, and isolated-D5 doubling families for odd m >= 37."
       },
       {
         "class_id": "4K2_M4_SYMMETRIC_AND_B3_A3_FAMILIES",
@@ -391,10 +425,20 @@
           "d5_size3_subset_full_cut_ge_nine",
           "d5_barrier_nonsingleton_cut7_bounds_r_and_stabilizer",
           "d5_tutte_barrier_odd_union_diffset_bound",
-          "d5_unified_master_closure_from_barrier_exclusion"
+          "d5_unified_master_closure_from_barrier_exclusion",
+          "d5_unit_exit_reflection_diff_le_two",
+          "d5_five_unit_exits_all_share_u_or_all_share_v",
+          "d5_cut5_forces_coset_five_and_coset_four",
+          "d5_noncoset4_odd_subset_full_cut_ge_seven",
+          "d5_noncoset4_ge5_odd_subset_full_cut_ge_seven",
+          "d5_barrier_nonsingleton_odd_comp_cut_ge_seven",
+          "d5_barrier_noncoset4_graph_double_count_and_diffset_bound",
+          "even_order_four_evens_one_odd_d4_card_eq_eight",
+          "five_generators_mod_half_order_at_least_three_residues",
+          "d5_halka_b_d4_eq_8_odd1_and_m4_window_and_master_closure"
         ],
         "empirical_verification": "Dropping +m-twin invariance on Z_{2m} closes 1767/1767 (100.0%) of non-A_3 2-defect canonical sets for m=5..35 (including all 26 cross-fiber non-twin cases on m=7..25) and 814/814 (100.0%) of non-B_3 4-defect canonical sets for m=9..23 via L<=4 disjoint M_m-alternating walks; 13/13 total failures across both sets are exclusively A_3 and B_3 (already 100% closed in Lean 4 via Lemma A).",
-        "smallest_missing_lemma": "Single remaining |U|>=1 barrier sumset inequality |(S - W) mod (4k+2)| > |d5OddCompUnion(U)| + |U| + 8 in d5_unified_master_closure_from_barrier_exclusion for asymmetric {m} U 2*T_prime outside A_3 U B_3 at odd m >= 37 (U=empty, |C|=3 full cut >=9, and coprime 5-AP parity closed; remains: |C|>=5 fullCayleyCut5 >= 7 + exclusion of |H|=2 quasi-periodic and c<=17 periodic window outside A_3 U B_3)."
+        "smallest_missing_lemma": "Halka A (fullCayleyCut5 >= 7) and Halka B graph-level double-counting (|D_4|=8, r_ns <= 11, |S - W_all| <= |W_all| + r_ns + 6 <= |W_all| + 17, c=2 => k_S>=3) are now unconditionally proved in Turn 12. Remaining gap for end-to-end drop: unconditional Pure-Init formalization of Kneser lower bound + Kemperman exclusion on 1 <= r_ns <= 11 (c=1) and 2 <= c <= 17 outside A_3 U B_3 for odd m >= 37."
       }
     ]
   },
@@ -422,5 +466,12 @@
     "Resolved the r>=1 non-singleton odd-cut proposition (3 <= |C| <= |D_5| - 3): refuted internal G=G[D_5] cut >= 7 with smallest span4 counterexample n=8 S=[0,1,3,5,7] C={1,2,7} (cut=5), prime extremal n=11 S=[0,1,2,4,5] C={4,7,9} (cut=2), and infinite span4 family S_n=[0,1,2,n-3,n-1] C_n={2,n-2,n-1} for all n>=10 (internalGd5Cut5 <= 5 < 7); proved on full Cay^+(Z_n,S) that |C|=3 has fullCayleyCut5 >= 9 unconditionally (d5_size3_subset_full_cut_ge_nine), cut < 7 forces Kneser (k_S-1)*c + deficit_H <= 5, and cut >= 7 across all r non-singleton odd components forces 2*r + 10 <= 4*|D_4| and uniform n-independent stabilizer cap (k_S-1)*c + deficit_H <= 3*|D_4| - 7.",
     "Proved Kemperman/Vosper zero-slack coprime-AP exclusions for |D_4|=6 (d5_aperiodic_ap_barrier_d4_eq_6_impossible on M2 and ODD2) and |D_4|=8 (d5_aperiodic_5ap_g_odd_at_most_three_evens on ODD1 and M4), proved structural odd-union confinement d5_tutte_barrier_odd_union_diffset_bound, and united all branches in d5_unified_master_closure_from_barrier_exclusion (commit 691032b7 on PR #3). Kept all 4 open_class_ids intact pending the single |U|>=1 sumset-expansion inequality |(S - W) mod n| > |d5OddCompUnion(U)| + |U| + |D_4|."
   ],
-  "latest_turn": 11
+  "latest_turn": 12,
+  "latest_task_id": "OT-U206-2701010346-c4ef",
+  "turn12_compile_receipt": "oeis_hakem/CayleySumTurn12HalkaAAndKneserWindow20270101.compile_receipt.json",
+  "turn12_lean_sha256": "87ae86029e8ffb49bbb14af45151cc3fa7d422f6db047491bc19cd8f64f27d35",
+  "progress_in_turn12": [
+    "Unconditionally closed Halka A in Pure-Init Lean 4.37.1 without recompiling prior modules (CayleySumTurn12HalkaAAndKneserWindow20270101.lean, 4,916 lines, 40/40 #print axioms clean): proved reflection-difference preservation |(C + (s_j - s_i)) \\ C| <= 2 (d5_unit_exit_reflection_diff_le_two), 3-reflection commutativity R_{s_k} o R_{s_i} o R_{s_j} = R_{s_j} o R_{s_i} o R_{s_k} (d5_three_unit_exits_commutativity_clause), 4-generator Latin exclusion (d5_four_unit_exits_not_all_distinct_uv), 5-generator shared-u/shared-v dichotomy (d5_five_unit_exits_all_share_u_or_all_share_v), minimal shift period d >= 3 forcing all 5 generators into a single coset mod d (d5_cut5_forces_coset_five_and_coset_four), and fullCayleyCut5 >= 7 for every odd C subseteq D_5 (3 <= |C| <= |D_5| - 3) under not HasCosetFourDivisorGe3 (d5_noncoset4_odd_subset_full_cut_ge_seven, d5_noncoset4_ge5_odd_subset_full_cut_ge_seven).",
+    "Upgraded Halka B directly to the G[D_5] - U graph level and bound all three |D_4| in {5, 6, 8} regimes onto d5_unified_master_closure_from_barrier_exclusion: proved exact |D_4| cardinalities (odd_order_five_generators_d4_card_eq_five, even_order_three_evens_two_odds_d4_card_eq_six, even_order_four_evens_one_odd_d4_card_eq_eight), |D_5| evenness and Tutte parity gap q(U) >= |U| + 2 (d5_card_always_even, d5_tutte_violation_gap_ge_two), non-singleton odd-component cut >= 7 (d5_barrier_nonsingleton_odd_comp_cut_ge_seven), graph edge double-counting and |U|-free diffset cap |S - W_all| <= |W_all| + r_ns + |D_4| - 2 <= |W_all| + 3*|D_4| - 7 (d5_barrier_noncoset4_graph_double_count_and_diffset_bound), c=2 => k_S >= 3 pigeonhole (five_generators_mod_half_order_at_least_three_residues), and master bindings for |D_4|=5 (4K2_M3 + 6->5 lift), |D_4|=6 (4K2_M2, ODD2), and |D_4|=8 (ODD1, M4). Preserved all 4 open_class_ids per end-to-end epistemic gate pending unconditional Pure-Init Kneser lower-bound + Kemperman finite-window exclusion."
+  ]
 }
